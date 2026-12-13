@@ -52,15 +52,15 @@
   .boards { flex: 1 1 auto; min-height: 0; display: flex; }
   .board {
     flex: 1 1 auto; min-height: 0; width: 100%; background: #fff;
-    display: flex; gap: 12px; padding: 4px 24px 18px;
+    display: flex; gap: 4px; padding: 4px 24px 18px;
     overflow-x: auto; align-items: stretch;
   }
   .board.hidden { display: none; }
   .rail, .col {
     display: flex; flex-direction: column; min-height: 0; height: 100%;
-    background: var(--panel); border-radius: 4px; overflow: hidden;
+    background: var(--panel); overflow: hidden;
   }
-  .rail { position: sticky; left: 0; z-index: 3; flex: 0 0 40px; }
+  .rail { flex: 0 0 40px; }
   .col { flex: 1 1 0; min-width: 190px; max-width: 400px; }
   .col.hidden { display: none; }
 
