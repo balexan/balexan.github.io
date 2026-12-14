@@ -1,0 +1,148 @@
+{
+  "station": "AXN",
+  "day": "Marți",
+  "date": "2026-12-15",
+  "program_count": 28,
+  "programs": [
+    {
+      "time": "07:30",
+      "title": "CSI: Vegas",
+      "details": "CSI: VEGAS, continuarea serialului \"CSI: Crime și Investigații\", unul dintre cele mai populare programe de televiziune din întreaga lume, începe un nou capitol în Las Vegas."
+    },
+    {
+      "time": "08:25",
+      "title": "FBI: Biroul Federal de Investigații",
+      "details": "Realizat de Dick Wolf, câștigător al premiului Emmy, și de echipa din spatele francizei \"Law and Order\", \"FBI: Biroul Federal de Investigații\" e o dramă dinamică despre activitatea internă a biroului din New York al Biroului Federal de Investigații."
+    },
+    {
+      "time": "09:10",
+      "title": "FBI: Biroul Federal de Investigații",
+      "details": "Realizat de Dick Wolf, câștigător al premiului Emmy, și de echipa din spatele francizei \"Law and Order\", \"FBI: Biroul Federal de Investigații\" e o dramă dinamică despre activitatea internă a biroului din New York al Biroului Federal de Investigații."
+    },
+    {
+      "time": "10:00",
+      "title": "Recrutul",
+      "details": "Nu e uşor să o iei de la capăt, mai ales pentru un tip dintr-un oraş mic precum John Nolan (Nathan Fillion) care, după un incident care i-a schimbat viaţa, îşi urmează visul de a deveni poliţist în Los Angeles."
+    },
+    {
+      "time": "10:50",
+      "title": "Recrutul",
+      "details": "Nu e uşor să o iei de la capăt, mai ales pentru un tip dintr-un oraş mic precum John Nolan (Nathan Fillion) care, după un incident care i-a schimbat viaţa, îşi urmează visul de a deveni poliţist în Los Angeles."
+    },
+    {
+      "time": "11:45",
+      "title": "NCIS: Anchetă militară",
+      "details": "NCIS: Anchetă militară este mai mult decat un serial de actiune. Cu doze generoase de umor, este un serial care se concentreaza pe dinamica complexa si intotdeauna amuzanta a unei echipe fortate sa lucreze impreuna in situatii de stres major."
+    },
+    {
+      "time": "12:30",
+      "title": "NCIS: Anchetă militară",
+      "details": "NCIS: Anchetă militară este mai mult decat un serial de actiune. Cu doze generoase de umor, este un serial care se concentreaza pe dinamica complexa si intotdeauna amuzanta a unei echipe fortate sa lucreze impreuna in situatii de stres major."
+    },
+    {
+      "time": "13:20",
+      "title": "Cititorii de oase",
+      "details": "Seely îi cere ajutorul strălucitului antropolog Brennan pentru a rezolva o serie de crime identificând victimele moarte de mult timp, după structura osoasă. Cei doi se lovesc însă de birocraţie, corupţie sau lipsa cooperării."
+    },
+    {
+      "time": "14:10",
+      "title": "Cititorii de oase",
+      "details": "Seely îi cere ajutorul strălucitului antropolog Brennan pentru a rezolva o serie de crime identificând victimele moarte de mult timp, după structura osoasă. Cei doi se lovesc însă de birocraţie, corupţie sau lipsa cooperării."
+    },
+    {
+      "time": "15:00",
+      "title": "Cititorii de oase",
+      "details": "Seely îi cere ajutorul strălucitului antropolog Brennan pentru a rezolva o serie de crime identificând victimele moarte de mult timp, după structura osoasă. Cei doi se lovesc însă de birocraţie, corupţie sau lipsa cooperării."
+    },
+    {
+      "time": "15:50",
+      "title": "CSI - Crime și investigații",
+      "details": "În Las Vegas, orașul în care nu mulți sunt cei care pot visa frumos, căci fărădelegea e prea des întâlnită, o echipă de criminaliști devotați rezolvă orice caz, oricât ar fi de greu!"
+    },
+    {
+      "time": "16:40",
+      "title": "CSI - Crime și investigații",
+      "details": "În Las Vegas, orașul în care nu mulți sunt cei care pot visa frumos, căci fărădelegea e prea des întâlnită, o echipă de criminaliști devotați rezolvă orice caz, oricât ar fi de greu!"
+    },
+    {
+      "time": "17:35",
+      "title": "Recrutul",
+      "details": "Nu e uşor să o iei de la capăt, mai ales pentru un tip dintr-un oraş mic precum John Nolan (Nathan Fillion) care, după un incident care i-a schimbat viaţa, îşi urmează visul de a deveni poliţist în Los Angeles."
+    },
+    {
+      "time": "18:30",
+      "title": "Recrutul",
+      "details": "Nu e uşor să o iei de la capăt, mai ales pentru un tip dintr-un oraş mic precum John Nolan (Nathan Fillion) care, după un incident care i-a schimbat viaţa, îşi urmează visul de a deveni poliţist în Los Angeles."
+    },
+    {
+      "time": "19:20",
+      "title": "FBI: International",
+      "details": "Serialul urmărește echipa de elită a unității internaționale a FBI, care călătorește prin Europa pentru a identifica și neutraliza amenințările la adresa intereselor americane"
+    },
+    {
+      "time": "20:10",
+      "title": "FBI: International",
+      "details": "Serialul urmărește echipa de elită a unității internaționale a FBI, care călătorește prin Europa pentru a identifica și neutraliza amenințările la adresa intereselor americane"
+    },
+    {
+      "time": "21:00",
+      "title": "Zborul de noapte",
+      "details": "Trei femei sunt aruncate în aceeași conspirație periculoasă când un doctor britanic e arestat pentru crimă, pe drumul de întoarcere din Beijing."
+    },
+    {
+      "time": "21:55",
+      "title": "Zborul de noapte",
+      "details": "Trei femei sunt aruncate în aceeași conspirație periculoasă când un doctor britanic e arestat pentru crimă, pe drumul de întoarcere din Beijing."
+    },
+    {
+      "time": "22:50",
+      "title": "Zborul de noapte",
+      "details": "Trei femei sunt aruncate în aceeași conspirație periculoasă când un doctor britanic e arestat pentru crimă, pe drumul de întoarcere din Beijing."
+    },
+    {
+      "time": "23:50",
+      "title": "Faster: Iute ca glonțul",
+      "details": "Un fost puşcăriaş (Dawyne \"The Rock\" Johnson) este obsedat să răzbune moartea fratelui său. Acesta şi-a aflat sfârşitul în timpul unui jaf în care cei doi fraţi au fost trădaţi de un complice."
+    },
+    {
+      "time": "01:45",
+      "title": "Zborul de noapte",
+      "details": "Trei femei sunt aruncate în aceeași conspirație periculoasă când un doctor britanic e arestat pentru crimă, pe drumul de întoarcere din Beijing."
+    },
+    {
+      "time": "02:30",
+      "title": "Zborul de noapte",
+      "details": "Trei femei sunt aruncate în aceeași conspirație periculoasă când un doctor britanic e arestat pentru crimă, pe drumul de întoarcere din Beijing."
+    },
+    {
+      "time": "03:20",
+      "title": "Zborul de noapte",
+      "details": "Trei femei sunt aruncate în aceeași conspirație periculoasă când un doctor britanic e arestat pentru crimă, pe drumul de întoarcere din Beijing."
+    },
+    {
+      "time": "04:05",
+      "title": "CSI: Vegas",
+      "details": "CSI: VEGAS, continuarea serialului \"CSI: Crime și Investigații\", unul dintre cele mai populare programe de televiziune din întreaga lume, începe un nou capitol în Las Vegas."
+    },
+    {
+      "time": "04:50",
+      "title": "CSI: Vegas",
+      "details": "CSI: VEGAS, continuarea serialului \"CSI: Crime și Investigații\", unul dintre cele mai populare programe de televiziune din întreaga lume, începe un nou capitol în Las Vegas."
+    },
+    {
+      "time": "05:30",
+      "title": "CSI: Vegas",
+      "details": "CSI: VEGAS, continuarea serialului \"CSI: Crime și Investigații\", unul dintre cele mai populare programe de televiziune din întreaga lume, începe un nou capitol în Las Vegas."
+    },
+    {
+      "time": "06:10",
+      "title": "Recrutul",
+      "details": "Nu e uşor să o iei de la capăt, mai ales pentru un tip dintr-un oraş mic precum John Nolan (Nathan Fillion) care, după un incident care i-a schimbat viaţa, îşi urmează visul de a deveni poliţist în Los Angeles."
+    },
+    {
+      "time": "06:59",
+      "title": "Închiderea programului",
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "station": "PRO TV",
+  "day": "Sâmbătă",
+  "date": "2026-12-19",
+  "program_count": 18,
+  "programs": [
+    {
+      "time": "06:00",
+      "title": "Lecții de viață",
+      "details": "EP16 - Apariția soțului"
+    },
+    {
+      "time": "07:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "I like IT",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Superspeed",
+      "details": "Superspeed la ProTv"
+    },
+    {
+      "time": "11:00",
+      "title": "Marea migratie",
+      "details": ""
+    },
+    {
+      "time": "12:15",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "12:30",
+      "title": "Athena salvează Crăciunul",
+      "details": ""
+    },
+    {
+      "time": "14:15",
+      "title": "Anii in care nu dormim",
+      "details": ""
+    },
+    {
+      "time": "15:30",
+      "title": "Vocea României",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "19:45",
+      "title": "Stirile Sportive",
+      "details": ""
+    },
+    {
+      "time": "19:55",
+      "title": "Vremea",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Singur acasa 3",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Greu de ucis 3: Razbunare infernala",
+      "details": ""
+    },
+    {
+      "time": "00:00",
+      "title": "Jocul perfect",
+      "details": ""
+    },
+    {
+      "time": "02:15",
+      "title": "Furios si iute: Tokyo Drift",
+      "details": ""
+    },
+    {
+      "time": "04:00",
+      "title": "Superspeed",
+      "details": "Superspeed la ProTv"
+    },
+    {
+      "time": "04:30",
+      "title": "Athena salvează Crăciunul",
+      "details": ""
+    }
+  ]
+}

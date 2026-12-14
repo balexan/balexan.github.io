@@ -1,0 +1,73 @@
+{
+  "station": "FILM CAFE",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 13,
+  "programs": [
+    {
+      "time": "08:25",
+      "title": "Supernova",
+      "details": "Un astrofizician face o descoperire teribila: Soarele urmeaza sa explodeze, punand astfel capat civilizatiei umane. Un grup de oameni de stiinta pornesc intr-o cursa contracronometru pentru a impiedica dezastrul."
+    },
+    {
+      "time": "10:10",
+      "title": "Supernova",
+      "details": "Un astrofizician face o descoperire teribila: Soarele urmeaza sa explodeze, punand astfel capat civilizatiei umane. Un grup de oameni de stiinta pornesc intr-o cursa contracronometru pentru a impiedica dezastrul."
+    },
+    {
+      "time": "11:50",
+      "title": "Bibliotecarul 3: Dracula și Pocalul blestemat",
+      "details": "Bibliotecarul Flynn recuperează piatra filosofală în cadrul unei licitații, dar la scurt timp își pierde iubita. Flynn pleacă la New Orleans, unde se îndrăgostește de o cântăreață franceză. Fata e păzitoarea formulei care poate să reînvie vampirii."
+    },
+    {
+      "time": "13:55",
+      "title": "Greu de pensionat",
+      "details": "Un fost agent CIA compensează aventurile de odinioară\ncu o existenţă cât mai liniştită. Problemele încep în ziua când un\nasasin încearcă să-l ucidă. Frank apelează la echipa sa de\nodinioară (Freeman, Mirren, John Malkovich) pentru a lichida asasinul."
+    },
+    {
+      "time": "16:20",
+      "title": "Călugărul coboară de pe munte",
+      "details": "Bazat pe romanul lui Xu Haofeng \"Un călugăr vine pe munte\", filmul relatează povestea unui tânăr cleric taoist numit He Anxia, care in anii 1930 este expulzat din mănăstire și ajunge într-un oraș chinezesc."
+    },
+    {
+      "time": "18:40",
+      "title": "Undeva, cândva în Vest",
+      "details": "„Undeva candva in vest este din primul moment pana la final un dans al mortii. Toate personajele din film, cu exceptia personajului Claudiei Cardinale, sunt constiente ca la sfarsitul povestii nu vor mai fi in viata” (Sergio Leone)."
+    },
+    {
+      "time": "22:00",
+      "title": "Legea lui Banks",
+      "details": "Harlan, un escroc convins de iubita lui sa inceapa o viata noua, accepta o ultima misiune, aflata la limita legalitatii. Se angajeaza sa asigure securitatea unui transport de 20 de milioane de dolari in Vegas, dar situatia scapa de sub control."
+    },
+    {
+      "time": "23:55",
+      "title": "Creatura",
+      "details": "O navă spațială se prăbușește pe Pământ și este îngropată sub gheața Antarcticii. După ani de zile, oamenii de știință scot la lumină Creatura, dar își dau seama prea târziu că aceasta trăiește și poate imita orice formă de viață."
+    },
+    {
+      "time": "02:20",
+      "title": "Jaful de pe Baker Street",
+      "details": "Un vânzător de maşini cu un trecut dubios, Terry, a evitat întotdeauna loviturile mari. Dar cand Martine, o cunoştinţă din copilărie, îi spune cum să prade inexpugnabila bancă din Baker Street, Terry nu ratează ocazia."
+    },
+    {
+      "time": "04:40",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "05:10",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Ce-și doresc femeile",
+      "details": "Nick Marshall este un burlac irezistibil, care  îşi închipuie că învârte lumea pe deget. Dar într-o noapte, cineva îi dă un brânci, iar şocul îi deschide urechile mai mult decât ar fi visat el vreodată."
+    }
+  ]
+}

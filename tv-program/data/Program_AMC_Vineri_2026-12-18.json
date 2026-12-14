@@ -1,0 +1,88 @@
+{
+  "station": "AMC",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 16,
+  "programs": [
+    {
+      "time": "08:25",
+      "title": "Ghețarul",
+      "details": "Suntem în anul 2020. Descoperirile făcute de profesorul Thom Archer, cercetător în domeniul protecţiei mediului, sugerează că Halo, compania care forează pe ghețarul Groenlandei, provoacă topirea acestuia."
+    },
+    {
+      "time": "10:20",
+      "title": "Ghețarul",
+      "details": "Suntem în anul 2020. Descoperirile făcute de profesorul Thom Archer, cercetător în domeniul protecţiei mediului, sugerează că Halo, compania care forează pe ghețarul Groenlandei, provoacă topirea acestuia."
+    },
+    {
+      "time": "12:15",
+      "title": "Fantoma lui Bruce Lee",
+      "details": "Jason Stillwell, un fan Bruce Lee, a fost bătut de multe ori, iar acum se antrenează în stilul lui Lee. În scurt timp va veni momentul ca Jason să-şi folosească noile deprinderi pentru a salva oraşul Seattle de o organizaţie criminală."
+    },
+    {
+      "time": "14:35",
+      "title": "Joc riscant",
+      "details": "În centrul atenţiei este Richie (Justin Timberlake), un student de o inteligenţă sclipitoare care se aruncă în lumea poker-ului online pentru a-şi plăti taxele şcolare."
+    },
+    {
+      "time": "16:35",
+      "title": "Marele maestru Ip Man 2",
+      "details": "Ip Man deschide o şcoală de arte marţiale cu intenţia de a promova stilul Wing Chun. Maestrul altei şcoli, adept al stilului Hung Gar, consideră disciplina propagată de Ip Man un exemplu rău pentru studenţii săi."
+    },
+    {
+      "time": "18:45",
+      "title": "Ioana D'Arc",
+      "details": "Ioana d’Arc a fost una dintre cele mai captivante si mai misterioase personalitati din istorie. O fata de nici 19 ani a schimbat in Evul Mediu istoria unei tari. Spiritul ei a ramas viu secole de-a randul dupa ce trupul i-a fost ars pe rug."
+    },
+    {
+      "time": "22:00",
+      "title": "Războiul lumilor",
+      "details": "Scenariul se bazeaza pe reactualizarea romanului lui H.G. Wells cunoscut drept prima povestire de tip SF despre invadarea pamantului de forte extraterestre. Subiectul este lupta extraordinara a umanitatii pentru a-si asigura viitorul pe Pamant"
+    },
+    {
+      "time": "00:30",
+      "title": "Nu da înapoi 3",
+      "details": "Revenind dupa evenimentele din Never Back Down 2 (Nu da inapoi 2), Case Walker este pe cale sa devina campion inca o data"
+    },
+    {
+      "time": "02:50",
+      "title": "Anaconda  4: Drumul sângelui",
+      "details": "Marele magnat aflat pe patul de moarte, Murdoch, angajează un medic pentru a recolta o provizie proaspătă de orhidee-de-sânge şi face experimente cu nectarul lor cu puteri regeneratoare, folosind un pui de şarpe."
+    },
+    {
+      "time": "04:35",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "05:10",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "05:40",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "05:45",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:40",
+      "title": "Close Up",
+      "details": ""
+    }
+  ]
+}

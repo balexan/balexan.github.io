@@ -1,0 +1,73 @@
+{
+  "station": "AMC",
+  "day": "Marți",
+  "date": "2026-12-15",
+  "program_count": 13,
+  "programs": [
+    {
+      "time": "08:30",
+      "title": "Potopul",
+      "details": "In urma unei furtuni extrem de violente se declanseaza un val imens care matura fara mila  coasta de est a Angliei. Distrugand digul torentele de apa ajung in Londra. Vietile a milioane de londonezi sunt pe muchie de cutit."
+    },
+    {
+      "time": "10:30",
+      "title": "Domnul Oase",
+      "details": "Vei rade pana te vor durea oasele!"
+    },
+    {
+      "time": "12:55",
+      "title": "Godzilla",
+      "details": "Filmul a fost dedicat lui Tomoyuki Tanaka, producătorul primului film Godzilla, care a decedat cu o lună înainte de lansarea versiunii moderne. Producţia din 1998 este regizată de Roland Emmerich"
+    },
+    {
+      "time": "15:55",
+      "title": "Fantoma lui Bruce Lee",
+      "details": "Jason Stillwell, un fan Bruce Lee, a fost bătut de multe ori, iar acum se antrenează în stilul lui Lee. În scurt timp va veni momentul ca Jason să-şi folosească noile deprinderi pentru a salva oraşul Seattle de o organizaţie criminală."
+    },
+    {
+      "time": "18:10",
+      "title": "Ultimul războinic al aerului",
+      "details": "Filmul spune povestea lui Aang şi-a prietenilor săi, care trebuie să salveze o lume fantastică învingându-l pe maleficul Lord al Focului şi punând capăt interminabilului război cu Ţara de Foc."
+    },
+    {
+      "time": "20:00",
+      "title": "Nu da înapoi 3",
+      "details": "Revenind dupa evenimentele din Never Back Down 2 (Nu da inapoi 2), Case Walker este pe cale sa devina campion inca o data"
+    },
+    {
+      "time": "22:20",
+      "title": "Misionarul misterios",
+      "details": "Cand Ryder (Dolph Lundgren), un strain misterios care are de reglat niste conturi, apare pe neasteptate într-un orasel, el va schimba pentru totdeauna viata locuitorilor de aici, prinsi sub mana de fier a unui tiran local."
+    },
+    {
+      "time": "00:20",
+      "title": "Anaconda  4: Drumul sângelui",
+      "details": "Marele magnat aflat pe patul de moarte, Murdoch, angajează un medic pentru a recolta o provizie proaspătă de orhidee-de-sânge şi face experimente cu nectarul lor cu puteri regeneratoare, folosind un pui de şarpe."
+    },
+    {
+      "time": "02:20",
+      "title": "Glasul sângelui",
+      "details": "Deacon face tot posibilul să-și recupereze rinichiul furat. Iar Biblia îi dă inspirație..."
+    },
+    {
+      "time": "04:30",
+      "title": "Vârcolacul",
+      "details": "Ted Harrison, un fotograf pasionat, n-a ezitat niciodata sa plece in colturi indepartate de lume. Intr-una din expeditiile sale in jungla nepaleza, este atacat de o creatura odioasa, jumatate om, jumatate fiara, care ii omoara cu salbaticie prietena."
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:20",
+      "title": "Blestemul florii de aur",
+      "details": "Regizorul filmelor Hero si House of Flying Daggers prezinta un film epic uluitor despre nebunia razboiului si dezmembrarea unei familii sub povara iubirii neîmpartasite, a tradarilor imposibil de iertat si a setei nesfarsite de putere."
+    }
+  ]
+}

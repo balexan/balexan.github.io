@@ -1,0 +1,83 @@
+{
+  "station": "FILM CAFE",
+  "day": "Miercuri",
+  "date": "2026-12-16",
+  "program_count": 15,
+  "programs": [
+    {
+      "time": "08:50",
+      "title": "Triplu X",
+      "details": "Un sportiv de performanta este recrutat de guvern pentru o misiune speciala in Rusia. Un film de actiune exploziv de la regizorul filmului \"Furios si iute\" (The Fast and the Furios)."
+    },
+    {
+      "time": "11:10",
+      "title": "Majoretele",
+      "details": "Un film extrem de amuzant despre lumea majoretelor si strategiilor de \"dans\" specifice. Un film care ne duce dincolo de dansurile frumoasele majorete si ne arata lumea pe care nu o cunoastem: lumea cheerleading-ului."
+    },
+    {
+      "time": "13:15",
+      "title": "Superpolițistul",
+      "details": "Efectele secundare ale unei explozii nucleare sunt puterile supranaturale ale unui politist, care il vor ajuta pe acesta sa rezolve cu mai multa usurinta situatiile cu care se confrunta... Din pacate insa si aceste puteri sunt totusi limitate."
+    },
+    {
+      "time": "15:45",
+      "title": "Visul împăratului",
+      "details": "Amestecand istoria cu fictiunea, filmul urmareste aventurile intreprinzatorului arheolog Jack si pe cele ale curajosului si loialului General Meng-yi la curtea imparatului Qin Shi-huang."
+    },
+    {
+      "time": "18:15",
+      "title": "Dragonul de aur",
+      "details": "Superstarul filmelor de actiune, Jean Claude Van Damme isi face debutul regizoral cu Dragonul de aur, un film exploziv in care Van Damme interpreteaza rolul unui infractor marunt pe nume Chris Dubois, a carui existenta va fi mult incercata."
+    },
+    {
+      "time": "20:00",
+      "title": "Furie oarbă",
+      "details": "Filmul este o demonstratie de arte martiale. Veti avea ocazia sa va reintalniti cu renumitul Rutger Hauer. Aici, el interpreteaza rolul unui veteran orb care a luptat in razboiul din Vietnam si care a fost antrenat ca luptator cu sabia."
+    },
+    {
+      "time": "22:00",
+      "title": "Cavalerul de otel: Sange si onoare",
+      "details": "Povestea se va concentra pe unul dintre supraviețuitorii Marelui Asediu de la Castelul Rochester, care luptă pentru protejarea proprietății și a familiei sale de ferocele hoarde celtice."
+    },
+    {
+      "time": "00:25",
+      "title": "Garnizoana 2: Lunetistul",
+      "details": "La câteva săptămâni după evenimentele din primul film, Robert Michaels pune în aplicare o încercare de salvare a văduvei nemesisului său decedat, Frederick Balzary. Cu toate acestea, Sasha pare să aibă propriile sale planuri."
+    },
+    {
+      "time": "02:25",
+      "title": "Resident Evil: Răsplata",
+      "details": "Virusul mortal al corporaţiei Umbrella continuă să facă ravagii pe Pământ şi transformă întreaga populaţie în zombie. Singura speranţă de salvare e neînfricata Alice, care aterizează chiar în perimetrul unde se desfăşurau cele mai secrete operaţiuni"
+    },
+    {
+      "time": "04:10",
+      "title": "Escape: Project Silence",
+      "details": "O furtună bruscă provoacă haos pe Podul Aeroportului: vizibilitate redusă, coliziuni în lanț și explozii. În mijlocul dezastrului, câinii modificați genetic din „Project Silence” scapă și vânează fără milă puținii supraviețuitori."
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:05",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:15",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:20",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:55",
+      "title": "Close Up",
+      "details": ""
+    }
+  ]
+}

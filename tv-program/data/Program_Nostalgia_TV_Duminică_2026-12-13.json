@@ -1,0 +1,78 @@
+{
+  "station": "Nostalgia TV",
+  "day": "Duminică",
+  "date": "2026-12-13",
+  "program_count": 14,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Desene animate",
+      "details": ""
+    },
+    {
+      "time": "08:15",
+      "title": "Jane Eyre",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Cascadorii Rasului",
+      "details": ""
+    },
+    {
+      "time": "12:00",
+      "title": "Arabela",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Oliver Twist",
+      "details": ""
+    },
+    {
+      "time": "14:15",
+      "title": "Pariziana",
+      "details": ""
+    },
+    {
+      "time": "16:00",
+      "title": "Mâna lui dreaptă",
+      "details": ""
+    },
+    {
+      "time": "17:30",
+      "title": "Domnul Verdoux",
+      "details": "Un onest funcționar bancar a fost concediat în urma crizei economice din anii '30. Pentru a asigura existența familie sale, el ia hotărârea de a se căsători cu femei mai vârstnice, dar pline de bani, pe care le omoară pentru a le moșteni averea..."
+    },
+    {
+      "time": "19:30",
+      "title": "Cascadorii Rasului",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Bonanza",
+      "details": "Cu acțiunea plasată în Nevada secolului al XIX-lea, serialul prezintă aventurile tatălui Ben Cartwright și ale celor trei fii ai săi, în încercarea de a proteja și dezvoltă fermă Ponderosa."
+    },
+    {
+      "time": "22:00",
+      "title": "Viata Merge Inainte",
+      "details": ""
+    },
+    {
+      "time": "23:45",
+      "title": "Un barbat insarcinat",
+      "details": "Marco, proprietarul unei scoli de soferi traieste fericit alaturi de Irene, care lucreaza la un salon de coafura. Marco afla cu surpriza, in urma unui control medical ca este... gravid! Vestea declanseaza o adevarata explozie mediatica!"
+    },
+    {
+      "time": "01:45",
+      "title": "Bonanza",
+      "details": "Cu acțiunea plasată în Nevada secolului al XIX-lea, serialul prezintă aventurile tatălui Ben Cartwright și ale celor trei fii ai săi, în încercarea de a proteja și dezvoltă fermă Ponderosa."
+    },
+    {
+      "time": "04:00",
+      "title": "Muzica Romaneasca",
+      "details": ""
+    }
+  ]
+}

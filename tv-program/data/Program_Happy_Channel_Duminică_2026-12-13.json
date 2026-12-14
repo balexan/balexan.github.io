@@ -1,0 +1,63 @@
+{
+  "station": "Happy Channel",
+  "day": "Duminică",
+  "date": "2026-12-13",
+  "program_count": 11,
+  "programs": [
+    {
+      "time": "06:00",
+      "title": "Femeie in infruntarea destinului (r)",
+      "details": ""
+    },
+    {
+      "time": "09:00",
+      "title": "Teleshopping",
+      "details": ""
+    },
+    {
+      "time": "09:15",
+      "title": "Mostenirea (r)",
+      "details": ""
+    },
+    {
+      "time": "12:00",
+      "title": "Mireasa din Istanbul (r)",
+      "details": ""
+    },
+    {
+      "time": "15:00",
+      "title": "O viață nouă (r)",
+      "details": ""
+    },
+    {
+      "time": "17:00",
+      "title": "Între iad și rai (r)",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Mireasa din Istanbul",
+      "details": ""
+    },
+    {
+      "time": "22:45",
+      "title": "Film: Nunta de Craciun",
+      "details": ""
+    },
+    {
+      "time": "00:45",
+      "title": "Mireasa din Istanbul (r)",
+      "details": ""
+    },
+    {
+      "time": "03:00",
+      "title": "Film: Nunta de Craciun (r)",
+      "details": ""
+    },
+    {
+      "time": "04:30",
+      "title": "Film: Intalnire de Craciun (r)",
+      "details": ""
+    }
+  ]
+}

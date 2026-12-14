@@ -1,0 +1,98 @@
+{
+  "station": "Prima TV",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 18,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Exclusiv VIP",
+      "details": "Lumea mondenă îşi deschide larg uşile şi îi invită în culisele ei pe telespectatorii Prima TV. Moderatorul emisiunii  este pregătit să îi descoasă pe invitaţi şi să le afle toate secretele. Exclusivităţi, momente emoţionante, discuţii între prieteni, voie bună şi relaxare!"
+    },
+    {
+      "time": "09:00",
+      "title": "Iubiri secrete",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Elisa",
+      "details": "Frumoasa Elisa Scalzi, dama de companie\na contesei Ristori, se îndrăgosteşte de fiul acesteia, Fabrizio. Din\npăcate, diferenţa mare de rang şi de avere face imposibilă căsătoria\ncelor doi tineri. Intrigile familiei îi vor pune la încercare pe Elisa\nşi Fabrizio, care vor trece prin nenumărate aventuri până să-şi\ngăsească fericirea. Dar, în cele din urmă, în ciuda diferenţelor\nsociale şi a imixtiunilor celor răuvoitori, dragostea va iesi\ntriumfătoare."
+    },
+    {
+      "time": "11:00",
+      "title": "Alege rețeta națională",
+      "details": "Primul concurs culinar TV în care orice bucătar amator are șansa de a demonstra, chiar la el acasă, că preparatul său numărul 1 merită să fie numit Rețetă Națională. Este prima competiție de gătit preparate tradiționale, în care concurenții se notează reciproc, ceea ce mărește suspansul și ascute rivalitatea, iar „instanța supremă”, Horia Vîrlan, are drept de veto prin propriile lui note, care pot răsturna oricând clasamentul."
+    },
+    {
+      "time": "13:00",
+      "title": "Focus",
+      "details": "Emisiunea Focus este setată pe ştiri relevante pentru fiecare, pe informaţia esenţială, corectă şi obiectivă, pe poveşti şi fapte generatoare de plus-valoare în societate."
+    },
+    {
+      "time": "14:50",
+      "title": "Exclusiv VIP",
+      "details": "Lumea mondenă îşi deschide larg uşile şi îi invită în culisele ei pe telespectatorii Prima TV. Moderatorul emisiunii  este pregătit să îi descoasă pe invitaţi şi să le afle toate secretele. Exclusivităţi, momente emoţionante, discuţii între prieteni, voie bună şi relaxare!"
+    },
+    {
+      "time": "16:45",
+      "title": "Elisa",
+      "details": "Frumoasa Elisa Scalzi, dama de companie\na contesei Ristori, se îndrăgosteşte de fiul acesteia, Fabrizio. Din\npăcate, diferenţa mare de rang şi de avere face imposibilă căsătoria\ncelor doi tineri. Intrigile familiei îi vor pune la încercare pe Elisa\nşi Fabrizio, care vor trece prin nenumărate aventuri până să-şi\ngăsească fericirea. Dar, în cele din urmă, în ciuda diferenţelor\nsociale şi a imixtiunilor celor răuvoitori, dragostea va iesi\ntriumfătoare."
+    },
+    {
+      "time": "17:50",
+      "title": "Focus sport",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Focus 18",
+      "details": "La Focus 18, cel mai important jurnal de ştiri, telespectatorii pot urmări, în fiecare zi, atât materiale în exclusivitate, cât şi rubrici dedicate sau reportaje speciale."
+    },
+    {
+      "time": "19:15",
+      "title": "50/50",
+      "details": "Un format dinamic, rapid şi captivant, 50:50 aduce în prim-plan doi concurenţi care se confruntă într-o competiţie unde fiecare întrebare contează, iar şansele de câştig sunt mereu egale: 50% – 50%. Tot jocul se învârte în jurul numărului 50."
+    },
+    {
+      "time": "20:00",
+      "title": "Teroare la inaltime",
+      "details": "Dupa ce isi insceneaza propria moarte, personajul interpretat de Ice T, fost pilot militar, intra in slujba unui traficant de arme. Ulterior, reuseste sa fure un bombardier de la o baza militara americana și atacă puncte strategice de pe glob."
+    },
+    {
+      "time": "22:00",
+      "title": "Focus",
+      "details": "Emisiunea Focus este setată pe ştiri relevante pentru fiecare, pe informaţia esenţială, corectă şi obiectivă, pe poveşti şi fapte generatoare de plus-valoare în societate."
+    },
+    {
+      "time": "23:00",
+      "title": "50/50",
+      "details": "Un format dinamic, rapid şi captivant, 50:50 aduce în prim-plan doi concurenţi care se confruntă într-o competiţie unde fiecare întrebare contează, iar şansele de câştig sunt mereu egale: 50% – 50%. Tot jocul se învârte în jurul numărului 50."
+    },
+    {
+      "time": "23:30",
+      "title": "Exclusiv VIP",
+      "details": "Lumea mondenă îşi deschide larg uşile şi îi invită în culisele ei pe telespectatorii Prima TV. Moderatorul emisiunii  este pregătit să îi descoasă pe invitaţi şi să le afle toate secretele. Exclusivităţi, momente emoţionante, discuţii între prieteni, voie bună şi relaxare!"
+    },
+    {
+      "time": "01:30",
+      "title": "Alege rețeta națională",
+      "details": "Primul concurs culinar TV în care orice bucătar amator are șansa de a demonstra, chiar la el acasă, că preparatul său numărul 1 merită să fie numit Rețetă Națională. Este prima competiție de gătit preparate tradiționale, în care concurenții se notează reciproc, ceea ce mărește suspansul și ascute rivalitatea, iar „instanța supremă”, Horia Vîrlan, are drept de veto prin propriile lui note, care pot răsturna oricând clasamentul."
+    },
+    {
+      "time": "03:30",
+      "title": "Teroare la inaltime",
+      "details": "Dupa ce isi insceneaza propria moarte, personajul interpretat de Ice T, fost pilot militar, intra in slujba unui traficant de arme. Ulterior, reuseste sa fure un bombardier de la o baza militara americana și atacă puncte strategice de pe glob."
+    },
+    {
+      "time": "05:00",
+      "title": "Elisa",
+      "details": "Frumoasa Elisa Scalzi, dama de companie\na contesei Ristori, se îndrăgosteşte de fiul acesteia, Fabrizio. Din\npăcate, diferenţa mare de rang şi de avere face imposibilă căsătoria\ncelor doi tineri. Intrigile familiei îi vor pune la încercare pe Elisa\nşi Fabrizio, care vor trece prin nenumărate aventuri până să-şi\ngăsească fericirea. Dar, în cele din urmă, în ciuda diferenţelor\nsociale şi a imixtiunilor celor răuvoitori, dragostea va iesi\ntriumfătoare."
+    },
+    {
+      "time": "06:00",
+      "title": "Focus",
+      "details": "Emisiunea Focus este setată pe ştiri relevante pentru fiecare, pe informaţia esenţială, corectă şi obiectivă, pe poveşti şi fapte generatoare de plus-valoare în societate."
+    }
+  ]
+}

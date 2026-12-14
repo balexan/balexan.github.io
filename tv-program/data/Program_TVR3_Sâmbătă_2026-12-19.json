@@ -1,0 +1,178 @@
+{
+  "station": "TVR3",
+  "day": "Sâmbătă",
+  "date": "2026-12-19",
+  "program_count": 34,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Satul meu",
+      "details": "Studioul teritorial Iasi\nColecționarii tradițiilor\nProducator Marga Andreescu"
+    },
+    {
+      "time": "07:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "08:00",
+      "title": "Spirit şi credinţă",
+      "details": "Studioul teritorial Tg.Mures\nDumnezeu Se face om? Ce se schimbă?\nInvitat: Arhidiac. conf. univ. dr. Nicolae-Olimpiu Benea, Facultatea de Teologie Ortodoxă Cluj Napoca\nPrezentator/moderator: Preot profesor doctor OVIDIU BÂRSAN\nProducator Petronela Moraru"
+    },
+    {
+      "time": "09:00",
+      "title": "Nutri Info",
+      "details": "Studioul teritorial Craiova (R din 18 dec.)\nProducator Simona Toncean\n(Reluare)"
+    },
+    {
+      "time": "09:30",
+      "title": "Doza de IT",
+      "details": "Studioul teritorial Iasi (R din 17 dec.)\nProducator Catalin Olaru\n(Reluare)"
+    },
+    {
+      "time": "10:00",
+      "title": "Educatie 9",
+      "details": "Studioul teritorial Craiova\nSatul meu în viitor”-Asociația Pro Diaconissa.\nFacultatea de Drept, Universitatea din Craiova , mobilități ERASMUS.\nProducator Simona Musuroi"
+    },
+    {
+      "time": "11:00",
+      "title": "Showroom",
+      "details": "Studioul teritorial Iasi\nO vedetă fără doar şi poate este maşina pregătită pentru descriere în drivetest, atât prin istorie, cât şi prin felul în care se prezintă şi evoluează pentru „sesiunea de spectacole 2024”. Cupra Formentor 2024 este acel copil teribil care a făcut posibilă desprinderea de nava-mamă, „SEAT”. La o existenţă de nici 4 ani de zile, ultima linie de facelift a reprezntat un adevărat succes de piaţă pentru producătorul spaniol, cu pretenţii de autonomie... La personalităţi, avem un invitat de sezon, pe diafana interpretă Ana-Maria Ababei, care ne şi colindă. A lăsat invitaţiile pentru platourile televiziunilor din Bucureşti şi a dat o fugă la Showroom, cu cântecul pe buze. Asta ca să nu vedem noi prea atent despre cât se pricepe într-ale maşinilor!\nProducator Sergiu Ciocoiu\nTransmisiune in regim de direct"
+    },
+    {
+      "time": "12:00",
+      "title": "Despre tine",
+      "details": "Studioul teritorial Craiova\nProducător Loredana Berneanu"
+    },
+    {
+      "time": "13:00",
+      "title": "Cu tigaia în spate",
+      "details": "Studioul teritorial Cluj (R din 16 dec.)\nProducatori: Dan Pavaloiu, Radu Puscas\n(Reluare)"
+    },
+    {
+      "time": "13:30",
+      "title": "Zestrea romanilor",
+      "details": "Studioul teritorial Craiova\nFestivalul ”Pe marginea Dunării”-recitaluri\nProducător Laura Constantinescu"
+    },
+    {
+      "time": "14:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "15:00",
+      "title": "TV Retro",
+      "details": "Producator Stefan Stanescu"
+    },
+    {
+      "time": "16:30",
+      "title": "Rialiti şoc",
+      "details": "Studioul teritorial Timişoara\nProducător Andrei Borosovici"
+    },
+    {
+      "time": "17:00",
+      "title": "Iaşii marilor iubiri",
+      "details": "Studioul teritorial Iaşi\nȚărmurile ieșene ale unui visator-scriitorul Adrian G Romila\nPoartă marea cu el şi marea însăşi e o poartă de visare, de libertate, de intrare în realitatea literaturii. Pentru Adrian Romila, lucrurile în viaţă i se desfăşoară într-un orizont livresc sau ca şi cum ar fi literatură. Este ritmul unei vieţi dedicate literaturii şi imaginarului marin.\nProducător Oana Lazăr"
+    },
+    {
+      "time": "17:30",
+      "title": "Drumuri aproape",
+      "details": "Studioul teritorial Timişoara\nProducător Diana Bogea"
+    },
+    {
+      "time": "18:00",
+      "title": "Pe carari de tara",
+      "details": "Studioul teritorial Craiova\nCurtea de Argeș\nExistă locuri unde istoria nu se citește din cărți, ci se simte sub tălpi. În această ediție a emisiunii PE CĂRĂRI DE ȚARĂ vă invităm într-o călătorie în inima primei capitale a Țării Românești-\nCurtea de Argeș\n. Pășim pe urmele voievozilor, dar și pe ulițele unde tradiția încă pulsează. Descoperim împreună poveștile neștiute ale meșterilor locali, secretele gastronomiei argeșene și farmecul unei lumi care refuză să uite cine este.\nProducator Luiza Paraschivu"
+    },
+    {
+      "time": "19:00",
+      "title": "Reporter special",
+      "details": "Studioul teritorial Tg.Mures\nOameni de care până acum poate nu ați mai auzit dar urmează să-i vedeți în acțiune, povești uimitoare și locuri necunoascute.\nProducător Andrada Gorog"
+    },
+    {
+      "time": "19:30",
+      "title": "Reporter special",
+      "details": "Studioul teritorial Cluj\nSTAREA NATIUNII\nInvitat: acad. prof. univ. dr. IOAN-AUREL POP\nProducător Sebesi Karen"
+    },
+    {
+      "time": "20:00",
+      "title": "Reporter special",
+      "details": "Studioul teritorial Craiova\nDislexia, un alt fel de a citi lumea\nUn reportaj care îți va schimba complet modul în care privești educația și potențialul uman. Știai că Albert Einstein, Walt Disney și Steve Jobs au fost dislexici? Ei nu au fost limitați de litere, ci au reconstruit lumea prin idei. Vă invităm la o investigație jurnalistică emoționantă despre neurodiversitate, eforturile părinților din România și geniul neînțeles din spatele etichetelor greșite.\nProducător Paulina Urucu"
+    },
+    {
+      "time": "20:30",
+      "title": "Drumul lui Leşe",
+      "details": "Vor veni pe Drumul lui Leşe oameni din domenii diferite: dirijori, horitori, pictori, coriologi, etnomuzicologi, artişti, manageri, lăutari. Invitaţii ne vor arăta lumea lor prin aduceri aminte. Viaţa lor este un drum care trebuie adus in atenţia telespectatorilor. Viaţa lor este o mişcare prin învârtire. Sunt oameni de ispravă. Telespectatorii vor avea ocazia să le vadă sufletul. Emisiunea Drumul lui Leşe înseamnă un dialog de împăcare şi de bucurie.\nRealizator, moderator\nGrigore Leşe​\nProducător Mihai Enea"
+    },
+    {
+      "time": "21:00",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediţii, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, şi ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "21:30",
+      "title": "Remix",
+      "details": "In memoriam\nMac Popescu: Club A 55\n-eveniment organizat de generația postdecembristă a clubului Arhitecturii (Adrian Șoaită, Ion Bogdan Lefter, Paul Radu ș.a.)... și echipa Remix / Reportaj la\nWe are the Underground\n(revival metal-rock din anii 90, 10-11 ian 2025), partea a doua cu Gothic, God, Taine, Lost... cu și mai multe arhive.\nProducător Doru Ionescu"
+    },
+    {
+      "time": "22:00",
+      "title": "Povestea zilei",
+      "details": "Producător Laurentiu Nastase"
+    },
+    {
+      "time": "22:30",
+      "title": "Time to Rock",
+      "details": "Studioul teritorial Timişoara\nProducător Florin Mihoc"
+    },
+    {
+      "time": "23:00",
+      "title": "Program preluat de la Televiziunea Publică din Ucraina destinat refugiaţilor",
+      "details": "Producător Ştefan Stănescu"
+    },
+    {
+      "time": "01:00",
+      "title": "TV Retro",
+      "details": "Producator Stefan Stanescu\n(Reluare)"
+    },
+    {
+      "time": "02:00",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediţii, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, şi ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "02:30",
+      "title": "Rialiti şoc",
+      "details": "Studioul teritorial Timişoara\nProducător Andrei Borosovici\n(Reluare)"
+    },
+    {
+      "time": "03:00",
+      "title": "Zestrea romanilor",
+      "details": "Studioul teritorial Craiova\nProducător Laura Constantinescu\n(Reluare)"
+    },
+    {
+      "time": "04:00",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "04:30",
+      "title": "Pe carari de tara",
+      "details": "Studioul teritorial Craiova\nProducator Luiza Paraschivu\n(Reluare)"
+    },
+    {
+      "time": "05:30",
+      "title": "Drumuri aproape",
+      "details": "Studioul teritorial Timişoara\nProducător Diana Bogea\n(Reluare)"
+    },
+    {
+      "time": "06:00",
+      "title": "Program preluat de la Televiziunea Publică din Ucraina destinat refugiaţilor",
+      "details": "Producător Ştefan Stănescu\nTransmisiune directă"
+    },
+    {
+      "time": "06:30",
+      "title": "Imnul României",
+      "details": ""
+    }
+  ]
+}

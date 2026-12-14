@@ -1,0 +1,98 @@
+{
+  "station": "Prima TV",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 18,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Exclusiv VIP",
+      "details": "Lumea mondenă îşi deschide larg uşile şi îi invită în culisele ei pe telespectatorii Prima TV. Moderatorul emisiunii  este pregătit să îi descoasă pe invitaţi şi să le afle toate secretele. Exclusivităţi, momente emoţionante, discuţii între prieteni, voie bună şi relaxare!"
+    },
+    {
+      "time": "09:00",
+      "title": "Iubiri secrete",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "La promesa",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Alege rețeta națională",
+      "details": "Primul concurs culinar TV în care orice bucătar amator are șansa de a demonstra, chiar la el acasă, că preparatul său numărul 1 merită să fie numit Rețetă Națională. Este prima competiție de gătit preparate tradiționale, în care concurenții se notează reciproc, ceea ce mărește suspansul și ascute rivalitatea, iar „instanța supremă”, Horia Vîrlan, are drept de veto prin propriile lui note, care pot răsturna oricând clasamentul."
+    },
+    {
+      "time": "13:00",
+      "title": "Focus",
+      "details": "Emisiunea Focus este setată pe ştiri relevante pentru fiecare, pe informaţia esenţială, corectă şi obiectivă, pe poveşti şi fapte generatoare de plus-valoare în societate."
+    },
+    {
+      "time": "14:50",
+      "title": "Exclusiv VIP",
+      "details": "Lumea mondenă îşi deschide larg uşile şi îi invită în culisele ei pe telespectatorii Prima TV. Moderatorul emisiunii  este pregătit să îi descoasă pe invitaţi şi să le afle toate secretele. Exclusivităţi, momente emoţionante, discuţii între prieteni, voie bună şi relaxare!"
+    },
+    {
+      "time": "16:45",
+      "title": "Elisa",
+      "details": "Frumoasa Elisa Scalzi, dama de companie\na contesei Ristori, se îndrăgosteşte de fiul acesteia, Fabrizio. Din\npăcate, diferenţa mare de rang şi de avere face imposibilă căsătoria\ncelor doi tineri. Intrigile familiei îi vor pune la încercare pe Elisa\nşi Fabrizio, care vor trece prin nenumărate aventuri până să-şi\ngăsească fericirea. Dar, în cele din urmă, în ciuda diferenţelor\nsociale şi a imixtiunilor celor răuvoitori, dragostea va iesi\ntriumfătoare."
+    },
+    {
+      "time": "17:50",
+      "title": "Focus sport",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Focus 18",
+      "details": "La Focus 18, cel mai important jurnal de ştiri, telespectatorii pot urmări, în fiecare zi, atât materiale în exclusivitate, cât şi rubrici dedicate sau reportaje speciale."
+    },
+    {
+      "time": "19:15",
+      "title": "Mr Bean Live action",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Pintea",
+      "details": "Pintea se intoarce in satul natal. Moartea parintilor si imaginea satenilor il determina sa treaca la haiducie. Are cunostinte de tactica si strategie militara. Dragostea pentru Iza îi înnobileaza sufletul si întregesc portretul de erou nemuritor."
+    },
+    {
+      "time": "22:15",
+      "title": "Secretele președintelui",
+      "details": ""
+    },
+    {
+      "time": "23:30",
+      "title": "50/50",
+      "details": "Un format dinamic, rapid şi captivant, 50:50 aduce în prim-plan doi concurenţi care se confruntă într-o competiţie unde fiecare întrebare contează, iar şansele de câştig sunt mereu egale: 50% – 50%. Tot jocul se învârte în jurul numărului 50."
+    },
+    {
+      "time": "00:45",
+      "title": "Exclusiv VIP",
+      "details": "Lumea mondenă îşi deschide larg uşile şi îi invită în culisele ei pe telespectatorii Prima TV. Moderatorul emisiunii  este pregătit să îi descoasă pe invitaţi şi să le afle toate secretele. Exclusivităţi, momente emoţionante, discuţii între prieteni, voie bună şi relaxare!"
+    },
+    {
+      "time": "02:30",
+      "title": "Alege rețeta națională",
+      "details": "Primul concurs culinar TV în care orice bucătar amator are șansa de a demonstra, chiar la el acasă, că preparatul său numărul 1 merită să fie numit Rețetă Națională. Este prima competiție de gătit preparate tradiționale, în care concurenții se notează reciproc, ceea ce mărește suspansul și ascute rivalitatea, iar „instanța supremă”, Horia Vîrlan, are drept de veto prin propriile lui note, care pot răsturna oricând clasamentul."
+    },
+    {
+      "time": "04:30",
+      "title": "Life & Style cu Maria Andrei",
+      "details": "Emisiunea le propune telespectatorilor să redescopere destinații bine cunoscute, dar și rute alternative, să cunoască oameni deosebiți și să le afle poveștile, rețetele gastronomice și produsele locale premiate. Maria Andrei mai aduce în atenția publicului știri pertinente și autentice cu ajutorul unor specialiști respectați, și îi ajută să fie la curent cu ultimele tendințe în domeniul life & style."
+    },
+    {
+      "time": "05:00",
+      "title": "La promesa",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Focus",
+      "details": "Emisiunea Focus este setată pe ştiri relevante pentru fiecare, pe informaţia esenţială, corectă şi obiectivă, pe poveşti şi fapte generatoare de plus-valoare în societate."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "station": "BBC First",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 24,
+  "programs": [
+    {
+      "time": "08:00",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "09:05",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "10:15",
+      "title": "Cina de vineri",
+      "details": ""
+    },
+    {
+      "time": "10:45",
+      "title": "Cina de vineri",
+      "details": ""
+    },
+    {
+      "time": "11:20",
+      "title": "Galeriile Paradise",
+      "details": ""
+    },
+    {
+      "time": "12:25",
+      "title": "Galeriile Paradise",
+      "details": ""
+    },
+    {
+      "time": "13:35",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "14:45",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "15:45",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "16:50",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "17:50",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "18:50",
+      "title": "Strada Speranței",
+      "details": ""
+    },
+    {
+      "time": "19:50",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "21:00",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Misterul lacului",
+      "details": "Serialul lui Jane Campion începe cu personajul femeii-detectiv de la poliţia din Sydney - Robin Griffin, întoarsă acasă pentru a fi alături de mama sa aflată pe moarte, doar pentru a avea de-a face cu  fiica unui infractor de prin partea locului"
+    },
+    {
+      "time": "23:10",
+      "title": "Misterul lacului",
+      "details": "Serialul lui Jane Campion începe cu personajul femeii-detectiv de la poliţia din Sydney - Robin Griffin, întoarsă acasă pentru a fi alături de mama sa aflată pe moarte, doar pentru a avea de-a face cu  fiica unui infractor de prin partea locului"
+    },
+    {
+      "time": "00:25",
+      "title": "Martor tăcut",
+      "details": "Presupusa sinucidere a sotiei unui consilier guvernamental se dovedeste a fi o crima planuita cu grija, iar vinovatul este descoperit tot cu ajutorul medicinei legale. Intre timp, dr. Sam Ryan preocupata si de cazul ciudat al unei calugarite vizionare ce urmeaza a fi sanctificata, ca si de propriile sale probleme grave de sanatate."
+    },
+    {
+      "time": "01:30",
+      "title": "Martor tăcut",
+      "details": "Presupusa sinucidere a sotiei unui consilier guvernamental se dovedeste a fi o crima planuita cu grija, iar vinovatul este descoperit tot cu ajutorul medicinei legale. Intre timp, dr. Sam Ryan preocupata si de cazul ciudat al unei calugarite vizionare ce urmeaza a fi sanctificata, ca si de propriile sale probleme grave de sanatate."
+    },
+    {
+      "time": "02:30",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "03:15",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "04:10",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "04:55",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "05:35",
+      "title": "Cina de vineri",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Moarte în Paradis",
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "station": "PRO TV",
+  "day": "Duminică",
+  "date": "2026-12-20",
+  "program_count": 19,
+  "programs": [
+    {
+      "time": "06:00",
+      "title": "Lecții de viață",
+      "details": "E33 - Jackpot"
+    },
+    {
+      "time": "07:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Doctor de bine",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Umami: al 5-lea gust",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Super Mario Bros: Filmul",
+      "details": ""
+    },
+    {
+      "time": "12:55",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Apropo TV",
+      "details": ""
+    },
+    {
+      "time": "14:00",
+      "title": "Crăciunul cu familia Krank",
+      "details": ""
+    },
+    {
+      "time": "16:00",
+      "title": "Singur acasa 3",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Romania, te iubesc!",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "19:45",
+      "title": "Stirile Sportive",
+      "details": ""
+    },
+    {
+      "time": "19:55",
+      "title": "Vremea",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Ramon 2",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Togo",
+      "details": ""
+    },
+    {
+      "time": "00:15",
+      "title": "Apropo TV",
+      "details": ""
+    },
+    {
+      "time": "01:15",
+      "title": "Crăciunul cu familia Krank",
+      "details": ""
+    },
+    {
+      "time": "03:00",
+      "title": "Super Mario Bros: Filmul",
+      "details": ""
+    },
+    {
+      "time": "04:30",
+      "title": "Umami: al 5-lea gust",
+      "details": ""
+    }
+  ]
+}

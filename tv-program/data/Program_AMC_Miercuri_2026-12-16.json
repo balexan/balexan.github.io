@@ -1,0 +1,73 @@
+{
+  "station": "AMC",
+  "day": "Miercuri",
+  "date": "2026-12-16",
+  "program_count": 13,
+  "programs": [
+    {
+      "time": "08:40",
+      "title": "Misiunea",
+      "details": "Misiunea parintelui Gabriel este aceea de a converti indienii sud-americani la crestinism. Insa el mai ajuta si alte persoane, cum ar fi Mendoza, care are constiinta foarte incarcata."
+    },
+    {
+      "time": "11:10",
+      "title": "Domnul Oase 2",
+      "details": "Hekule, regele teritoriului Kuvukiland\nprimeşte o nestemată de la muribundul Kunji Balanadin. Preţioasa piatră\nprimită este, însă, blestemată, cauzându-i bărbatului\nepisoade ce trădează o gravă posesiune din partea maleficului spirit  Kunji."
+    },
+    {
+      "time": "13:20",
+      "title": "Armura Divina II",
+      "details": "Jackie este un agent folosit in misiunile periculoase, acum are o misiune speciala. Guvernul il insarcineaza sa gaseasca o mare cantitate de aur despre care sunt informatii ca ar fi fost lasata de nazisti in nordul Africii, cu 40 de ani in urma."
+    },
+    {
+      "time": "15:50",
+      "title": "Echipa Sfarmă-Tot",
+      "details": "The Longest Yard este remake-ul filmului din"
+    },
+    {
+      "time": "18:15",
+      "title": "Un polițist cu capsa pusă",
+      "details": "Hubert (Jean Reno) e un inspector de politie ce adoptã metode de investigare dure, desi are inimã de aur. Dupã ce îl bate mãr pe fiul prefectului, ia o vacantã. Apoi primeste un telefon si un notar îi dă o veste despre Miko, o femeie din trecutul lui"
+    },
+    {
+      "time": "20:00",
+      "title": "Închisoarea iadului",
+      "details": "Cea mai recenta productie cu legendarul Van Damme protagonist, acest thriller a fost finalizat la inceputul acestui an. Van Damme e un expert in forari petroliere care este condamnat la inchisoare dupa ce l-a ucis pe violatorul care i-a omorat sotia."
+    },
+    {
+      "time": "22:00",
+      "title": "După gratii",
+      "details": "Cu 6 luni inainte de a fi eliberat, Leone e transferat la o alta inchisoare. Directorul, Drumgoole, e hotarat sa-i faca viata imposibila. Ar face orice pentru a-l \"ajuta\" pe Leone sa calce stramb, pentru a-i asigura apoi o sedere definitivă acolo."
+    },
+    {
+      "time": "00:25",
+      "title": "Asasinul mafiei",
+      "details": "După ce supravieţuieşte unei tentative de asasinat comisă de fostul lui partener, ofiţerul Cliff Garrett (Chuck Norris) pune la cale un plan elaborat de răzbunare, infiltrându-se în lumea crimei sub acoperirea unui asasin plătit"
+    },
+    {
+      "time": "02:25",
+      "title": "Gasoline Alley: Anchetă explozivă",
+      "details": "Un bărbat implicat în omuciderea a trei starlete de la Hollywood începe propria investigație. El îi recrutează pe cei doi detectivi care îl urmăresc, pentru a demasca o conspirație mai explozivă decât și-ar fi imaginat oricare dintre ei."
+    },
+    {
+      "time": "04:20",
+      "title": "Gamer - Jocul supraviețuirii",
+      "details": "În viitorul apropiat, jocurile de strategie ajung la un cu totul alt nivel: jucătorii nu mai controlează entităţi virtuale, ci chiar oameni în carne şi oase, în lupte pe viaţă şi pe moarte. Kable (Gerard Butler) este cel mai bine cotat jucător."
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:45",
+      "title": "Close Up",
+      "details": ""
+    }
+  ]
+}

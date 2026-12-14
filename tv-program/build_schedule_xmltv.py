@@ -1,0 +1,496 @@
+#!/usr/bin/env python3
+"""
+Generate the XMLTV schedule viewer (Program_TV_xmltv.html).
+
+Unlike build_schedule_html.py, this page embeds *no* data. It is a static shell
+that, at runtime, fetches the split JSON produced by split_xmltv.py:
+
+    data_xml/channels.json      -> the channel picker (all channels + icon path)
+    data_xml/<id>.json          -> fetched lazily, only when a channel is picked
+
+Because it uses fetch(), the page must be opened over http, not file:// — run a
+local server from the project root, e.g.:
+
+    python3 -m http.server 8000
+    # then open http://localhost:8000/Program_TV_xmltv.html
+
+Clicking "Program TV" opens a searchable list of every channel; the chosen set
+renders as columns and is saved in localStorage. The look (CSS) is shared with
+build_schedule_html.py so both pages stay identical.
+
+Usage:
+    python3 build_schedule_xmltv.py        # writes Program_TV_xmltv.html
+"""
+
+import json
+import os
+
+import build_schedule_html as V  # reuse the shared CSS
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FAVS_FILE = os.path.join(HERE, "favourites.json")
+
+# Reuse the exact CSS block from the main viewer (its PAGE uses doubled braces
+# for str.format; we don't format here, so turn them back into single braces).
+_SHARED_CSS = (
+    V.PAGE[V.PAGE.index("<style>") + len("<style>"):V.PAGE.index("</style>")]
+    .replace("{{", "{").replace("}}", "}")
+)
+
+PICKER_CSS = """
+  .epg-title { flex: 0 0 auto; cursor: pointer; font: inherit; font-size: 20px;
+    font-weight: 750; padding: 0; border: 0; background: transparent; color: inherit; }
+  .epg-title:hover { color: var(--accent); }
+  .hint { padding: 16px 24px; color: var(--muted); font-size: 15px; }
+  .picker { position: fixed; inset: 0; background: rgba(0,0,0,.35);
+    display: flex; align-items: flex-start; justify-content: center; z-index: 50; }
+  .picker.hidden { display: none; }
+  .picker-box { background: #fff; margin-top: 40px; width: min(720px, 92vw);
+    max-height: 84vh; display: flex; flex-direction: column; border-radius: 10px;
+    overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+  .picker-head { display: flex; gap: 8px; align-items: center; padding: 12px;
+    border-bottom: 1px solid var(--line); }
+  .picker-head input { flex: 1 1 auto; min-width: 0; padding: 7px 10px;
+    border: 1px solid #a9b6c7; border-radius: 8px; font: inherit; }
+  .picker-head button { flex: 0 0 auto; padding: 7px 12px; border: 1px solid var(--accent);
+    background: #fff; color: var(--accent); border-radius: 8px; font: inherit; cursor: pointer; }
+  .picker-head #pick-close { background: var(--accent); color: #fff; }
+  .picker-count { flex: 0 0 auto; color: var(--muted); font-size: 13px; }
+  .picker-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 2px; }
+  .pick-item label { display: flex; align-items: center; gap: 8px; padding: 6px 8px;
+    border-radius: 6px; cursor: pointer; }
+  .pick-item label:hover { background: var(--bar-soft); }
+  .pick-item input { flex: 0 0 auto; }
+  .pick-logo { flex: 0 0 auto; width: 28px; height: 20px; object-fit: contain; background: #fff; }
+  .pick-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pick-item.hide { display: none; }
+"""
+
+BODY = """
+<body>
+<header class="page">
+  <div class="firstline">
+    <button type="button" id="epg-title" class="epg-title">Program TV</button>
+    <button type="button" id="day-toggle" class="day-toggle">Azi</button>
+    <div class="stations"></div>
+    <div class="days hidden"></div>
+  </div>
+</header>
+<div class="hint" id="hint">Alege canale din „Program TV”.</div>
+<div class="boards" id="boards"></div>
+
+<div id="picker" class="picker hidden">
+  <div class="picker-box">
+    <div class="picker-head">
+      <input id="picker-search" type="search" placeholder="Caută canal…" autocomplete="off">
+      <span class="picker-count" id="picker-count"></span>
+      <button type="button" id="pick-all">Toate</button>
+      <button type="button" id="pick-none">Niciunul</button>
+      <button type="button" id="pick-close">OK</button>
+    </div>
+    <ul id="picker-list" class="picker-list"></ul>
+  </div>
+</div>
+<script>
+__SCRIPT__
+</script>
+</body>
+</html>
+"""
+
+SCRIPT = r"""
+(function () {
+  var DATA_DIR = 'data_xml/';
+  var SEL_KEY = 'tvmania-xml-selection';
+  var TZ_KEY = 'tvmania-tz';
+  var DAY_START = 6 * 60;
+
+  var channels = [], chById = {}, days = [], dayNames = {};
+  var progCache = {};            // id -> { date: [ [min, title, details], ... ] }
+  var DEFAULTS = __DEFAULT_SELECTION__;   // favourites, used before any saved pick
+  var selection = DEFAULTS.slice();       // array of channel ids the user picked
+  var hidden = new Set();                 // quick-filter: selected but temporarily hidden
+  var currentHour = null, activeDate = null, tz = -1;
+
+  try { var s = localStorage.getItem(TZ_KEY); if (s !== null) tz = clamp(parseInt(s, 10) || 0); } catch (e) {}
+  // A saved selection (even an empty one) wins; only fall back to favourites
+  // when the user has never chosen.
+  try { var ss = localStorage.getItem(SEL_KEY); if (ss !== null) selection = JSON.parse(ss) || []; } catch (e) {}
+
+  var boardsEl = document.getElementById('boards');
+  var hintEl = document.getElementById('hint');
+  var dayToggle = document.getElementById('day-toggle');
+  var daysSel = document.querySelector('.days');
+  var stationsRow = document.querySelector('.stations');
+
+  function clamp(v) { return Math.max(-12, Math.min(12, v)); }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function tvMin(m) { return (m - DAY_START + 1440) % 1440; }
+  function addDays(iso, n) {
+    var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+  function roParts() {
+    var o = {};
+    try {
+      new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Bucharest',
+        year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false })
+        .formatToParts(new Date()).forEach(function (p) { o[p.type] = p.value; });
+    } catch (e) {
+      var n = new Date();
+      o.year = n.getFullYear(); o.month = pad2(n.getMonth() + 1);
+      o.day = pad2(n.getDate()); o.hour = pad2(n.getHours());
+    }
+    return o;
+  }
+  function tvTodayIso() {
+    var o = roParts(); var iso = o.year + '-' + o.month + '-' + o.day;
+    return (parseInt(o.hour, 10) % 24) < 6 ? addDays(iso, -1) : iso;
+  }
+  function nowHourRo() { return parseInt(roParts().hour, 10) % 24; }
+
+  // ---- boot: load the index, then render the saved selection ---------------
+  fetch(DATA_DIR + 'channels.json').then(function (r) { return r.json(); }).then(function (idx) {
+    channels = idx.channels; days = idx.days; dayNames = idx.day_names;
+    channels.forEach(function (c) { chById[c.id] = c; });
+    activeDate = pickActiveDate();
+    selection = selection.filter(function (id) { return chById[id] && chById[id].count; });
+    currentHour = nowHourRo();
+    buildDayControls();
+    buildPicker();
+    renderSelection();
+  }).catch(function (e) {
+    hintEl.textContent = 'Nu pot încărca data_xml/channels.json — rulează scriptul printr-un server web.';
+  });
+
+  function pickActiveDate() {
+    var t = tvTodayIso();
+    if (days.indexOf(t) >= 0) return t;
+    for (var i = 0; i < days.length; i++) if (days[i] >= t) return days[i];
+    return days[0];
+  }
+
+  // ---- per-channel data (lazy) ---------------------------------------------
+  function ensureData(ids) {
+    var need = ids.filter(function (id) { return !progCache[id] && chById[id] && chById[id].file; });
+    return Promise.all(need.map(function (id) {
+      return fetch(DATA_DIR + chById[id].file).then(function (r) { return r.json(); })
+        .then(function (j) {
+          var out = {};
+          Object.keys(j.dates).forEach(function (d) {
+            out[d] = j.dates[d].map(function (p) {
+              var hm = p.time.split(':');
+              return [(+hm[0]) * 60 + (+hm[1]), p.title, p.details || ''];
+            });
+          });
+          progCache[id] = out;
+        }).catch(function () { progCache[id] = {}; });
+    }));
+  }
+
+  function tvDay(id, date) {
+    var byd = progCache[id] || {}, next = addDays(date, 1);
+    var out = [];
+    (byd[date] || []).forEach(function (p) { if (p[0] >= DAY_START) out.push(p); });
+    (byd[next] || []).forEach(function (p) { if (p[0] < DAY_START) out.push(p); });
+    return out;
+  }
+
+  // ---- rendering ------------------------------------------------------------
+  function selectedChannels() {
+    var set = {}; selection.forEach(function (id) { set[id] = 1; });
+    return channels.filter(function (c) { return set[c.id]; });
+  }
+
+  function renderSelection() {
+    saveSelection();
+    var chs = selectedChannels();
+    hintEl.style.display = chs.length ? 'none' : '';
+    ensureData(chs.map(function (c) { return c.id; })).then(function () {
+      buildBoards(chs);
+      buildStationChips();
+      applyTz();
+      applyFilter();
+      scrollColumnsTo(activeBoard(), currentHour);
+    });
+  }
+
+  // ---- top chip strip: quick show/hide of the selected channels ------------
+  function buildStationChips() {
+    var chs = selectedChannels(), ids = {};
+    chs.forEach(function (c) { ids[c.id] = 1; });
+    Array.from(hidden).forEach(function (id) { if (!ids[id]) hidden.delete(id); });
+    stationsRow.innerHTML = '';
+    if (!chs.length) return;
+    var all = document.createElement('button');
+    all.type = 'button'; all.className = 'st-btn'; all.dataset.all = ''; all.textContent = 'Toate';
+    all.addEventListener('click', toggleAll);
+    stationsRow.appendChild(all);
+    chs.forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'st-btn'; b.dataset.station = c.id; b.textContent = c.name;
+      b.addEventListener('click', function () { clickChip(c.id); });
+      stationsRow.appendChild(b);
+    });
+  }
+
+  function clickChip(id) {
+    if (hidden.size === 0) {                       // all shown -> isolate this one
+      selectedChannels().forEach(function (c) { if (c.id !== id) hidden.add(c.id); });
+    } else {                                       // otherwise just toggle it
+      if (hidden.has(id)) hidden.delete(id); else hidden.add(id);
+    }
+    applyFilter(); scrollColumnsTo(activeBoard(), currentHour);
+  }
+
+  function toggleAll() {
+    if (hidden.size === 0) selectedChannels().forEach(function (c) { hidden.add(c.id); });
+    else hidden.clear();
+    applyFilter(); scrollColumnsTo(activeBoard(), currentHour);
+  }
+
+  function applyFilter() {
+    document.querySelectorAll('.col').forEach(function (c) {
+      c.classList.toggle('hidden', hidden.has(c.dataset.station));
+    });
+    document.querySelectorAll('.st-btn[data-station]').forEach(function (b) {
+      b.classList.toggle('active', !hidden.has(b.dataset.station));
+    });
+    var allBtn = stationsRow.querySelector('.st-btn[data-all]');
+    if (allBtn) allBtn.classList.toggle('active', hidden.size === 0);
+  }
+
+  function railHours() { var h = []; for (var i = 6; i < 30; i++) h.push(i % 24); return h; }
+
+  function buildRail() {
+    var aside = document.createElement('aside'); aside.className = 'rail';
+    aside.innerHTML = '<header class="rail-head" title="Setează fusul orar (−12 … +12)">' +
+      '<span class="tz-ora">Ora</span><span class="tz-label"></span></header>';
+    var ul = document.createElement('ul'); ul.className = 'hours';
+    railHours().forEach(function (h) {
+      var li = document.createElement('li'); li.dataset.hour = h;
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = pad2(h);
+      li.appendChild(b); ul.appendChild(li);
+    });
+    aside.appendChild(ul);
+    aside.querySelector('.rail-head').addEventListener('click', setTz);
+    ul.querySelectorAll('li').forEach(function (li) {
+      li.addEventListener('click', function () {
+        currentHour = parseInt(li.dataset.hour, 10);
+        scrollColumnsTo(li.closest('.board'), currentHour);
+      });
+    });
+    return aside;
+  }
+
+  function buildColumn(ch, date) {
+    var sec = document.createElement('section'); sec.className = 'col'; sec.dataset.station = ch.id;
+    var head = document.createElement('header'); head.className = 'col-head';
+    var h2 = document.createElement('h2'); h2.textContent = ch.name; head.appendChild(h2);
+    if (ch.icon) { var img = document.createElement('img'); img.className = 'col-logo'; img.src = ch.icon; img.alt = ''; head.appendChild(img); }
+    sec.appendChild(head);
+    var ul = document.createElement('ul'); ul.className = 'shows';
+    tvDay(ch.id, date).forEach(function (p) {
+      var li = document.createElement('li'); li.className = 'show';
+      li.dataset.hour = Math.floor(p[0] / 60); li.dataset.min = p[0];
+      var t = document.createElement('div'); t.className = 'time';
+      var body = document.createElement('div'); body.className = 'body';
+      var ti = document.createElement('div'); ti.className = 'title'; ti.textContent = p[1]; body.appendChild(ti);
+      if (p[2]) { var de = document.createElement('div'); de.className = 'details'; de.textContent = p[2]; body.appendChild(de); }
+      li.appendChild(t); li.appendChild(body); ul.appendChild(li);
+    });
+    var sp = document.createElement('li'); sp.className = 'spacer'; sp.setAttribute('aria-hidden', 'true');
+    ul.appendChild(sp);
+    sec.appendChild(ul);
+    return sec;
+  }
+
+  function buildBoards(chs) {
+    boardsEl.innerHTML = '';
+    days.forEach(function (date) {
+      var board = document.createElement('section');
+      board.className = 'board' + (date === activeDate ? '' : ' hidden');
+      board.dataset.day = date;
+      board.appendChild(buildRail());
+      chs.forEach(function (ch) { board.appendChild(buildColumn(ch, date)); });
+      boardsEl.appendChild(board);
+    });
+  }
+
+  function activeBoard() { return document.querySelector('.board:not(.hidden)'); }
+
+  // ---- timezone labels ------------------------------------------------------
+  function applyTz() {
+    document.querySelectorAll('li.show').forEach(function (li) {
+      var m = parseInt(li.dataset.min, 10);
+      if (isNaN(m)) return;
+      var h = (Math.floor(m / 60) + tz + 24) % 24;
+      var t = li.querySelector('.time');
+      if (t) t.textContent = h + '.' + pad2(m % 60);
+    });
+    document.querySelectorAll('.hours li').forEach(function (li) {
+      var h = (parseInt(li.dataset.hour, 10) + tz + 24) % 24;
+      var b = li.querySelector('button'); if (b) b.textContent = pad2(h);
+    });
+    document.querySelectorAll('.tz-label').forEach(function (el) {
+      el.textContent = tz === 0 ? '' : (tz > 0 ? '+' + tz : '' + tz);
+    });
+  }
+  function setTz() {
+    var input = prompt('Fus orar față de ora României (-12 … +12):', tz);
+    if (input === null) return;
+    var v = parseInt(input, 10); if (isNaN(v)) return;
+    tz = clamp(v);
+    try { localStorage.setItem(TZ_KEY, tz); } catch (e) {}
+    applyTz();
+  }
+
+  // ---- scroll columns to the hour on air ------------------------------------
+  function scrollColumnsTo(board, hour) {
+    if (!board || hour === null) return;
+    var targetTv = tvMin(hour * 60);
+    board.querySelectorAll('.col:not(.hidden) .shows').forEach(function (shows) {
+      var items = shows.querySelectorAll('li.show'), target = null;
+      for (var i = 0; i < items.length; i++) {
+        var m = parseInt(items[i].dataset.min, 10);
+        if (isNaN(m)) continue;
+        if (tvMin(m) <= targetTv) target = items[i]; else break;
+      }
+      if (!target && items.length) target = items[0];
+      if (target) shows.scrollTop = target.offsetTop;
+    });
+    board.querySelectorAll('.hours li').forEach(function (li) {
+      li.classList.toggle('active', li.dataset.hour === String(hour));
+    });
+    var rail = board.querySelector('.hours');
+    var active = rail && rail.querySelector('li[data-hour="' + hour + '"]');
+    if (active) rail.scrollTop = active.offsetTop;
+  }
+
+  // ---- day controls ---------------------------------------------------------
+  function dayLabel(date) { return dayNames[date] + ' ' + parseInt(date.slice(8, 10), 10); }
+
+  function buildDayControls() {
+    daysSel.innerHTML = '';
+    var today = tvTodayIso();
+    days.forEach(function (date) {
+      var b = document.createElement('button'); b.type = 'button';
+      b.className = 'day-btn' + (date === activeDate ? ' active' : '');
+      b.dataset.day = date; b.textContent = dayLabel(date);
+      if (date === today) b.dataset.today = '';
+      b.addEventListener('click', function () {
+        showDay(date); closeSelector();
+        dayToggle.textContent = (this.dataset.today !== undefined) ? 'Azi' : this.textContent;
+      });
+      daysSel.appendChild(b);
+    });
+    dayToggle.textContent = (activeDate === today) ? 'Azi' : dayLabel(activeDate);
+  }
+
+  function showDay(date) {
+    activeDate = date;
+    document.querySelectorAll('.board').forEach(function (b) {
+      b.classList.toggle('hidden', b.dataset.day !== date);
+    });
+    document.querySelectorAll('.day-btn').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.day === date);
+    });
+    scrollColumnsTo(activeBoard(), currentHour);
+  }
+
+  function openSelector() { daysSel.classList.remove('hidden'); stationsRow.classList.add('hidden'); }
+  function closeSelector() { daysSel.classList.add('hidden'); stationsRow.classList.remove('hidden'); }
+  dayToggle.addEventListener('click', function () {
+    if (daysSel.classList.contains('hidden')) openSelector(); else closeSelector();
+  });
+
+  // ---- channel picker -------------------------------------------------------
+  var picker = document.getElementById('picker');
+  var pickerList = document.getElementById('picker-list');
+  var pickerCount = document.getElementById('picker-count');
+
+  function saveSelection() {
+    try { localStorage.setItem(SEL_KEY, JSON.stringify(selection)); } catch (e) {}
+    if (pickerCount) pickerCount.textContent = selection.length + ' alese';
+  }
+
+  function buildPicker() {
+    pickerList.innerHTML = '';
+    channels.forEach(function (c) {
+      if (!c.count) return;  // channels without programmes aren't selectable
+      var li = document.createElement('li'); li.className = 'pick-item';
+      li.dataset.name = c.name.toLowerCase();
+      var lab = document.createElement('label');
+      var cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = c.id;
+      cb.checked = selection.indexOf(c.id) >= 0;
+      cb.addEventListener('change', function () { toggleChannel(c.id, cb.checked); });
+      lab.appendChild(cb);
+      if (c.icon) { var img = document.createElement('img'); img.className = 'pick-logo'; img.src = c.icon; img.alt = ''; lab.appendChild(img); }
+      var sp = document.createElement('span'); sp.className = 'pick-name'; sp.textContent = c.name;
+      lab.appendChild(sp); li.appendChild(lab); pickerList.appendChild(li);
+    });
+    saveSelection();
+  }
+
+  function toggleChannel(id, on) {
+    var i = selection.indexOf(id);
+    if (on && i < 0) selection.push(id);
+    else if (!on && i >= 0) selection.splice(i, 1);
+    renderSelection();
+  }
+
+  function setAll(on) {
+    selection = on ? channels.filter(function (c) { return c.count; }).map(function (c) { return c.id; }) : [];
+    pickerList.querySelectorAll('input[type=checkbox]').forEach(function (cb) { cb.checked = on; });
+    renderSelection();
+  }
+
+  document.getElementById('epg-title').addEventListener('click', function () { picker.classList.remove('hidden'); });
+  document.getElementById('pick-close').addEventListener('click', function () { picker.classList.add('hidden'); });
+  picker.addEventListener('click', function (e) { if (e.target === picker) picker.classList.add('hidden'); });
+  document.getElementById('pick-all').addEventListener('click', function () { setAll(true); });
+  document.getElementById('pick-none').addEventListener('click', function () { setAll(false); });
+  document.getElementById('picker-search').addEventListener('input', function () {
+    var q = this.value.trim().toLowerCase();
+    pickerList.querySelectorAll('.pick-item').forEach(function (li) {
+      li.classList.toggle('hide', q && li.dataset.name.indexOf(q) < 0);
+    });
+  });
+
+  window.addEventListener('load', function () { scrollColumnsTo(activeBoard(), currentHour); });
+})();
+"""
+
+
+def main():
+    # Favourites become the default selection (before the user picks anything).
+    favourites = []
+    if os.path.exists(FAVS_FILE):
+        with open(FAVS_FILE, encoding="utf-8") as f:
+            favourites = json.load(f)
+    script = SCRIPT.replace("__DEFAULT_SELECTION__", json.dumps(favourites))
+
+    page = (
+        "<!DOCTYPE html>\n<html lang=\"ro\">\n<head>\n"
+        "<meta charset=\"utf-8\">\n"
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+        "<title>Program TV — XMLTV</title>\n"
+        "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
+        "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n"
+        "<link href=\"https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700;900&display=swap\" rel=\"stylesheet\">\n"
+        "<style>" + _SHARED_CSS + PICKER_CSS + "</style>\n</head>"
+        + BODY.replace("__SCRIPT__", script)
+    )
+    out = os.path.join(HERE, "Program_TV_xmltv.html")
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(page)
+    print("Wrote Program_TV_xmltv.html (static shell; fetches data_xml/ at runtime; "
+          f"{len(favourites)} favourites as default).")
+    print("Serve it, then open the printed URL:")
+    print("  python3 -m http.server 8000")
+    print("  http://localhost:8000/Program_TV_xmltv.html")
+
+
+if __name__ == "__main__":
+    main()

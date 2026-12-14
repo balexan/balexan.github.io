@@ -1,0 +1,138 @@
+{
+  "station": "BBC First",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 26,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "08:00",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "09:10",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "10:20",
+      "title": "Ghosts",
+      "details": "Sam și Jay află că au moștenit un conac. Cei doi vizitează domeniul și încep să se gândească să deschidă un bed&breakfast. Ce nu știu ei este câ în conac își fac veacul opt fantome care nu sunt încântați de deschiderea unui hotel pe teritoriul \"lor\"."
+    },
+    {
+      "time": "10:55",
+      "title": "Ghosts",
+      "details": "Sam și Jay află că au moștenit un conac. Cei doi vizitează domeniul și încep să se gândească să deschidă un bed&breakfast. Ce nu știu ei este câ în conac își fac veacul opt fantome care nu sunt încântați de deschiderea unui hotel pe teritoriul \"lor\"."
+    },
+    {
+      "time": "11:35",
+      "title": "Dickensian",
+      "details": ""
+    },
+    {
+      "time": "12:35",
+      "title": "Dickensian",
+      "details": ""
+    },
+    {
+      "time": "13:35",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "14:45",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "15:45",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "16:45",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "17:50",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "18:50",
+      "title": "Strada Speranței",
+      "details": ""
+    },
+    {
+      "time": "19:50",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "21:00",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Martor tăcut",
+      "details": "Presupusa sinucidere a sotiei unui consilier guvernamental se dovedeste a fi o crima planuita cu grija, iar vinovatul este descoperit tot cu ajutorul medicinei legale. Intre timp, dr. Sam Ryan preocupata si de cazul ciudat al unei calugarite vizionare ce urmeaza a fi sanctificata, ca si de propriile sale probleme grave de sanatate."
+    },
+    {
+      "time": "23:10",
+      "title": "Martor tăcut",
+      "details": "Presupusa sinucidere a sotiei unui consilier guvernamental se dovedeste a fi o crima planuita cu grija, iar vinovatul este descoperit tot cu ajutorul medicinei legale. Intre timp, dr. Sam Ryan preocupata si de cazul ciudat al unei calugarite vizionare ce urmeaza a fi sanctificata, ca si de propriile sale probleme grave de sanatate."
+    },
+    {
+      "time": "00:20",
+      "title": "Luther",
+      "details": "Mini-seria Luther spune povestea detectivului John Luther, interpretat de Idris Elba, un om cam sărit de pe fix, dar cu sclipiri de geniu în meseria lui de investigator"
+    },
+    {
+      "time": "01:25",
+      "title": "Luther",
+      "details": "Mini-seria Luther spune povestea detectivului John Luther, interpretat de Idris Elba, un om cam sărit de pe fix, dar cu sclipiri de geniu în meseria lui de investigator"
+    },
+    {
+      "time": "02:30",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "03:15",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "04:00",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "04:45",
+      "title": "Strada Speranței",
+      "details": ""
+    },
+    {
+      "time": "05:30",
+      "title": "Ghosts",
+      "details": "Sam și Jay află că au moștenit un conac. Cei doi vizitează domeniul și încep să se gândească să deschidă un bed&breakfast. Ce nu știu ei este câ în conac își fac veacul opt fantome care nu sunt încântați de deschiderea unui hotel pe teritoriul \"lor\"."
+    },
+    {
+      "time": "06:00",
+      "title": "Doar suntem familie!",
+      "details": "Familia Jessop se confruntă cu (ne)norocurile cotidiene ale vieții de familie – de la noi locuri de muncă până la răpirea câinilor. O comedie cu Tom Basden, Jim Howick, Alison Steadman și Katherine Parkinson."
+    },
+    {
+      "time": "06:35",
+      "title": "Doar suntem familie!",
+      "details": "Familia Jessop se confruntă cu (ne)norocurile cotidiene ale vieții de familie – de la noi locuri de muncă până la răpirea câinilor. O comedie cu Tom Basden, Jim Howick, Alison Steadman și Katherine Parkinson."
+    }
+  ]
+}

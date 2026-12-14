@@ -1,0 +1,123 @@
+{
+  "station": "Happy Channel",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 23,
+  "programs": [
+    {
+      "time": "06:00",
+      "title": "Happy Cafe (r)",
+      "details": ""
+    },
+    {
+      "time": "06:30",
+      "title": "Dragoste și Ură (r)",
+      "details": ""
+    },
+    {
+      "time": "08:30",
+      "title": "Happy Cafe",
+      "details": ""
+    },
+    {
+      "time": "09:00",
+      "title": "Vis de libertate (r)",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Teleshopping",
+      "details": ""
+    },
+    {
+      "time": "10:15",
+      "title": "Între iad și rai (r)",
+      "details": ""
+    },
+    {
+      "time": "12:15",
+      "title": "Teleshopping",
+      "details": ""
+    },
+    {
+      "time": "12:30",
+      "title": "Micuta raza de soare (r)",
+      "details": ""
+    },
+    {
+      "time": "13:30",
+      "title": "Lacrimi la Marea Neagră (r)",
+      "details": ""
+    },
+    {
+      "time": "14:30",
+      "title": "Femeie in infruntarea destinului (r)",
+      "details": ""
+    },
+    {
+      "time": "15:30",
+      "title": "Happy Cafe",
+      "details": ""
+    },
+    {
+      "time": "16:00",
+      "title": "Dragoste și Ură",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Vis de libertate",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Micuța rază de soare",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "O viață nouă",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Femeie in infruntarea destinului",
+      "details": ""
+    },
+    {
+      "time": "23:00",
+      "title": "Lacrimi la Marea Neagră",
+      "details": ""
+    },
+    {
+      "time": "23:59",
+      "title": "Micuța rază de soare (r)",
+      "details": ""
+    },
+    {
+      "time": "01:00",
+      "title": "Dragoste și Ură (r)",
+      "details": ""
+    },
+    {
+      "time": "02:45",
+      "title": "Happy Cafe (r)",
+      "details": ""
+    },
+    {
+      "time": "03:15",
+      "title": "Vis de libertate (r)",
+      "details": ""
+    },
+    {
+      "time": "04:00",
+      "title": "Happy Cafe (r)",
+      "details": ""
+    },
+    {
+      "time": "05:15",
+      "title": "Lacrimi la Marea Neagră (r)",
+      "details": ""
+    }
+  ]
+}

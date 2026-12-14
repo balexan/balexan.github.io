@@ -1,0 +1,78 @@
+{
+  "station": "Kanal D",
+  "day": "Sâmbătă",
+  "date": "2026-12-19",
+  "program_count": 14,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "07:30",
+      "title": "Farah",
+      "details": "„Farah”, o poveste impresionantă despre sacrificiu, curaj și iubire."
+    },
+    {
+      "time": "10:00",
+      "title": "Sport, dieta si o vedetă",
+      "details": "Florentina Opriș are invitați specialiști din domeniul sănătății, diferite vedete și personalități din toate domeniile, pentru ne împărtăși care este stilul lor de viață, dar și sfaturi benefice despre alimentația sănătoasă și sportul de întreținere."
+    },
+    {
+      "time": "10:30",
+      "title": "Asta-i România",
+      "details": "Una dintre cele mai iubite și longevive emisiuni de reportaje, “Asta-i România!”, prezentată de Mihai Ghiță, aduce milioanele de telespectatori mai aproape de realitățile din cele mai diverse locuri din țară."
+    },
+    {
+      "time": "12:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "13:00",
+      "title": "In căutarea adevărului",
+      "details": "Un format încărcat de emoție și suspans, care aduce în prim-plan diverse povești de viață cu adevărat cutremurătoare, în care telespectatorii se pot regăsi."
+    },
+    {
+      "time": "14:45",
+      "title": "ROventura",
+      "details": "Emisiune de reportaje de călătorie ce aduce celor din faţa micilor ecrane frumuseți nebănuite și povești neștiute din România. Prezentată de George Mihai și Andreea Stravoiu"
+    },
+    {
+      "time": "16:00",
+      "title": "Casa iubirii",
+      "details": "7 fete şi 7 băieți intră în \"Casa iubirii\" pentru a-şi găsi dragostea. O călătorie impresionantă pentru găsirea sufletului pereche."
+    },
+    {
+      "time": "18:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "19:00",
+      "title": "Casa iubirii",
+      "details": "7 fete şi 7 băieți intră în \"Casa iubirii\" pentru a-şi găsi dragostea. O călătorie impresionantă pentru găsirea sufletului pereche."
+    },
+    {
+      "time": "22:00",
+      "title": "The Floor",
+      "details": "Se dă startul distracţiei cu “The Floor”!"
+    },
+    {
+      "time": "00:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "01:00",
+      "title": "Casa iubirii",
+      "details": "7 fete şi 7 băieți intră în \"Casa iubirii\" pentru a-şi găsi dragostea. O călătorie impresionantă pentru găsirea sufletului pereche."
+    },
+    {
+      "time": "05:15",
+      "title": "In căutarea adevărului",
+      "details": "Un format încărcat de emoție și suspans, care aduce în prim-plan diverse povești de viață cu adevărat cutremurătoare, în care telespectatorii se pot regăsi."
+    }
+  ]
+}

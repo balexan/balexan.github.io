@@ -1,0 +1,78 @@
+{
+  "station": "Kanal D",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 14,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "In căutarea adevărului",
+      "details": "Un format încărcat de emoție și suspans, care aduce în prim-plan diverse povești de viață cu adevărat cutremurătoare, în care telespectatorii se pot regăsi."
+    },
+    {
+      "time": "08:00",
+      "title": "Follow us",
+      "details": "Ilinca Vandici şi Teo Trandafir îşi dau intâlnire cu publicul în fiecare dimineaţă, de luni până vineri, de la 08:00, la Kanal D"
+    },
+    {
+      "time": "10:00",
+      "title": "Casa iubirii",
+      "details": "7 fete şi 7 băieți intră în \"Casa iubirii\" pentru a-şi găsi dragostea. O călătorie impresionantă pentru găsirea sufletului pereche."
+    },
+    {
+      "time": "12:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "13:00",
+      "title": "In căutarea adevărului",
+      "details": "Un format încărcat de emoție și suspans, care aduce în prim-plan diverse povești de viață cu adevărat cutremurătoare, în care telespectatorii se pot regăsi."
+    },
+    {
+      "time": "15:00",
+      "title": "Jocul cuvintelor cu Dan Negru",
+      "details": "Quiz show-ul fenomen care a transformat limba română într-un spectacol al inteligenței, al emoției si spontaneităţii continuă să facă parte din rutina românilor! Weekendurile verii vor fi şi mai atractive pentru că „Jocul cuvintelor cu Dan Negru” revine cu un nou sezon."
+    },
+    {
+      "time": "16:30",
+      "title": "Casa iubirii",
+      "details": "7 fete şi 7 băieți intră în \"Casa iubirii\" pentru a-şi găsi dragostea. O călătorie impresionantă pentru găsirea sufletului pereche."
+    },
+    {
+      "time": "19:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "20:00",
+      "title": "Farah",
+      "details": "„Farah”, o poveste impresionantă despre sacrificiu, curaj și iubire."
+    },
+    {
+      "time": "23:00",
+      "title": "Prădători de rasă",
+      "details": "O tânără rebelă vrea să salveze câinii abandonați pe o insulă îndepărtată, înă situația ia o întorsătură neașteptată."
+    },
+    {
+      "time": "01:00",
+      "title": "Știrile KANAL D",
+      "details": "O echipă dedicată de reporteri aduce zi de zi in fata telespectatorilor Kanal D, din toate colţurile tarii, ştirile care contează cu adevărat, informația relevantă și cele mai importante subiecte de pe agenda publică. De-a lungul timpului, Stirile Kanal D au fost alături de telespectatori şi prin campanii sociale dedicate sau materiale punctuale, menite să schimbe în bine viaţa comunităţii."
+    },
+    {
+      "time": "02:00",
+      "title": "Casa iubirii",
+      "details": "7 fete şi 7 băieți intră în \"Casa iubirii\" pentru a-şi găsi dragostea. O călătorie impresionantă pentru găsirea sufletului pereche."
+    },
+    {
+      "time": "05:00",
+      "title": "In căutarea adevărului",
+      "details": "Un format încărcat de emoție și suspans, care aduce în prim-plan diverse povești de viață cu adevărat cutremurătoare, în care telespectatorii se pot regăsi."
+    },
+    {
+      "time": "06:30",
+      "title": "Apel la consilier",
+      "details": "Eva Pavel prezintă soluții și tehnologii inovatoare,  interviuri cu renumiți medici din străinătate, răspunsuri la cele mai importante întrebări ce au legătură cu domeniul vast al medicinei."
+    }
+  ]
+}

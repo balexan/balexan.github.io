@@ -1,0 +1,108 @@
+{
+  "station": "PRO TV",
+  "day": "Duminică",
+  "date": "2026-12-13",
+  "program_count": 20,
+  "programs": [
+    {
+      "time": "06:00",
+      "title": "Lecții de viață",
+      "details": "Episodul 138 - Soția vicioasă (partea II)"
+    },
+    {
+      "time": "07:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Doctor de bine",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Umami: al 5-lea gust",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Iepurele-Găină și Hamsterul Întunericului",
+      "details": ""
+    },
+    {
+      "time": "12:45",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Apropo TV",
+      "details": ""
+    },
+    {
+      "time": "14:00",
+      "title": "Mincinosul mincinosilor",
+      "details": ""
+    },
+    {
+      "time": "15:45",
+      "title": "Singur acasa 2 - Pierdut in New York",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Romania, te iubesc!",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "19:30",
+      "title": "Stirile Sportive",
+      "details": ""
+    },
+    {
+      "time": "19:55",
+      "title": "Vremea",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Frăția hoților 2: Pantera",
+      "details": ""
+    },
+    {
+      "time": "22:15",
+      "title": "Barbatul din Toronto",
+      "details": ""
+    },
+    {
+      "time": "00:30",
+      "title": "Apropo TV",
+      "details": ""
+    },
+    {
+      "time": "01:15",
+      "title": "Mincinosul mincinosilor",
+      "details": ""
+    },
+    {
+      "time": "02:45",
+      "title": "Iepurele-Găină și Hamsterul Întunericului",
+      "details": ""
+    },
+    {
+      "time": "04:15",
+      "title": "Doctor de bine",
+      "details": ""
+    },
+    {
+      "time": "04:45",
+      "title": "Umami: al 5-lea gust",
+      "details": ""
+    }
+  ]
+}

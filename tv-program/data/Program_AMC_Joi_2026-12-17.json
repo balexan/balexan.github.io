@@ -1,0 +1,73 @@
+{
+  "station": "AMC",
+  "day": "Joi",
+  "date": "2026-12-17",
+  "program_count": 13,
+  "programs": [
+    {
+      "time": "07:15",
+      "title": "Atlasul norilor",
+      "details": "Cloud Atlas ne va purta în diferite epoci şi ţări, de la insulele Chatham de la jumătatea secolului 19 până într-un viitor îndepărtat, post-apocaliptic, pe urmele a şase reîncarnări ale aceluiaşi suflet."
+    },
+    {
+      "time": "10:35",
+      "title": "Domnul Oase 3",
+      "details": "Un clarvăzător încearcă să-i transmită fiului său înţelepciunea lui."
+    },
+    {
+      "time": "12:10",
+      "title": "Sfârșitul lumii",
+      "details": "O furtuna extrem de puternica stirnita in Chicago, de categoria 7, se raspandeste si provoaca prapad asupra intregii lumi. O echipa de specialisti, coordonata de Judith si Ross, se straduieste sa descopere ce a dus la aparitia furtunii."
+    },
+    {
+      "time": "14:10",
+      "title": "Sfârșitul lumii",
+      "details": "O furtuna extrem de puternica stirnita in Chicago, de categoria 7, se raspandeste si provoaca prapad asupra intregii lumi. O echipa de specialisti, coordonata de Judith si Ross, se straduieste sa descopere ce a dus la aparitia furtunii."
+    },
+    {
+      "time": "16:10",
+      "title": "Băieți buni, băieți răi",
+      "details": "După ce a făcut nouă ani de pușcărie pentru jefuirea Băncii Naționale din Detroit, Joe este eliberat și primul lucru care-l face este să se îndrepte catre Miami în speranța că-și va primi partea cuvenita din cei 20 de milioane de dolari furați."
+    },
+    {
+      "time": "18:15",
+      "title": "Babylon A.D.",
+      "details": "Mercenarul Toorop acceptă o sarcină periculoasă: el trebuie să protejeze o femeie care trebuie să ajunga din Rusia în SUA. Bărbatul habar n-are că femeia ascunde în corp un organism necesar pentru împlinirea unor planuri nebuneşti ale unei secte."
+    },
+    {
+      "time": "20:00",
+      "title": "Crocodilul",
+      "details": "Peter se imbarca la bordul unui vas care facea croaziere in zonele salbatice din aceea regiune. Acolo o cunoaste pe Kate, ghidul grupului. Insa, ceea ce parea o excursie de vis, se va transforma in cosmar cand vasul e lovit de un animal misterios."
+    },
+    {
+      "time": "22:00",
+      "title": "Pus pe jar",
+      "details": "In Mexico City, un fost puscas marin jura razbunare contra teroristilor care o rapesc pe fata al carui bodyguard era. O vanatoare in cautarea adevarului si pentru razbunare incepe."
+    },
+    {
+      "time": "01:15",
+      "title": "Desperado",
+      "details": "Banderas interpretează rolul unui mariachi, un soi de menestrel modern. În încercarea de a se răzbuna pe infamul boss al cartelului de droguri mexican, cântăreţul se vede prizonier într-o lume dură în care rafalele de gloanţe fac parte din cotidian."
+    },
+    {
+      "time": "03:20",
+      "title": "Negociatorul",
+      "details": "Negociatorul lui F.Gary Gary nu este o fictiune. Personajul a existat in realitate si a fost angajat al FBI, dar felul in care il portretizeaza maestrul Samuel L. Jackson face dintr-un personaj puternic o adevarata legenda."
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:45",
+      "title": "Un oaspete de Crăciun",
+      "details": "O familie aflata in doliu dupa moartea unui fiu in Razboiul din Golf, este hotarata sa readuca bucuria in casa pentru Craciunul ce se apropie. Aceasta se intampla intr-un fel total neasteptat dupa ce il invita pentru sarbatori pe un misterios strain."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "station": "FILM CAFE",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 13,
+  "programs": [
+    {
+      "time": "07:05",
+      "title": "King Kong trăiește",
+      "details": "Kong cade din turnurile gemene dar supravietuieste. Cu toate acestea, inima lui este slabita, așa că este înlocuită cu una artificială. Totul este bine până când simte că există undeva o femela și pleaca sa o caute."
+    },
+    {
+      "time": "09:10",
+      "title": "Crăciunul în Canaan",
+      "details": "Rodney crede ca DJ este un băiat alb ignorant, iar DJ considera ca Rodney face prea mult pe deșteptul pentru un baiat de culoare. Dupa o încăierare in autobuzul școlar intre cei doi, tatăl lui DJ și bunica lui Rodney vin cu o soluție inteligentă..."
+    },
+    {
+      "time": "10:55",
+      "title": "Cele trei dorințe ale Cenușăresei",
+      "details": "Povestea clasică a Cenușăresei: în mijlocul unei păduri acoperite de zăpezi, eroina se luptă cu mama vitregă, care se pune în calea visului fetei de a-l întâlni pe Făt-Frumos. O călătorie plină de emoții, aventuri, arcași și un bal la palatul regal."
+    },
+    {
+      "time": "12:45",
+      "title": "A fost odata in China 2",
+      "details": "In aceasta continuare a filmului Wong Fei Hung, personajul pricipal se confrunta cu societatea The White Lotus, un cult fanatic al carui obiectiv este sa ii scoata pe europeni din China si sa-i atace pe chinezii care urmeaza obiceiurile occidentale."
+    },
+    {
+      "time": "15:20",
+      "title": "Un detectiv afemeiat",
+      "details": "O comedie care frizeaza adesea ridicolul, \"City Hunter\" este povestea unui detectiv particular auto-suficient care sfarseste pe un vas de croaziera plin de oameni de afaceri, femei superbe, teroristi infami si mancaruri fine."
+    },
+    {
+      "time": "17:30",
+      "title": "Triplu X",
+      "details": "Un sportiv de performanta este recrutat de guvern pentru o misiune speciala in Rusia. Un film de actiune exploziv de la regizorul filmului \"Furios si iute\" (The Fast and the Furios)."
+    },
+    {
+      "time": "19:50",
+      "title": "Legionarul",
+      "details": "Doi oameni sunt ucisi iar vina este aruncata asupra lui Alain Lefevre. Cu o clipa inainte ca politia si acolitii mafiotului sa-l prinda, Lefevre evadeaza intr-o identitate absolut noua - aceea de soldat, mercenar in Legiunea Straina Franceza."
+    },
+    {
+      "time": "22:00",
+      "title": "Resident Evil: Răsplata",
+      "details": "Virusul mortal al corporaţiei Umbrella continuă să facă ravagii pe Pământ şi transformă întreaga populaţie în zombie. Singura speranţă de salvare e neînfricata Alice, care aterizează chiar în perimetrul unde se desfăşurau cele mai secrete operaţiuni"
+    },
+    {
+      "time": "23:55",
+      "title": "Garda de corp",
+      "details": "Dupa ce este tradat si aproape ucis de catre partenerul lui, ofiterul de politie Rolland Sallinger e obligat de catre superiorii ierarhici sa se pensioneze medical si e parasit de toata lumea. Salvarea pare sa vina de la un influent om de afaceri"
+    },
+    {
+      "time": "02:10",
+      "title": "Paradox",
+      "details": "Un polițist din Hong Kong afla ca fiica sa de 16 ani a disparut în Pattaya. El se duce în Thailanda să o găsească dar misiunea ii este ingreunata fiindca polițiștii cu care are de-a face sunt corupți."
+    },
+    {
+      "time": "04:10",
+      "title": "Pistolarul și comoara",
+      "details": "Un pistolar foarte rapid (Emilio Estevez) fuge dupa ce a comis o crima si ajunge in compania unui fost soldat confederat, care stie unde se afla ascunsa o mare cantitate de aur. Din pacate, cei doi nu se pot concentra asupra gasirii comorii."
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Meteoritul",
+      "details": ""
+    }
+  ]
+}

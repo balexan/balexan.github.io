@@ -1,0 +1,153 @@
+{
+  "station": "TVR3",
+  "day": "Duminică",
+  "date": "2026-12-13",
+  "program_count": 29,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Satul meu",
+      "details": "Studioul teritorial Craiova\nCetate-Brabova-Isac\nLivezile din comunele doljene Cetate și Brabova au fost foarte roditoare anul acesta.Cum s-au descurcat proprietarii, Adrian Enea și Daniel Pavel, cu valorificarea fructelor, veți afla în aceasta ediție a emisiunii \"Satul meu\".\nProducător Dana Preda"
+    },
+    {
+      "time": "07:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "08:00",
+      "title": "Biruitorii",
+      "details": "Studioul teritorial Tg.Mureş\nAvortul și anticoncepționalele, între minciună și adevăr (ep.18)\nProducător Coralia Ioana Poruțiu"
+    },
+    {
+      "time": "08:30",
+      "title": "Lumină din lumină",
+      "details": "Celebrări greco-catolice\nTransmisiune directă de la Catedrala Greco-Catolică „Sfânta Treime“,Blaj"
+    },
+    {
+      "time": "09:30",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, şi ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "10:00",
+      "title": "Liturghia de Duminică",
+      "details": "Preluare TrinitasTV\nTransmisiune directă"
+    },
+    {
+      "time": "11:30",
+      "title": "Meseriasii",
+      "details": "Studioul teritorial Tg.Mureş\nMeșterii Năsăudului\nProducator Vasile Braic"
+    },
+    {
+      "time": "12:00",
+      "title": "Stare de bine",
+      "details": "Studioul teritorial Timisoara\nProducator Tania Tunas"
+    },
+    {
+      "time": "13:00",
+      "title": "Romania in bucate",
+      "details": "Studioul teritorial Tg.Mureş (R din 10 dec.)\nProducator Miron Costin\n(Reluare)"
+    },
+    {
+      "time": "13:30",
+      "title": "Vine Cluju’ pe la noi",
+      "details": "Studioul teritorial Cluj\nMuzică, voie bună, dedicaţii\nSergiu-Vitalian Vaida va fi în legătură permanentă cu telespectatorii, oferindu-le posibilitatea de a trimite mesaje celor dragi. Doritorii vor putea dialoga cu moderatorul nu doar telefonic, ci şi scriindu-i pe Facebook sau chiar în sistem video, folosind platformele Skype sau Zoom. De câte ori va fi posibil, respectând afirmaţia din generic, emisiunea va fi prezentă în comunităţi rurale şi urbane, ducând televiziunea la ele acasă, construindu-se acolo, în mijlocul lor, cu oamenii locului, gând lângă gând şi faţă către faţă. În studio, un invitat special (artist, scriitor, teolog, medic, om de ştiinţă s.a.) va complini efortul realizatorilor ca emisiunea ,,Vine Cluju' pe la noi\" să fie o fereastră deschisă spre seninul din oameni şi spre duminica din sufletul lor.\nPrezentator şi realizator Sergiu Vitalian Vaida\nProducător Radu Puşcaş\nTransmisiune directă"
+    },
+    {
+      "time": "14:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "15:00",
+      "title": "TV Retro",
+      "details": "Amintirile micului ecran\nEmisiune de arhivă dedicată istoriei televiziunii române, care readuce în prim plan momente memorabile, personalităţi îndrăgite de-a lungul anilor la Televiziunea Română.\nEmisiunea propune o incursiune nostalgică în trecut, valorificând imagini rare din arhiva TVR: spectacole de divertisment, interviuri de referință, emisiuni culturale, programe pentru copii și momente istorice care au marcat generații. Prin selecții atent realizate și comentarii contextualizate, „Amintirile micului ecran” oferă publicului ocazia de a redescoperi farmecul programelor de altădată și de a înțelege evoluția producțiilor Televiziunii Române\nProducator Stefan Stanescu"
+    },
+    {
+      "time": "16:30",
+      "title": "Vedere cu olteni",
+      "details": "Studioul teritorial Craiova\nCu siguranță în Oltenia nu exista anonimi. Emisiunea este despre oameni, fapte si intimplari deosebite, chestiuni culese direct de pe ulita si care dau nastere la interpretari hilare. Cu cât este mai serios tratata problema, cu atat satira este mai accentuată.\nGrajdurile lui Mihai Viteazul\nSe spune ca la Piria, comuna Argetoaia, județul Dolj, Mihai Viteazul își avea grajdurile pentru caii săi de luptă. Tot acolo, pe niște dealuri din comuna, au fost ascunse comori aparținând boierilor din zona. Despre acesta legenda, la vedere cu olteni.\nProducător Doru Ciolacu"
+    },
+    {
+      "time": "17:00",
+      "title": "Povesti la ceai",
+      "details": "Studioul teritorial Tg.Mureş\nViața cu diabet, între provocări și speranță.\nProducător Simona Boanta"
+    },
+    {
+      "time": "17:30",
+      "title": "Memoria locului",
+      "details": "Studioul teritorial Craiova\nPalatul Administrativ din Craiova\nConstruit în stil neoromânesc, la începutul sec. al XX-lea, de antrepriza inginerului Giovanni Battista Peressutti, după proiectul arhitectului Petre Antonescu, palatul se impune ca o veritabilă emblemă a patrimoniului arhitectural al Olteniei. Ridicat inițial ca sediu al prefecturii județului a adăpostit în timp mai multe instituții administrative, iar din anul 1989, este sediu al Prefecturii și Consiliului Județean Dolj. În anul 2023, edificiul a intrat într-un amplu proces de consolidare și restaurare, susținut prin fonduri naționale și europene, iar în prezent, înfățișarea exterioară a clădirii este pe deplin restaurată, în timp ce în interior lucrările se apropie treptat  Producator Simona Carauleanu"
+    },
+    {
+      "time": "18:00",
+      "title": "Caravana TVR 3",
+      "details": "Studioul teritorial Cluj\nTurism balnear la Baile Felix\nPrezinta: Loredana Corchis, Ionel Lespuc\nProducator si realizator: Luminita Purdea-Cotutiu"
+    },
+    {
+      "time": "19:00",
+      "title": "Rafinament plus",
+      "details": "Studioul teritorial Tg.Mureş\nRafinamentul este finețe, delicatețe, subtilitate a gustului şi a simţirii.\nProducător Coralia Ioana Poruțiu"
+    },
+    {
+      "time": "19:30",
+      "title": "Reporter special",
+      "details": "Studioul teritorial Iasi\nOmul care aduce lumina\nProducător Maria Florea"
+    },
+    {
+      "time": "20:00",
+      "title": "Reporter special",
+      "details": "Studioul teritorial Timişoara\nProducător Ionela Gogot"
+    },
+    {
+      "time": "20:30",
+      "title": "Invitatie la spectacol",
+      "details": "Studioul teritorial Iasi\nRigoletto\nProducator Catalin Sava"
+    },
+    {
+      "time": "22:30",
+      "title": "Play",
+      "details": "Studioul teritorial Iasi\nAndreea Vicovan si Vladimir Duminica\nProducător Anca Medeleanu"
+    },
+    {
+      "time": "23:00",
+      "title": "Program preluat de la Televiziunea Publică din Ucraina destinat refugiatilor",
+      "details": "Producător Ştefan Stănescu"
+    },
+    {
+      "time": "01:00",
+      "title": "TV Retro",
+      "details": "Amintirile micului ecran\nEmisiune de arhivă dedicată istoriei televiziunii române, care readuce în prim plan momente memorabile, personalităţi îndrăgite de-a lungul anilor la Televiziunea Română.\nEmisiunea propune o incursiune nostalgică în trecut, valorificând imagini rare din arhiva TVR: spectacole de divertisment, interviuri de referință, emisiuni culturale, programe pentru copii și momente istorice care au marcat generații. Prin selecții atent realizate și comentarii contextualizate, „Amintirile micului ecran” oferă publicului ocazia de a redescoperi farmecul programelor de altădată și de a înțelege evoluția producțiilor Televiziunii Române.\nProducator Stefan Stanescu\n(Reluare)"
+    },
+    {
+      "time": "02:00",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, şi ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "02:30",
+      "title": "Vedere cu olteni",
+      "details": "Studioul teritorial Craiova\nCu siguranță în Oltenia nu exista anonimi. Emisiunea este despre oameni, fapte si intimplari deosebite, chestiuni culese direct de pe ulita si care dau nastere la interpretari hilare. Cu cât este mai serios tratata problema, cu atat satira este mai accentuată.\nProducător Doru Ciolacu\n(Reluare)"
+    },
+    {
+      "time": "03:00",
+      "title": "Vine Cluju’ pe la noi",
+      "details": "Studioul teritorial Cluj\nMuzică, voie bună, dedicaţii\nSergiu-Vitalian Vaida va fi în legătură permanentă cu telespectatorii, oferindu-le posibilitatea de a trimite mesaje celor dragi. Doritorii vor putea dialoga cu moderatorul nu doar telefonic, ci şi scriindu-i pe Facebook sau chiar în sistem video, folosind platformele Skype sau Zoom. De câte ori va fi posibil, respectând afirmaţia din generic, emisiunea va fi prezentă în comunităţi rurale şi urbane, ducând televiziunea la ele acasă, construindu-se acolo, în mijlocul lor, cu oamenii locului, gând lângă gând şi faţă către faţă. În studio, un invitat special (artist, scriitor, teolog, medic, om de ştiinţă s.a.) va complini efortul realizatorilor ca emisiunea ,,Vine Cluju' pe la noi\" să fie o fereastră deschisă spre seninul din oameni şi spre duminica din sufletul lor.\nPrezentator şi realizator Sergiu Vitalian Vaida\nProducător Radu Puşcaş\n(Reluare)"
+    },
+    {
+      "time": "04:00",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "04:30",
+      "title": "Caravana TVR 3",
+      "details": "Studioul teritorial Cluj\nProducator si realizator: Luminita Purdea-Cotutiu\n(Reluare)"
+    },
+    {
+      "time": "05:30",
+      "title": "Rafinament plus",
+      "details": "Studioul teritorial Tg.Mureş\nRafinamentul este finețe, delicatețe, subtilitate a gustului şi a simţirii.\nProducător Coralia Ioana Poruțiu"
+    }
+  ]
+}

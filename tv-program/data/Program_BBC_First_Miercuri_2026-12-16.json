@@ -1,0 +1,133 @@
+{
+  "station": "BBC First",
+  "day": "Miercuri",
+  "date": "2026-12-16",
+  "program_count": 25,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "08:00",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "09:10",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "10:15",
+      "title": "Ghosts",
+      "details": "Sam și Jay află că au moștenit un conac. Cei doi vizitează domeniul și încep să se gândească să deschidă un bed&breakfast. Ce nu știu ei este câ în conac își fac veacul opt fantome care nu sunt încântați de deschiderea unui hotel pe teritoriul \"lor\"."
+    },
+    {
+      "time": "10:55",
+      "title": "Ghosts",
+      "details": "Sam și Jay află că au moștenit un conac. Cei doi vizitează domeniul și încep să se gândească să deschidă un bed&breakfast. Ce nu știu ei este câ în conac își fac veacul opt fantome care nu sunt încântați de deschiderea unui hotel pe teritoriul \"lor\"."
+    },
+    {
+      "time": "11:30",
+      "title": "Dickensian",
+      "details": ""
+    },
+    {
+      "time": "12:35",
+      "title": "Dickensian",
+      "details": ""
+    },
+    {
+      "time": "13:35",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "14:40",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "15:40",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "16:40",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "17:45",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "18:45",
+      "title": "Strada Speranței",
+      "details": ""
+    },
+    {
+      "time": "19:50",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "21:00",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Trucuri noi",
+      "details": ""
+    },
+    {
+      "time": "23:10",
+      "title": "Trucuri noi",
+      "details": ""
+    },
+    {
+      "time": "00:20",
+      "title": "Devil's Peak",
+      "details": "Detectiv sclipitor, dar deziluzionat, Benny Griessel urmărește un ucigaș justițiar în acest thriller polițist derulat în Cape Town."
+    },
+    {
+      "time": "01:20",
+      "title": "The Last Post",
+      "details": ""
+    },
+    {
+      "time": "02:25",
+      "title": "Shakespeare şi Hathaway: detectivi particulari",
+      "details": ""
+    },
+    {
+      "time": "03:10",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "04:00",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "04:45",
+      "title": "Strada Speranței",
+      "details": ""
+    },
+    {
+      "time": "05:30",
+      "title": "Ghosts",
+      "details": "Sam și Jay află că au moștenit un conac. Cei doi vizitează domeniul și încep să se gândească să deschidă un bed&breakfast. Ce nu știu ei este câ în conac își fac veacul opt fantome care nu sunt încântați de deschiderea unui hotel pe teritoriul \"lor\"."
+    },
+    {
+      "time": "06:00",
+      "title": "Moarte în Paradis",
+      "details": ""
+    }
+  ]
+}

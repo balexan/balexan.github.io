@@ -1,0 +1,168 @@
+{
+  "station": "TVR2",
+  "day": "Joi",
+  "date": "2026-12-17",
+  "program_count": 32,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Teleshopping",
+      "details": ""
+    },
+    {
+      "time": "07:30",
+      "title": "Pescar hoinar",
+      "details": "Prezintă: Alex Bucur şi Iulia Popescu\nProducător şi realizator: Ligia Baboş\n(Reluare)"
+    },
+    {
+      "time": "08:00",
+      "title": "Tonomatul de pe 2",
+      "details": "Producator :Aimee D’Albon\nRedactor :\n(Reluare)"
+    },
+    {
+      "time": "09:30",
+      "title": "AI idee ?!",
+      "details": "AI idee?! este un proiect educaţional care înseamnă: emisiuni dedicate informării si educării copiilor, adolescentilor si părintilor privind protectia minorilor şi prevenirea situatiilor de risc, ediţii dedicate inteligentei artificial, cu rol important în informarea si educarea publicului, subiecte despre folosirea limbii semnelor române în diverse domenii ale educaţiei, emisiuni de orientare profesională, precum şi teme de actualitate.\nModerator: Corina Dobre\nRealizator: Mimi Necula\nProducător: Sînziana Miloşoiu\n(Reluare)"
+    },
+    {
+      "time": "10:00",
+      "title": "Ne-am prins",
+      "details": "Emisiune de infotainment si analiză socială care porneste de la realitătile societătii românesti de astăzi si de la subiectele ce stârnesc interes, curiozitate si discutii în social media. Programul selectează fenomene, întâmplări, situatii si controverse relevante, le verifică si le explică prin dialog cu invitati, date, materiale video, elemente grafice si umor inteligent. Identitatea vizuală trebuie să comunice ideea „ne-am prins”: un subiect care circulă fragmentat în societate este desfăcut, analizat si explicat.\nEmisiunea urmăreste teme care afectează viata de zi cu zi: comportamente sociale, educatie, sănătate, cultură, consum, tehnologie, relatii interumane, economie cotidiană, tendinte digitale, situatii administrative si initiative ale comunitătilor. Atunci când o temă implică institutii, accentul rămâne pe experienta si consecintele pentru cetăteni.\nFormatul îmbină rigoarea editorială a televiziunii publice cu dinamica retelelor sociale. În locul unei dezbateri agresive propune o conversatie documentată, inteligibilă, cu ritm, personalitate, umor șsi invitati care pot explica realitatea dincolo de senzationalism.\nAlegem subiecte care preocupă publicul online, dar le analizăm cu instrumentele jurnalismului profesionist.\nInvitatii vor fi alesi dintre sociologi, psihologi, medici, profesori, cercetători, experti în tehnologie, antreprenori, artisti, reprezentanti ai asociatiilor profesionale, creatori de continut credibili si persoane implicate direct în subiectul discutat.\nCriteriile de selectie sunt relevanta pentru tema editiei, competenta, disponibilitatea pentru dialog si capacitatea de a comunica inteligibil si firesc.\nPrezentator si responsabil realizare program: Bogdan Muzgoci\nProducator si responsabil realizare program: Horatiu Rusu\n(Reluare)"
+    },
+    {
+      "time": "11:00",
+      "title": "Teleshopping",
+      "details": ""
+    },
+    {
+      "time": "11:30",
+      "title": "România... în bucate",
+      "details": "TVR Târgu Mureş\nCooking Show\nProducători Costin Miron si Bogdan Moraru\nProducator: Alice Saceanu\n(Reluare)"
+    },
+    {
+      "time": "12:00",
+      "title": "Informatiile amiezii",
+      "details": "Meteo\nTranslator mimico-gestual Andreea Darie\nACEST PROGRAM SE ADRESEAZĂ ŞI PERSOANELOR CU DEFICIENŢE DE AUZ\nTransmisiune directă"
+    },
+    {
+      "time": "13:00",
+      "title": "Cultura minorităţilor",
+      "details": "Maghiara de pe doi Sezon Nou\nScoala lui Nényei Pál-p.4.\nProducător: Kacsó Edith"
+    },
+    {
+      "time": "13:30",
+      "title": "Magazin Deutsche Welle",
+      "details": "Globalizarea: riscuri şi beneficii (GLOBAL US Magazin despre globalizare, Germania, 2024) PREMIERA\nProgramul-magazin tratează problemele lumii contemporane inter-conectate, cu focus pe sintagma „local este global” şi vice-versa, şi arată cum se adaptează oamenii la oportunităţile şi la riscurile globalizării.\nEpisodul 234"
+    },
+    {
+      "time": "14:00",
+      "title": "Documentar 360°GEO",
+      "details": "Finlanda-seniori fericiţi (Seniors, le bonheur à la finlandaise, Franţa-Germania, 2024)\nRegia: Olivera Tornau\nZi de zi, Janne Aikio parcurge lungi distanţe pentru a se ocupa de persoane în vârstă, majoritatea aparţinători ai populaţiei sami, a căror viaţă cotidiană este ritmată de activităţi ancestrale. Pentru ca ei să poată rămâne până la o vârstă cât mai înaintată în mediul lor familiar, guvernul finlandez a găsit soluţii pentru a fi îngrijiţi la domiciliu cât mai mult timp posibil."
+    },
+    {
+      "time": "15:00",
+      "title": "Destine ca-n filme-peste ani!",
+      "details": "Prezintă Iuliana Marciuc\nProducător Iuliana Marciuc\n(Reluare)\n(AP)"
+    },
+    {
+      "time": "16:00",
+      "title": "AI idee ?!",
+      "details": "Sezon Nou\nAI idee?! este un proiect educaţional care înseamnă: emisiuni dedicate informării si educării copiilor, adolescentilor si părintilor privind protectia minorilor şi prevenirea situatiilor de risc, ediţii dedicate inteligentei artificial, cu rol important în informarea si educarea publicului, subiecte despre folosirea limbii semnelor române în diverse domenii ale educaţiei, emisiuni de orientare profesională, precum şi teme de actualitate.\nModerator: Corina Dobre\nRealizatori: Sînziana Miloşoiu, Mihaela Iamandei\nProducător: Sînziana Miloşoiu"
+    },
+    {
+      "time": "16:30",
+      "title": "România... în bucate",
+      "details": "Sezon Nou\nTVR Iaşi\n#Calatorie cu gust-Iasi.\nPreparate traditionale din bucătăria moldovenească de iarnă: lebar de casă, chiscă si cârnati afumati.\nIn preajma Ignatului, când, potrivit tradiției, în gospodăriile românești se taie porcul și se pregătesc bucatele pentru masa de Crăciun, vă propun o incursiune în gastronomia tradițională de iarnă. Vom face chișcă, lebăr și cârnați afumați, alături de Andrei Marcu, un bucătar sucevean care practică bucătăria nomadă. Apreciat în lumea festivalurilor gastronomice și unul dintre câștigătorii competiției Beef Master, Andrei ne invită să Redescoperim gusturi autentice și meșteșugul preparării bucatelor de sărbătoare.\nEmisiune realizată de TVR Iaşi\nPrezentator si realizator: Raluca Chirilă Aftene\nProducător: Raluca Chirilă Aftene\nProducator: Alice Saceanu"
+    },
+    {
+      "time": "17:00",
+      "title": "Poarta Pangrati",
+      "details": "Calea de acces spre Tunelul Timpului, spre cei 70 de ani ai Televiziunii Romane. Emisiunea cu acelasi titlu va aduna personalitati ale Romaniei a caror viata a fost marcata de Televiziunea Romana , laolaltă cu romani de nota 10 ai prezentului, pe care TVR îi propune ca modele. Un show inedit, cu de toate, cu emotii si bucurii, transmis live, de luni pana joi, direct in strada, din fata celebrei Porti Pangrati a Televiziunii Romane. Prezentatori : Marina Almasan, Costin Teodorescu, Florin Peste, Miruna Dascalu, Bogdan Vârsan. Producatori : Marina Almasan, Andreea Baciu\nTransmisiune directa"
+    },
+    {
+      "time": "18:00",
+      "title": "Ora de Stiri",
+      "details": "Sport\nTransmisiune directă"
+    },
+    {
+      "time": "18:30",
+      "title": "E vremea ta!",
+      "details": "E vremea ta să primesti date la zi despre vreme, climă şi schimbări climatice, ecologie șsi domenii conexe! 7 zile din 7 vei afla ştiri de pe glob, informaţii de la specialisti, sfaturi utile, previziuni astrologice, noutăţi din ştiinţă şi curiozităţi de pe glob, dar şi cum îti este influentată viata de starea vremii, problemele de mediu şi schimbările cllimatice.\nPrezintă: Cristina Soare şi Andrei Bărbulescu\nResponsabil realizare program: Cristina Dănilă\nProducători: Cristina Dănilă, Alina Pagu"
+    },
+    {
+      "time": "20:00",
+      "title": "Romania face bine",
+      "details": "Sezon Nou\nSe poate! Nu spunem asta suficient de des. Pentru că avem nevoie să vedem cu ochii nostri ca să credem. Asa că începem un nou sezon „România face bine”. Si avem un pariu de câstigat în fiecare săptămână. Pariul este să găsim oamenii care nu asteaptă ca lucrurile să se schimbe. Le schimbă ei. Cu curaj, câteodată cu încăpătânare, ei aleg să construiască. Să le demonstreze si celorlalti că se poate. Asta este România pe care ne propunem să o descoperim în această emisiune! Pentru că România despre care vorbim cu mândrie nu e doar o idee. Există! si este construită de oameni, în fiecare zi. Începe un nou sezon „România face bine”. În fiecare joi de la ora 20.05 la TVR2.\nPrezintă: Irina Luca\nRealizator: Ioana Muresan"
+    },
+    {
+      "time": "21:00",
+      "title": "Tonomatul de pe 2",
+      "details": "Sezon Nou\nProducator :Aimee D’Albon\nRedactor :"
+    },
+    {
+      "time": "22:30",
+      "title": "Ne-am prins",
+      "details": "PREMIERA\nEmisiune de infotainment si analiză socială care porneste de la realitătile societătii românesti de astăzi si de la subiectele ce stârnesc interes, curiozitate si discutii în social media. Programul selectează fenomene, întâmplări, situatii si controverse relevante, le verifică si le explică prin dialog cu invitati, date, materiale video, elemente grafice si umor inteligent. Identitatea vizuală trebuie să comunice ideea „ne-am prins”: un subiect care circulă fragmentat în societate este desfăcut, analizat si explicat.\nEmisiunea urmăreste teme care afectează viata de zi cu zi: comportamente sociale, educatie, sănătate, cultură, consum, tehnologie, relatii interumane, economie cotidiană, tendinte digitale, situatii administrative si initiative ale comunitătilor. Atunci când o temă implică institutii, accentul rămâne pe experienta si consecintele pentru cetăteni.\nFormatul îmbină rigoarea editorială a televiziunii publice cu dinamica retelelor sociale. În locul unei dezbateri agresive propune o conversatie documentată, inteligibilă, cu ritm, personalitate, umor șsi invitati care pot explica realitatea dincolo de senzationalism.\nAlegem subiecte care preocupă publicul online, dar le analizăm cu instrumentele jurnalismului profesionist.\nInvitatii vor fi alesi dintre sociologi, psihologi, medici, profesori, cercetători, experti în tehnologie, antreprenori, artisti, reprezentanti ai asociatiilor profesionale, creatori de continut credibili si persoane implicate direct în subiectul discutat.\nCriteriile de selectie sunt relevanta pentru tema editiei, competenta, disponibilitatea pentru dialog si capacitatea de a comunica inteligibil si firesc.\nSărbători cu ritmul dat peste cap\nInvitat: Anca Mazilu-jurnalist TVR si Sleep Science Coach (antrenor de somn)\nDe sărbători se schimbă aproape tot: ne culcăm mai târziu, ne trezim la alte ore, mâncăm mai mult si mai târziu, facem mai putină miscare si încercăm să înghesuim în câteva zile mese, vizite, drumuri șsi întâlniri pentru care nu am avut timp tot anul.\nOrganismul nu stie însă că este vacantă. El răspunde la lumină, somn, hrană, miscare si stres. Iar după câteva zile de program dezordonat ne putem simti mai obositi decât înaintea concediului.\nAdevărul e că doar noi stim că e sărbătoare. Corpul nu stie. Cum ne bucurăm de sărbători fără să intrăm în noul an epuizati, iritabili si cu ritmul biologic dat peste cap?\nPrezentator si responsabil realizare program: Bogdan Muzgoci\nProducator si responsabil realizare program: Horatiu Rusu"
+    },
+    {
+      "time": "23:30",
+      "title": "Poarta Pangrati",
+      "details": "Calea de acces spre Tunelul Timpului, spre cei 70 de ani ai Televiziunii Romane. Emisiunea cu acelasi titlu va aduna personalitati ale Romaniei a caror viata a fost marcata de Televiziunea Romana , laolaltă cu romani de nota 10 ai prezentului, pe care TVR îi propune ca modele. Un show inedit, cu de toate, cu emotii si bucurii, transmis live, de luni pana joi, direct in strada, din fata celebrei Porti Pangrati a Televiziunii Romane. Prezentatori : Marina Almasan, Costin Teodorescu, Florin Peste, Miruna Dascalu, Bogdan Vârsan. Producatori : Marina Almasan, Andreea Baciu\n(Reluare)"
+    },
+    {
+      "time": "00:30",
+      "title": "Tânărul Montalbano",
+      "details": "Film serial (Il Giovane Montalbano\n-Italia, 2012-2015)\nepisodul 10\nRegia:\nGianluca Maria Tavarelli\nC\nu:\nMichele Riondino, Alessio Vassallo, Sarah Felderbaum, Andrea Tidona\nSerial poliţist\n.\n(Reluare)\n(AP)"
+    },
+    {
+      "time": "01:30",
+      "title": "Maine incepe azi",
+      "details": "Producator: Elena Stirbescu\n(Reluare)"
+    },
+    {
+      "time": "02:00",
+      "title": "E mai simplu decat pare ?",
+      "details": "Producator: Tania Stavila\n(Reluare)"
+    },
+    {
+      "time": "02:30",
+      "title": "Romania face bine",
+      "details": "Se poate! Nu spunem asta suficient de des. Pentru că avem nevoie să vedem cu ochii nostri ca să credem. Asa că începem un nou sezon „România face bine”. Si avem un pariu de câstigat în fiecare săptămână. Pariul este să găsim oamenii care nu asteaptă ca lucrurile să se schimbe. Le schimbă ei. Cu curaj, câteodată cu încăpătânare, ei aleg să construiască. Să le demonstreze si celorlalti că se poate. Asta este România pe care ne propunem să o descoperim în această emisiune! Pentru că România despre care vorbim cu mândrie nu e doar o idee. Există! si este construită de oameni, în fiecare zi. Începe un nou sezon „România face bine”. În fiecare joi de la ora 20.05 la TVR2.\nRealizator: Manuela Aldea\nPrezintă: Irina Luca\n(Reluare)"
+    },
+    {
+      "time": "03:00",
+      "title": "Ora de ştiri",
+      "details": "Sport\n(Reluare)"
+    },
+    {
+      "time": "03:30",
+      "title": "E vremea ta!",
+      "details": "E vremea ta să primesti date la zi despre vreme, climă şi schimbări climatice, ecologie șsi domenii conexe! 7 zile din 7 vei afla ştiri de pe glob, informaţii de la specialisti, sfaturi utile, previziuni astrologice, noutăţi din ştiinţă şi curiozităţi de pe glob, dar şi cum îti este influentată viata de starea vremii, problemele de mediu şi schimbările cllimatice.\nPrezintă: Cristina Soare şi Andrei Bărbulescu\nResponsabil realizare program: Cristina Dănilă\nProducători: Cristina Dănilă, Alina Pagu\n(Reluare)"
+    },
+    {
+      "time": "04:00",
+      "title": "Documentar360°GEO",
+      "details": "Finlanda-seniori fericiţi (Seniors, le bonheur à la finlandaise, Franţa-Germania, 2024)\nRegia: Olivera Tornau\nZi de zi, Janne Aikio parcurge lungi distanţe pentru a se ocupa de persoane în vârstă, majoritatea aparţinători ai populaţiei sami, a căror viaţă cotidiană este ritmată de activităţi ancestrale. Pentru ca ei să poată rămâne până la o vârstă cât mai înaintată în mediul lor familiar, guvernul finlandez a găsit soluţii pentru a fi îngrijiţi la domiciliu cât mai mult timp posibil.\n(Reluare)"
+    },
+    {
+      "time": "05:00",
+      "title": "Iarna amintirilor",
+      "details": "Scenete umoritstice + Tanta si Costel\ndin mapa de"
+    },
+    {
+      "time": "05:30",
+      "title": "România... în bucate",
+      "details": "TVR Iaşi\n#Calatorie cu gust-Iasi.\nEmisiune realizată de TVR Iaşi\nPrezentator si realizator: Raluca Chirilă Aftene\nProducător: Raluca Chirilă Aftene\nProducator: Alice Saceanu\n(Reluare)"
+    },
+    {
+      "time": "06:00",
+      "title": "E vremea ta!",
+      "details": "E vremea ta să primesti date la zi despre vreme, climă şi schimbări climatice, ecologie șsi domenii conexe! 7 zile din 7 vei afla ştiri de pe glob, informaţii de la specialisti, sfaturi utile, previziuni astrologice, noutăţi din ştiinţă şi curiozităţi de pe glob, dar şi cum îti este influentată viata de starea vremii, problemele de mediu şi schimbările cllimatice.\nPrezintă: Cristina Soare şi Andrei Bărbulescu\nResponsabil realizare program: Cristina Dănilă\nProducători: Cristina Dănilă, Alina Pagu\n(Reluare)"
+    },
+    {
+      "time": "06:30",
+      "title": "Imnul României",
+      "details": ""
+    }
+  ]
+}

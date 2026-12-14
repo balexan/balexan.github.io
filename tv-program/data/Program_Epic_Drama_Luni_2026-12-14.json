@@ -1,0 +1,108 @@
+{
+  "station": "Epic Drama",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 20,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Detectivul Murdoch",
+      "details": "Anii 1890: William Murdoch foloseşte tehnici criminalistice pe atunci radicale, între care prelevarea de amprente şi dovezi subtile, rezolvând unele dintre cele mai cumplite cazuri de crimă din oraş."
+    },
+    {
+      "time": "07:55",
+      "title": "Toate viețuitoarele mari și mici",
+      "details": "Remake al serialului cu același nume, realizat între '78 și '90, All Creatures Great and Small prezintă numeroasele aventuri ale angajaților unui cabinet veterinar rural din Yorkshire-ul anilor '30 și '40."
+    },
+    {
+      "time": "09:05",
+      "title": "The Forsytes",
+      "details": "Un avocat bogat devine obsedat de o femeie care îl respinge în ciuda bogăției sale. Se căsătoresc, însă ea rămâne distantă, determinându-l să facă tot posibilul pentru a o controla în această saga epică de familie de la începutul secolului al XX-lea"
+    },
+    {
+      "time": "10:10",
+      "title": "Detectivul Dalgliesh",
+      "details": ""
+    },
+    {
+      "time": "12:00",
+      "title": "Detectivul Murdoch",
+      "details": "Anii 1890: William Murdoch foloseşte tehnici criminalistice pe atunci radicale, între care prelevarea de amprente şi dovezi subtile, rezolvând unele dintre cele mai cumplite cazuri de crimă din oraş."
+    },
+    {
+      "time": "13:00",
+      "title": "Detectivul Murdoch",
+      "details": "Anii 1890: William Murdoch foloseşte tehnici criminalistice pe atunci radicale, între care prelevarea de amprente şi dovezi subtile, rezolvând unele dintre cele mai cumplite cazuri de crimă din oraş."
+    },
+    {
+      "time": "13:55",
+      "title": "Bookish",
+      "details": "Gabriel Book, proprietarul unei librării de antichități, se bazează pe vasta sa colecție pentru a elucida cazuri enigmatice. El îngrijește un grup de indivizi adorabili, dar cu probleme, oferindu-le protecție și îndrumare informală."
+    },
+    {
+      "time": "15:00",
+      "title": "Toate viețuitoarele mari și mici",
+      "details": "Remake al serialului cu același nume, realizat între '78 și '90, All Creatures Great and Small prezintă numeroasele aventuri ale angajaților unui cabinet veterinar rural din Yorkshire-ul anilor '30 și '40."
+    },
+    {
+      "time": "16:00",
+      "title": "The Forsytes",
+      "details": "Un avocat bogat devine obsedat de o femeie care îl respinge în ciuda bogăției sale. Se căsătoresc, însă ea rămâne distantă, determinându-l să facă tot posibilul pentru a o controla în această saga epică de familie de la începutul secolului al XX-lea"
+    },
+    {
+      "time": "17:00",
+      "title": "Detectivul Murdoch",
+      "details": "Anii 1890: William Murdoch foloseşte tehnici criminalistice pe atunci radicale, între care prelevarea de amprente şi dovezi subtile, rezolvând unele dintre cele mai cumplite cazuri de crimă din oraş."
+    },
+    {
+      "time": "18:00",
+      "title": "Detectivul Murdoch",
+      "details": "Anii 1890: William Murdoch foloseşte tehnici criminalistice pe atunci radicale, între care prelevarea de amprente şi dovezi subtile, rezolvând unele dintre cele mai cumplite cazuri de crimă din oraş."
+    },
+    {
+      "time": "18:55",
+      "title": "Bookish",
+      "details": "Gabriel Book, proprietarul unei librării de antichități, se bazează pe vasta sa colecție pentru a elucida cazuri enigmatice. El îngrijește un grup de indivizi adorabili, dar cu probleme, oferindu-le protecție și îndrumare informală."
+    },
+    {
+      "time": "20:05",
+      "title": "Detectivul Dalgliesh",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Robin Hood",
+      "details": "Rob, un haiduc saxon, și Marian, o nobilă normandă, se unesc pentru a combate nedreptatea după cucerirea normandă. El conduce o bandă de rebeli, în timp ce ea se infiltrează în curtea coruptă, ambii luptând pentru dreptate și pace"
+    },
+    {
+      "time": "23:15",
+      "title": "Bookish",
+      "details": "Gabriel Book, proprietarul unei librării de antichități, se bazează pe vasta sa colecție pentru a elucida cazuri enigmatice. El îngrijește un grup de indivizi adorabili, dar cu probleme, oferindu-le protecție și îndrumare informală."
+    },
+    {
+      "time": "00:30",
+      "title": "Detectivul Murdoch",
+      "details": "Anii 1890: William Murdoch foloseşte tehnici criminalistice pe atunci radicale, între care prelevarea de amprente şi dovezi subtile, rezolvând unele dintre cele mai cumplite cazuri de crimă din oraş."
+    },
+    {
+      "time": "01:30",
+      "title": "Robin Hood",
+      "details": "Rob, un haiduc saxon, și Marian, o nobilă normandă, se unesc pentru a combate nedreptatea după cucerirea normandă. El conduce o bandă de rebeli, în timp ce ea se infiltrează în curtea coruptă, ambii luptând pentru dreptate și pace"
+    },
+    {
+      "time": "02:50",
+      "title": "Bookish",
+      "details": "Gabriel Book, proprietarul unei librării de antichități, se bazează pe vasta sa colecție pentru a elucida cazuri enigmatice. El îngrijește un grup de indivizi adorabili, dar cu probleme, oferindu-le protecție și îndrumare informală."
+    },
+    {
+      "time": "04:00",
+      "title": "Detectivul Dalgliesh",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Toate viețuitoarele mari și mici",
+      "details": "Remake al serialului cu același nume, realizat între '78 și '90, All Creatures Great and Small prezintă numeroasele aventuri ale angajaților unui cabinet veterinar rural din Yorkshire-ul anilor '30 și '40."
+    }
+  ]
+}

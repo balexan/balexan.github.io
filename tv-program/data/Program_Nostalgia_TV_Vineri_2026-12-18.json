@@ -1,0 +1,78 @@
+{
+  "station": "Nostalgia TV",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 14,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Concert Marcel Pavel",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Desene animate",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Terra Nostra",
+      "details": "Terra Nostra ilustează incredibila\npoveste de dragoste dintre Matheu (Thiago Lacerda) şi Juliana (Ana\nPaula Arosio), care se întâlnesc la începutul secolului al XIX-lea, în\ncăutarea unei vieţi mai bune. Ei se cunosc pe vasul care duce din\nGenova în Brazilia familii de italieni care vor să muncească pe\nplantaţiile de arbori de cafea"
+    },
+    {
+      "time": "13:00",
+      "title": "Concert Mircea Baniciu",
+      "details": ""
+    },
+    {
+      "time": "13:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "14:00",
+      "title": "Mica prințesă",
+      "details": ""
+    },
+    {
+      "time": "15:30",
+      "title": "Melo",
+      "details": ""
+    },
+    {
+      "time": "16:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "17:30",
+      "title": "Minele regelui Solomon",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Sacrificarea",
+      "details": ""
+    },
+    {
+      "time": "22:30",
+      "title": "Printre măslini",
+      "details": ""
+    },
+    {
+      "time": "01:30",
+      "title": "Programe în reluare",
+      "details": ""
+    }
+  ]
+}

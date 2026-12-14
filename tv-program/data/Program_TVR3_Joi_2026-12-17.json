@@ -1,0 +1,198 @@
+{
+  "station": "TVR3",
+  "day": "Joi",
+  "date": "2026-12-17",
+  "program_count": 38,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Telematinal",
+      "details": "(I)"
+    },
+    {
+      "time": "07:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "08:00",
+      "title": "Telematinal",
+      "details": "(II)"
+    },
+    {
+      "time": "09:00",
+      "title": "Telematinal",
+      "details": "(III)"
+    },
+    {
+      "time": "10:00",
+      "title": "Dimineti perfecte langa brad",
+      "details": "Studioul teritorial Iaşi \n  Prezintă: Anca Medeleanu Vlad Lucian Arhire\nProducator\nTransmisiune directa"
+    },
+    {
+      "time": "10:30",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, și ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "11:00",
+      "title": "Toţi împreună",
+      "details": "Studioul teritorial Timişoara\nM\nagazin interetnic în limbile minorităţilor\nAlte minorităţi\nProducător Miodrag Obradov"
+    },
+    {
+      "time": "12:30",
+      "title": "Teleshopping-Publicitate",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Toţi împreună",
+      "details": "Studioul teritorial Tg.Mureş\nAlte Minoritati\nDin viata rromilor\nProducător Hajnal Fekete"
+    },
+    {
+      "time": "13:30",
+      "title": "Doza de IT",
+      "details": "Studioul teritorial Iaşi\nProducător Catalin Olaru"
+    },
+    {
+      "time": "14:00",
+      "title": "Provocarea regiunilor",
+      "details": "Studioul teritorial Iaşi (R din 16 dec.)\nProducator\n(Reluare)"
+    },
+    {
+      "time": "14:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "15:00",
+      "title": "Telescoala in limba maghiara",
+      "details": "Studioul teritorial Cluj\nProducator Feketelaki Tibor"
+    },
+    {
+      "time": "15:30",
+      "title": "Povestea zilei",
+      "details": "Producător Laurentiu Nastase"
+    },
+    {
+      "time": "16:00",
+      "title": "Forum",
+      "details": "Studioul teritorial Timişoara\n Producători: Dana Constantin, Adriana Pinti \nTransmisiune directa"
+    },
+    {
+      "time": "16:30",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, și ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "17:00",
+      "title": "Romania in bucate",
+      "details": "Studioul teritorial Tg.Mures\nO emisiune pe teme culinare în care publicul are posibilitatea să descopere secretele bucătăriei tradiționale cât și ale celei internaționale.\nBunătăți din Ardeal\nProducator Miron Costin"
+    },
+    {
+      "time": "17:30",
+      "title": "Reporter special",
+      "details": "Studioul teritorial Timişoara (R din 13 dec.)\nProducător Ionela Gogot\n(Reluare)"
+    },
+    {
+      "time": "18:00",
+      "title": "Tableta de sănătate",
+      "details": "Studioul teritorial Tg.Mureş\nO emisiune cu cei mai buni specialişti din domeniul medical, cele mai noi tehnici de tratament, sfaturi despre cum putem fi mai sănătoşi şi despre un stil de viaţă echilibrat.\nProducător Claudia Zătrean"
+    },
+    {
+      "time": "18:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "19:00",
+      "title": "Provocarea regiunilor",
+      "details": "Studioul teritorial Craiova\nVă provocăm să descoperiți Oltenia și o parte din Muntenia! Cunoaștem istoria locurilor, tradiții, obiceiuri, dar și oameni care construiesc viitorul.\nProducător Luiza Paraschivu\nTransmisiune directa"
+    },
+    {
+      "time": "19:30",
+      "title": "Povestea zilei",
+      "details": "Producător Laurentiu Nastase"
+    },
+    {
+      "time": "20:00",
+      "title": "Telejurnal regional",
+      "details": "Studioul teritorial Timisoara\nProducator Marius Graţian Barbos\nTransmisiune directă\nACEST\nPROGRAM SE ADRESEAZĂ ŞI PERSOANELOR CU DEFICIENŢE DE AUZ\n(LSR)"
+    },
+    {
+      "time": "21:00",
+      "title": "Cantec si poveste",
+      "details": "Studioul teritorial Timişoara\nProducator Felicia Stoian"
+    },
+    {
+      "time": "21:30",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, și ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "22:00",
+      "title": "Forum",
+      "details": "Studioul teritorial Timişoara\nProducători: Dana Constantin, Adriana Pinti\n(Reluare)"
+    },
+    {
+      "time": "22:30",
+      "title": "Povestea zilei",
+      "details": "Producător Laurentiu Nastase"
+    },
+    {
+      "time": "23:00",
+      "title": "Program preluat de la Televiziunea Publică din Ucraina destinat refugiaţilor",
+      "details": "Producător Ştefan Stănescu"
+    },
+    {
+      "time": "01:00",
+      "title": "Telejurnal regional",
+      "details": "Studioul teritorial Timişoara\nProducator Marius Graţian Barbos\nACEST PROGRAM SE ADRESEAZĂ ŞI PERSOANELOR CU DEFICIENŢE DE AUZ\n(LSR)\n(Reluare)"
+    },
+    {
+      "time": "01:30",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, și ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "02:00",
+      "title": "Provocarea regiunilor",
+      "details": "Studioul teritorial Craiova\nProducător Luiza Paraschivu\n(Reluare)"
+    },
+    {
+      "time": "02:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "03:00",
+      "title": "Cantec si poveste",
+      "details": "Studioul teritorial Timişoara\nProducator Felicia Stoian\n(Reluare)"
+    },
+    {
+      "time": "03:30",
+      "title": "Memoria tiparului",
+      "details": "Studioul teritorial Tg.Mureş\nRevista presei vechi prezintă, prin tema fiecărei ediții, realitatea din România interbelică, surprinsă prin intermediul fragmentelor extrase din ziarele centrale, regionale sau locale ale epocii, și ilustrate vizual prin imagini de arhivă, fotografii vechi şi dramatizări.\nProducător Angela Precup"
+    },
+    {
+      "time": "04:00",
+      "title": "Toţi împreună",
+      "details": "Studioul teritorial Timişoara\nM\nagazin interetnic în limbile minorităţilor\nAlte minorităţi\nProducător Miodrag Obradov\n(Reluare)"
+    },
+    {
+      "time": "05:30",
+      "title": "Maşina timpului",
+      "details": "Studioul teritorial Iaşi\nProducător Dan Trofin"
+    },
+    {
+      "time": "06:00",
+      "title": "Program preluat de la Televiziunea Publică din Ucraina destinat refugiaţilor",
+      "details": "Producător Ştefan Stănescu\nTransmisiune directă"
+    },
+    {
+      "time": "06:30",
+      "title": "Imnul României",
+      "details": ""
+    }
+  ]
+}

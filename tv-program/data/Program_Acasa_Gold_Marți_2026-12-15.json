@@ -1,0 +1,108 @@
+{
+  "station": "Acasa Gold",
+  "day": "Marți",
+  "date": "2026-12-15",
+  "program_count": 20,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Vorbeşte lumea",
+      "details": "Emisiunea abordează într-un ton vesel și optimist subiecte precum modă, frumusețe, sănătate, cooking sau parenting. Fiecare emisiune aduce în platou invitați din lumea mondenă, vedete și celebrități, artiști, dar și personalități publice și din sfera medicală sau culturală."
+    },
+    {
+      "time": "10:00",
+      "title": "Lacrimi de iubire",
+      "details": "Familia Varlam se numara printre cele mai bogate familii din Romania, mai ales ca Grigore Varlam (Bebe Cotimanis), capul familiei, este un om de afaceri care a creat un adevarat imperiu. \r\rEl este recasatorit cu Simona (Carmen Tanase), care si-a implinit astfel visul de a trai in confort, intr-o vila luxoasa. Mihai (Lucian Viziru), fiul Simonei din prima casatorie este un baiat timid, cu principii solide, care tocmai se intoarce de la o specializare in strainatate. Caracterul lui linisti"
+    },
+    {
+      "time": "11:30",
+      "title": "Îngerul răzbunării",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Pamantul, Soarele si tu",
+      "details": ""
+    },
+    {
+      "time": "15:00",
+      "title": "Vârstele iubirii",
+      "details": ""
+    },
+    {
+      "time": "16:00",
+      "title": "Ana şi noi speranţe",
+      "details": ""
+    },
+    {
+      "time": "17:00",
+      "title": "Dragoste si lupta",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Iubire și răzbunare",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Dragă mamă",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Prietene de-o viaţă",
+      "details": ""
+    },
+    {
+      "time": "21:00",
+      "title": "Dragoste si lupta",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Lacrimi de iubire",
+      "details": "Familia Varlam se numara printre cele mai bogate familii din Romania, mai ales ca Grigore Varlam (Bebe Cotimanis), capul familiei, este un om de afaceri care a creat un adevarat imperiu. \r\rEl este recasatorit cu Simona (Carmen Tanase), care si-a implinit astfel visul de a trai in confort, intr-o vila luxoasa. Mihai (Lucian Viziru), fiul Simonei din prima casatorie este un baiat timid, cu principii solide, care tocmai se intoarce de la o specializare in strainatate. Caracterul lui linisti"
+    },
+    {
+      "time": "23:00",
+      "title": "Dragă mamă",
+      "details": ""
+    },
+    {
+      "time": "00:00",
+      "title": "Vârstele iubirii",
+      "details": ""
+    },
+    {
+      "time": "01:00",
+      "title": "Ştirile Pro Tv",
+      "details": "Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete."
+    },
+    {
+      "time": "02:00",
+      "title": "Prietene de-o viaţă",
+      "details": ""
+    },
+    {
+      "time": "03:00",
+      "title": "Lacrimi de iubire",
+      "details": "Familia Varlam se numara printre cele mai bogate familii din Romania, mai ales ca Grigore Varlam (Bebe Cotimanis), capul familiei, este un om de afaceri care a creat un adevarat imperiu. \r\rEl este recasatorit cu Simona (Carmen Tanase), care si-a implinit astfel visul de a trai in confort, intr-o vila luxoasa. Mihai (Lucian Viziru), fiul Simonei din prima casatorie este un baiat timid, cu principii solide, care tocmai se intoarce de la o specializare in strainatate. Caracterul lui linisti"
+    },
+    {
+      "time": "04:00",
+      "title": "Dragă mamă",
+      "details": ""
+    },
+    {
+      "time": "05:00",
+      "title": "Iubire și răzbunare",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Pamantul, Soarele si tu",
+      "details": ""
+    }
+  ]
+}

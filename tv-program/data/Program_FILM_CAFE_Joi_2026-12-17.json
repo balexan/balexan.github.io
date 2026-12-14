@@ -1,0 +1,68 @@
+{
+  "station": "FILM CAFE",
+  "day": "Joi",
+  "date": "2026-12-17",
+  "program_count": 12,
+  "programs": [
+    {
+      "time": "07:25",
+      "title": "Cele trei dorințe ale Cenușăresei",
+      "details": "Povestea clasică a Cenușăresei: în mijlocul unei păduri acoperite de zăpezi, eroina se luptă cu mama vitregă, care se pune în calea visului fetei de a-l întâlni pe Făt-Frumos. O călătorie plină de emoții, aventuri, arcași și un bal la palatul regal."
+    },
+    {
+      "time": "09:10",
+      "title": "Vizitatorii 2: Culoarele timpului",
+      "details": "Pelicula continua aventurile cavalerului Godefroy de Montmirail care acum se pregateste de nunta cu Frenegonde de Pouille. Numai ca tatal ei intrerupe pregatirile pe motiv ca i se furasera bijuteriile si dantela cuvioasei Sainte-Rolande."
+    },
+    {
+      "time": "11:35",
+      "title": "King Kong trăiește",
+      "details": "Kong cade din turnurile gemene dar supravietuieste. Cu toate acestea, inima lui este slabita, așa că este înlocuită cu una artificială. Totul este bine până când simte că există undeva o femela și pleaca sa o caute."
+    },
+    {
+      "time": "13:50",
+      "title": "Căzut din cer",
+      "details": "Ajunsă in Savannah după ce prietenul ei moare într-un accident misterios, Lucinda, o adolescentă de 17 ani, se îndrăgostește de Daniel, dar descoperă un adevăr incredibil de tulburător: el este un înger căzut, iar iubirea lor este veche de secole..."
+    },
+    {
+      "time": "15:50",
+      "title": "A fost odata in China 2",
+      "details": "In aceasta continuare a filmului Wong Fei Hung, personajul pricipal se confrunta cu societatea The White Lotus, un cult fanatic al carui obiectiv este sa ii scoata pe europeni din China si sa-i atace pe chinezii care urmeaza obiceiurile occidentale."
+    },
+    {
+      "time": "18:15",
+      "title": "Legionarul",
+      "details": "Doi oameni sunt ucisi iar vina este aruncata asupra lui Alain Lefevre. Cu o clipa inainte ca politia si acolitii mafiotului sa-l prinda, Lefevre evadeaza intr-o identitate absolut noua - aceea de soldat, mercenar in Legiunea Straina Franceza."
+    },
+    {
+      "time": "20:00",
+      "title": "Terminatorul 3: Supremația roboților",
+      "details": "John are acum 18 ani, iar o femeie Terminator, Terminatrix, este trimisă de către roboţi pe urmele sale pentru a-l asasina. Alt Terminator se va întoarce în trecut pentru a-l proteja pe John: T-800 se întoarce şi va lupta în războiul contra roboţilor"
+    },
+    {
+      "time": "22:25",
+      "title": "...și ne izbăvește de Cel Rău...",
+      "details": "Detectivul din New York Sarchie (Eric Bana) are parte de propriile-i probleme, dar viaţa i se dă peste cap când începe să investigheze o serie de crime pe cât de oribile, pe atât de inexplicabile. Detectivul face echipă cu un preot neconvenţional."
+    },
+    {
+      "time": "00:55",
+      "title": "Răzbunare în orașul morții 2",
+      "details": "Guerrero se întoarce din nou din morți pentru ca o relicvă furată sa nu ajunga în mâinile unei bande de soldați, care va cauza în cele din urmă iadul pe pământ."
+    },
+    {
+      "time": "03:15",
+      "title": "The Doors",
+      "details": "Filmul prezinta istoria grupului The Doors, care dubleaza biografia celebrului Jim Morrison. Este urmarita viata lui Morrison de la inceputul carierei, ca student la actorie in Los Angeles, pana la moartea acestuia in 1971, in urma unei supadoze."
+    },
+    {
+      "time": "06:00",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:35",
+      "title": "Servicii complete pentru Sara",
+      "details": "Joe Tyler nu are chiar cel mai grozav job din lume, dar nu se dã în lãturi de la nimic ca sã o îndeplineascã. Treaba lui este sã facã rost de documente legale în diferite procese, iar printre clientii sãi se numãrã si oameni obisnuiti, si milionari."
+    }
+  ]
+}

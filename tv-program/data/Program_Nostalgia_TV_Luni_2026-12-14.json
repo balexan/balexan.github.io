@@ -1,0 +1,83 @@
+{
+  "station": "Nostalgia TV",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 15,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Desene animate",
+      "details": ""
+    },
+    {
+      "time": "07:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "08:00",
+      "title": "Oliver Twist",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Desene animate",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Festivalul Amara",
+      "details": ""
+    },
+    {
+      "time": "12:45",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "13:15",
+      "title": "Concert Marcel Pavel",
+      "details": ""
+    },
+    {
+      "time": "15:30",
+      "title": "Mica prințesă",
+      "details": ""
+    },
+    {
+      "time": "17:00",
+      "title": "Generalul",
+      "details": ""
+    },
+    {
+      "time": "18:30",
+      "title": "Harmonica",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Terra Nostra",
+      "details": "Terra Nostra ilustează incredibila\npoveste de dragoste dintre Matheu (Thiago Lacerda) şi Juliana (Ana\nPaula Arosio), care se întâlnesc la începutul secolului al XIX-lea, în\ncăutarea unei vieţi mai bune. Ei se cunosc pe vasul care duce din\nGenova în Brazilia familii de italieni care vor să muncească pe\nplantaţiile de arbori de cafea"
+    },
+    {
+      "time": "22:00",
+      "title": "Omul din umbră",
+      "details": ""
+    },
+    {
+      "time": "23:55",
+      "title": "Diavolul și cele zece porunci",
+      "details": ""
+    },
+    {
+      "time": "02:15",
+      "title": "Programe în reluare",
+      "details": ""
+    }
+  ]
+}

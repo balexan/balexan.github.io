@@ -1,0 +1,133 @@
+{
+  "station": "BBC First",
+  "day": "Duminică",
+  "date": "2026-12-13",
+  "program_count": 25,
+  "programs": [
+    {
+      "time": "07:05",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "08:05",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "09:05",
+      "title": "Zbor peste inimi",
+      "details": "O adaptare a romanului autobiografic al Florei Thompson, Zbor peste inimi, a cărui acțiune se petrece în secolul 19 în Oxfordshire. O tânără se mută la oraș unde își începe ucenicia la poștă."
+    },
+    {
+      "time": "10:35",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "11:40",
+      "title": "Crime în Londra",
+      "details": "Serie dramatică care urmărește detectivii unei echipe de elită de investigare a crimelor din Londra."
+    },
+    {
+      "time": "12:40",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "13:40",
+      "title": "Dincolo de paradis",
+      "details": "În această continuare a serialului \"Death in Paradise,\" detectivul Humphrey Goodman și logodnica sa, Martha Lloyd, se mută din viața agitată a orașului în liniștea rurală britanică."
+    },
+    {
+      "time": "14:45",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "15:55",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "17:00",
+      "title": "Cheamă moașa",
+      "details": ""
+    },
+    {
+      "time": "18:05",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "19:05",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    },
+    {
+      "time": "19:55",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "21:00",
+      "title": "Art Detectives",
+      "details": "În cel mai mic departament al Poliției Metropolitane, Unitatea pentru infracțiuni împotriva patrimoniului, un detectiv pasionat de artă se ocupă de cazuri legate de lumea artei, antichităților, obiectelor de colecție și patrimoniului cultural."
+    },
+    {
+      "time": "22:00",
+      "title": "Mica Dorrit",
+      "details": ""
+    },
+    {
+      "time": "23:10",
+      "title": "Mica Dorrit",
+      "details": ""
+    },
+    {
+      "time": "00:15",
+      "title": "Blackadder II",
+      "details": "In aceasta serie, Edmund Blackadder este un fruntas dvorean la curtea Reginei Elizabeth I. Suavul si vicleanul Edmund este asistat de netotul si impiedicatul Baldrick si imbecilul Lord Percy. Inamicul principal al lui Edmund este slugarnicul Lord Melchert..."
+    },
+    {
+      "time": "00:55",
+      "title": "Blackadder II",
+      "details": "In aceasta serie, Edmund Blackadder este un fruntas dvorean la curtea Reginei Elizabeth I. Suavul si vicleanul Edmund este asistat de netotul si impiedicatul Baldrick si imbecilul Lord Percy. Inamicul principal al lui Edmund este slugarnicul Lord Melchert..."
+    },
+    {
+      "time": "01:30",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "02:40",
+      "title": "Crime în Londra",
+      "details": "Serie dramatică care urmărește detectivii unei echipe de elită de investigare a crimelor din Londra."
+    },
+    {
+      "time": "03:30",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "04:15",
+      "title": "Dincolo de paradis",
+      "details": "În această continuare a serialului \"Death in Paradise,\" detectivul Humphrey Goodman și logodnica sa, Martha Lloyd, se mută din viața agitată a orașului în liniștea rurală britanică."
+    },
+    {
+      "time": "05:10",
+      "title": "Misterele măicuţei Boniface",
+      "details": "Sora Boniface este călugăriță catolică. Pe lângă îndatoririle sale religioase, ea conduce scuterul, produce vin și are un doctorat în criminalistică, ce-i permite să participe la investigațiile polițieilocale."
+    },
+    {
+      "time": "06:00",
+      "title": "Moarte în Paradis",
+      "details": ""
+    },
+    {
+      "time": "06:55",
+      "title": "Părintele Brown",
+      "details": "Serial inspirat din poveștile lui GK Chesterton. Un preot catolic are o abilitate înnăscută pentru a dezlega mistere în orășelul englez pe ai cărui locuitori în păstorește."
+    }
+  ]
+}

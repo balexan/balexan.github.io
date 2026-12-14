@@ -1,0 +1,88 @@
+{
+  "station": "PRO TV",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 16,
+  "programs": [
+    {
+      "time": "05:00",
+      "title": "Batem Palma",
+      "details": "Batem palma?"
+    },
+    {
+      "time": "06:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Vorbește Lumea",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "14:00",
+      "title": "Dinastia dragostei",
+      "details": ""
+    },
+    {
+      "time": "15:00",
+      "title": "Fata din vis",
+      "details": "Episodul 56"
+    },
+    {
+      "time": "16:00",
+      "title": "Lecții de viață",
+      "details": "E33 - Jackpot"
+    },
+    {
+      "time": "17:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Batem Palma",
+      "details": "Batem palma?"
+    },
+    {
+      "time": "19:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Stirile Sportive",
+      "details": ""
+    },
+    {
+      "time": "20:25",
+      "title": "Vremea",
+      "details": ""
+    },
+    {
+      "time": "20:30",
+      "title": "Vocea României",
+      "details": ""
+    },
+    {
+      "time": "00:00",
+      "title": "Instinct de mama",
+      "details": ""
+    },
+    {
+      "time": "02:00",
+      "title": "Moșul cel gras",
+      "details": ""
+    },
+    {
+      "time": "04:00",
+      "title": "Vorbește Lumea",
+      "details": ""
+    }
+  ]
+}

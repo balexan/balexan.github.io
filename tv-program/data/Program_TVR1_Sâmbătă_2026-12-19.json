@@ -1,0 +1,123 @@
+{
+  "station": "TVR1",
+  "day": "Sâmbătă",
+  "date": "2026-12-19",
+  "program_count": 23,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Vorbeşte corect!",
+      "details": "Best of\nProducători şi realizatori : Cristina Dănilă şi Radu Dănilă"
+    },
+    {
+      "time": "07:30",
+      "title": "Vreau să fiu sănătos!",
+      "details": "Prezinta Izabela Marinescu\nDurerile articulare\nPrevenție în sănătatea bărbaților\nPoliclinică socială\nPregătirea tenului pentru un machiaj special\nGazul ilariant\nProducător Beatrice Cioba\nSezon nou"
+    },
+    {
+      "time": "08:00",
+      "title": "Weekend matinal",
+      "details": "Sport\nPrezintă Anca Mazilu şi Bogdan Muzgoci\nProducatori: Raluca Neagu, Horaţiu Rusu\nTransmisiune directă"
+    },
+    {
+      "time": "10:00",
+      "title": "Casa viitoruluicu Emilian Grigore",
+      "details": "Casa viitorului\ncu Emilian Grigore\nEmilian Grigore, specialist în construcții sustenabile pornește prin România pentru a descoperi case, tehnologii și oameni care ne ajută să înțelegem cum putem construi și locui mai bine.\n„Casa Viitorului” pune în dialog experiențele proprietarilor cu explicațiile constructorilor și ale specialiștilor, de la confortul de zi cu zi până la consumul de energie.\nPremieră"
+    },
+    {
+      "time": "10:30",
+      "title": "Povestea din ochii lor",
+      "details": "Prezentator Irninis Miricioiu\n”Povestea din ochii lor”porneste de la realitatea zilelor noastre in care cei mai multi oameni nu stiu ca si animalele au drepturi prevazute de lege si nu cunosc obligatiile pe care le au in calitate de proprietari sau simpli cetateni in raport cu animalele din jurul lor.\nEste un magazin educativ in care personajele principale sunt necuvantatoarele.\nO emisiune care te va informa, te va ajuta sa descoperi lumea animalelor, te va educa, te va face sa privesti mai atent reactiile si nevoile acestora, te va face sa zambesti uneori, va starni o lacrima alteori si cel mai important, va schimba mentalitati.\nRubrici:\nSi animalele au drepturi\nEducatie pentru toate varstele\nVeterinarul va raspunde\nVindecare prin iubire\nUn camin pentru fiecare\nUmor pe patru picioare\nJurnalisti: Roxana Iordache, Raluca Amzar\nProducător Mihaela Grădinaru"
+    },
+    {
+      "time": "11:00",
+      "title": "Vedeta familiei",
+      "details": "Prezinta Florina Constantinescu\nTalent-show în care protagonişti sunt copiii\nJurații emisiunii:\nCrina Mardare, Elena Gheorghe, Bibi, Sanda Ladoși, Andreea Bălan,\nAurelian Temișan, Radu Ștefan Bănică\nProducător Monica Mihai\n(Reluare)"
+    },
+    {
+      "time": "12:30",
+      "title": "Alchimia banilor",
+      "details": "Realizator şi moderator Narcis Popescu\nJurnalişti TV: Roxana Ghiţulescu, Bernard Tatomir\nProducător Raluca Amzăr"
+    },
+    {
+      "time": "13:00",
+      "title": "Ora regelui",
+      "details": "Producător Lidia Voicu\nSezon nou"
+    },
+    {
+      "time": "14:00",
+      "title": "Telejurnal",
+      "details": "Ştiri   Meteo   Sport\nPrezintă: Andra Soceanu/Loredana Iordache\nProducător Anamaria Panait\nTransmisiune directă"
+    },
+    {
+      "time": "15:00",
+      "title": "TVR 70",
+      "details": "Teatru\nNEPOTU’\nde Adrian Lustig\nRegia\nHoratiu Malaele\nCu:\nTamara Buciuceanu-Botez, Şerban Pavlu\nUn veritabil recital al actriţei Tamara Buciuceanu Botez, secondată cu tact şi discreţie de Şerban Pavlu, sub semnul histrionismului inconfundabil al regizorului Horaţiu Mălăele. Spectacolul preluat de la Teatrul de Comedie dă seama de faptul că umorul de bună calitate poate şi trebuie să ţină piept acelor mostre de vulgaritate ce au invadat divertismentul de la noi şi de aiurea.\n„Robustă ca o locomotivă germană, puternică şi violentă ca bomba de la Los Alamos, mieroasă sau mieunată ca pisicile desenelor animate, frumoasă cât s-a putut, sperioasă şi piţigăiată, melancolică sau tandră ca filmele indiene, dansantă şi ţopăitoare, când cele de vârsta ei s-au vândut de mult resemnării, cântând în falset ca mine sau „pe bune” ca Frank Sinatra, imprevizibilă ca ziua de mâine,\nTamara Buciuceanu este o imensă uzină plutitoare pe oceanul artelor atât de dramatice, o minune singulară, născută anume să ne uluiască”-Horaţiu Mălăele\nAsistenta tehnica Laurentiu Ungureanu\nSunetul Dan Guinea, Stelian Miu\nEditori imagine Monica Andrei, Ionut Andrei, Marius Barbulescu\nDirector imagine Cristian Stoian\nRegia de montaj Judith Georgescu\nMuzica George Marcu\nScenografie Anca Marcu\nCostume Adriana Popa\nRegia tv. Silviu Jicman\nRegia Horaţiu Mălăele\nProducator Zoe Balan\n(AP)"
+    },
+    {
+      "time": "16:30",
+      "title": "Nepieritorii",
+      "details": "Producător Marin Găbudean\n(Reluare)"
+    },
+    {
+      "time": "17:00",
+      "title": "Vizită de lucru",
+      "details": "Gianina Corondan declanșează un nou sezon de Vizită de lucru. Proiectul, lansat în 2015, intra astfel în al doilea deceniu de incursiuni în lumea afacerilor locale românești. De data aceasta, jurnalista chestionează sfera culinară, cu preparate și ingrediente locale, iubite de români. Cat mai tinem la rețetele vechi? Care-s legăturile adânci care ne influentează gustul? În ce măsură ne interesează să cumpăram local? Vizitele în fabrici, ferme, gospodării si afaceri artizanale, asociate cu părerile unor specialiști exact ca vinul cu mâncarea potrivită ,vor contura un tablou al poftelor, dar mai ales al alegerilor noastre culinare în\nsecolul 21.\nGianina Corondan revine in noul sezon cu această investigație veselă, care va pune lumina pe întâlnirea dintre cei care pun masa si cei care se așază la ea.\nRealizator Gianina Corondan\nSezon nou"
+    },
+    {
+      "time": "17:30",
+      "title": "TVR 70",
+      "details": "Adevăruri despre trecut\nÎn iulie 1969, un echipaj alcătuit din 3 astronauți americani a pus pentru prima dată piciorul pe Lună. Evenimentul epocal a fost transmis în direct în întreaga lume. Televiziunea Română a fost una dintre puținele televiziuni din lumea comunistă care a transmis în direct aselenizarea misiunii Apollo 11.\nÎn materialul LUNA PARK din cadrul emisiunii ADEVĂRURI DESPRE TRECUT realizat de Gheorghe Preda, faceți cunoștință cu câțiva dintre colegii noștri care au participat la acest eveniment.\nRealizator Gheorghe Preda\nProducător Raluca Rogojină"
+    },
+    {
+      "time": "18:00",
+      "title": "Teleenciclopedia",
+      "details": "ARMATA ROMANTICILOR. REVOLUŢIA ROMANTICĂ\n(1827-1832) (ep.5)\nPoporul analfabet din Franţa nu poate citi pamfletele, dar se distrează la vederea caricaturilor semnate de antimonarhistul Charles Philipon şi de tânărul Honoré Daumier. Indignat, Ludovic-Filip hotărăște ca făptașii să primească șase luni de închisoare pentru „incitare la ură și dispreț față de guvernanți”. Daumier și Philipon ajung astfel la Sainte‑Pélagie, devenită un „club select” al recalcitranților. Unul dintre întemnițați este poetul Gérard de Nerval, arestat la o manifestație republicană studențească.\nWILHELM CUCERITORUL\n(ep.2)\nLa doar șapte ani, Wilhelm rămâne singurul moștenitor al Normandiei după ce tatăl său, Robert I Magnificul, moare pe drumul spre casă, după un pelerinaj la Ierusalim. Înconjurat de dușmani, tânărul duce supraviețuiește luptelor pentru putere. La 19 ani, aflând că vărul său, Guy de Brionne, a pus la cale asasinarea lui, se refugiază în fortăreața din Falaise și pregătește contraatacul. Abil politician, încheie alianțe, inclusiv cu regele Franței, și obține victoria de la Val-ès-Dunes, în august 1047, restabilind ordinea în ducat.\nTĂRÂMURI ŞI LEGENDE\n.\nAPA\n(ep.6)\nGuillermo De Anda Alanis, directorul proiectului Gran Acuifero Maya, explorează apele subterane din Peninsula Yucatán alături de o echipă multidisciplinară, folosind sonare și dispozitive laser. Pentru a evita hipotermia, scufundătorii poartă costume speciale, iar pentru a proteja formațiunile calcaroase, utilizează butelii cu flotabilitate nulă. Sistemul carstic din Yucatán se întinde peste 300 km, cuprinde între 7.000 și 10.000 de peșteri și atinge adâncimea de 119 metri în El Pit.\nODISEEA UNEI SEPII\n(ep.5)\nPurtată de curenți la sute de kilometri de locul unde a eclozat, sepia caută instinctiv apele liniștite din apropierea țărmurilor. Specie solitară, Sepia officinalis interacționează cu alte exemplare doar în perioada reproducerii și în timpul migrațiilor sezoniere. Tocmai a pătruns în apele unui port, iar pe înotătoare i-au apărut „imprimeuri” noi. O remarcă imediat un mascul mare și colorat, cu modele contrastante irezistibile. E dragoste la prima vedere!\nEmisiune de: Ioana Dimoftache, Viviana Roșca, Mircea Neacşa\nAUDIENTA GENERALA(AG)\n(AG)"
+    },
+    {
+      "time": "19:00",
+      "title": "Telejurnal",
+      "details": "Ştiri\nSport  Meteo(înregistrat).\nPrezintă Alina Stancu\nProducatori: Diana Anghel, Dorin Munteanu\nTransmisiune directă"
+    },
+    {
+      "time": "20:00",
+      "title": "Regina deşertului",
+      "details": "Film\n(QUEEN OF THE DESERT-SUA, Maroc, 2015)\nRegia\nWerner Herzog\nCu:\nNicole Kidman, Robert Pattison, James Franco, Damian Lewis\nDramă, aventuri\n. Exploratoare, scriitoare, spion, arheolog și diplomat cu influență covârșitoare asupra Orientului Mijlociu de la începutul secolului XX, Gertrude Bell a avut un rol important în modernizarea statelor Irak și Iordania, devenind negociator între Imperiul Britanic şi numeroasele triburi din Orientul Mijlociu. Iubită de localnici și respectată de autorităţi, Bell a devenit una dintre cele mai puternice femei ale acelei epoci. Filmul lui Werner Herzog urmăreşte cronologic evenimentele din viaţa eroinei, începând cu tinereţea acesteia, până la moartea ei.\nRedactor Cristina Crăciun\n(12)"
+    },
+    {
+      "time": "22:30",
+      "title": "Rock Maniac",
+      "details": "Un sezon nou de rock, cu rost!\nS-a cântat, dar s-a și lansat! A fost un an 2026 bogat în muzici de calitate. S-au dat și multe rateuri, echilibrul Universului o cere. Că le avem pe disc sau doar în clip, că sunt amintiri de la festivaluri sau doar întâmplări petrecute departe de scenele din țară, sonoritățile anului care tocmai se încheie au primit analize, note și clasamente de la CRISTI I. POPESCU și MIHAI ”CORO” CARAVEȚEANU.\nRealizator şi producător Cristi I. Popescu\nJurnalişti: Ana Maria Pleşcan, Laurenţiu Mandu\nSezon nou"
+    },
+    {
+      "time": "23:30",
+      "title": "Sport sângeros",
+      "details": "(BLOODSPORT-SUA, 1988)\nRegia\nNewt Arnold\nCu:\nJean-Claude Van Damme, Leah Ayres, Bolo Yeung, Forest Whitaker\nFilm de acţiune\n. Frank Dux, căpitan în armata SUA, pleacă la Hong Kong fără aprobarea superiorilor săi, pentru a participa la un turneu clandestin şi extrem de periculos de arte marțiale. El își propune să-și onoreze sensei-ul, pe Senzo Tanaka, și se confruntă cu un adversar feroce, campionul en-titre Chong Li.\nRedactor Vlad Ţurcan\n(15)"
+    },
+    {
+      "time": "01:30",
+      "title": "Regina deşertului",
+      "details": "(QUEEN OF THE DESERT-SUA, Maroc, 2015)\nRegia\nWerner Herzog\nCu:\nNicole Kidman, Robert Pattison, James Franco, Damian Lewis\nDramă, aventuri\n.\nRedactor Cristina Crăciun\n(Reluare)\n(12)"
+    },
+    {
+      "time": "03:30",
+      "title": "Vorbeşte corect!",
+      "details": "Best of\nProducători şi realizatori : Cristina Dănilă şi Radu Dănilă"
+    },
+    {
+      "time": "04:00",
+      "title": "M.A.I. aproape de tine",
+      "details": "(Reluare)"
+    },
+    {
+      "time": "04:30",
+      "title": "Viaţa satului",
+      "details": "Producători: Ioana Mureşan, Viorel Popescu"
+    },
+    {
+      "time": "06:30",
+      "title": "Imnul României",
+      "details": ""
+    }
+  ]
+}

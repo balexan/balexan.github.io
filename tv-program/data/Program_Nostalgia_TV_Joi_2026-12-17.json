@@ -1,0 +1,68 @@
+{
+  "station": "Nostalgia TV",
+  "day": "Joi",
+  "date": "2026-12-17",
+  "program_count": 12,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Alberto Express",
+      "details": ""
+    },
+    {
+      "time": "09:00",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "10:00",
+      "title": "Desene animate",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Terra Nostra",
+      "details": "Terra Nostra ilustează incredibila\npoveste de dragoste dintre Matheu (Thiago Lacerda) şi Juliana (Ana\nPaula Arosio), care se întâlnesc la începutul secolului al XIX-lea, în\ncăutarea unei vieţi mai bune. Ei se cunosc pe vasul care duce din\nGenova în Brazilia familii de italieni care vor să muncească pe\nplantaţiile de arbori de cafea"
+    },
+    {
+      "time": "13:00",
+      "title": "Concert Marcel Pavel",
+      "details": ""
+    },
+    {
+      "time": "15:30",
+      "title": "Cascadorii râsului",
+      "details": ""
+    },
+    {
+      "time": "16:00",
+      "title": "Oliver Twist",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Un rege la New York",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Terra Nostra",
+      "details": "Terra Nostra ilustează incredibila\npoveste de dragoste dintre Matheu (Thiago Lacerda) şi Juliana (Ana\nPaula Arosio), care se întâlnesc la începutul secolului al XIX-lea, în\ncăutarea unei vieţi mai bune. Ei se cunosc pe vasul care duce din\nGenova în Brazilia familii de italieni care vor să muncească pe\nplantaţiile de arbori de cafea"
+    },
+    {
+      "time": "22:00",
+      "title": "Culoarea minciunilor",
+      "details": ""
+    },
+    {
+      "time": "00:15",
+      "title": "Programe în reluare",
+      "details": ""
+    }
+  ]
+}

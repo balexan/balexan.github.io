@@ -1,0 +1,103 @@
+{
+  "station": "Acasa",
+  "day": "Vineri",
+  "date": "2026-12-18",
+  "program_count": 19,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Zerhun",
+      "details": ""
+    },
+    {
+      "time": "08:00",
+      "title": "Condamnați la iubire",
+      "details": ""
+    },
+    {
+      "time": "09:00",
+      "title": "Dinastia dragostei",
+      "details": "Timur, un mecanic copleșit de datorii, se vede implicat în secretele familiei Karsli și preia în mod neașteptat rolul moștenitorului Zafer Karsli, schimbând pentru totdeauna viețile tuturor."
+    },
+    {
+      "time": "10:00",
+      "title": "Fata din vis",
+      "details": ""
+    },
+    {
+      "time": "11:00",
+      "title": "Ştirile Acasă Actualităţi",
+      "details": ""
+    },
+    {
+      "time": "12:00",
+      "title": "Suflet de gheata",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Aproape de tine",
+      "details": ""
+    },
+    {
+      "time": "15:00",
+      "title": "Ştirile Acasă Magazin",
+      "details": ""
+    },
+    {
+      "time": "16:00",
+      "title": "Kavya",
+      "details": ""
+    },
+    {
+      "time": "17:00",
+      "title": "Inimă de aur",
+      "details": ""
+    },
+    {
+      "time": "19:00",
+      "title": "Zerhun",
+      "details": ""
+    },
+    {
+      "time": "21:00",
+      "title": "Condamnați la iubire",
+      "details": ""
+    },
+    {
+      "time": "22:00",
+      "title": "Cennet",
+      "details": ""
+    },
+    {
+      "time": "23:00",
+      "title": "Leylifer",
+      "details": ""
+    },
+    {
+      "time": "00:00",
+      "title": "Sub semnul iubirii",
+      "details": ""
+    },
+    {
+      "time": "01:00",
+      "title": "Leyla",
+      "details": ""
+    },
+    {
+      "time": "03:00",
+      "title": "Drumul catre Soare",
+      "details": ""
+    },
+    {
+      "time": "05:00",
+      "title": "Ştirile Acasă Magazin",
+      "details": ""
+    },
+    {
+      "time": "06:00",
+      "title": "Rubi",
+      "details": ""
+    }
+  ]
+}

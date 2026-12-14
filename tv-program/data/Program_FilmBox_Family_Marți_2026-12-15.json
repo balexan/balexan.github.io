@@ -1,0 +1,98 @@
+{
+  "station": "FilmBox Family",
+  "day": "Marți",
+  "date": "2026-12-15",
+  "program_count": 18,
+  "programs": [
+    {
+      "time": "07:00",
+      "title": "Lassie și căutătorii de aur",
+      "details": "După ani intregi de prospectare, Jonathan gaseste in sfarsit aur. El se întoarce în oraș dar afla că partenerul său a murit, iar micul Tommy nu mai are tată. Noul partener al lui Jonathan, Lin, nu este interesat sa imparta aurul si vrea sa il omoare."
+    },
+    {
+      "time": "08:10",
+      "title": "10 lucruri pe care ar trebui să le facem înainte să ne despărțim",
+      "details": "După ce Abigail, o mamă singură cu doi copii, rămâne însărcinată după o aventură de o noapte cu Ben, cei doi încearcă să dea o sansa relatiei lor."
+    },
+    {
+      "time": "09:25",
+      "title": "Maratonul",
+      "details": "Patru prieteni - Gerard, Leo, Kees şi Nico - lucrează împreună în garajul lui Gerard. Afacerea nu merge tocmai bine, falimentul bate la uşă, slujbele lor sunt în pericol. O şansă apare ca din senin - un pariu pe o sumă mare de bani cu un bogătaş."
+    },
+    {
+      "time": "11:15",
+      "title": "Întâlnirea de Crăciun",
+      "details": "În preajma Crăciunului, la 2 ani de la moartea prematură a mamei sale, Jules decide să-i găsească tatălui ei o iubită, înscriindu-l pe mai multe platforme online de întâlniri fără știrea lui."
+    },
+    {
+      "time": "12:45",
+      "title": "Dulce-amărui",
+      "details": "Brian, expert in cafea, are aparent o viață perfectă. Ticha, o directoare de PR din Bangkok, iși sacrifică viața amoroasă pentru carieră. La rugămintea părinților săi, Ticha îl duce pe Brian pe plantațiile de cafea din Southern Krabi."
+    },
+    {
+      "time": "14:30",
+      "title": "Guido Superstar",
+      "details": "Un imigrant italian este aruncat în lumea lorzilor drogurilor, a super-mașinilor și a agenților secreți în această comedie de acțiune. Lucrurile merg prost și Guido trebuie să își repare greșelile înainte de a fi ucis sau si mai rău, deportat."
+    },
+    {
+      "time": "15:55",
+      "title": "Jaful perfect",
+      "details": "Kevin, Sam si Rob sunt trei tineri care au o pasiune neobisnuita: in timpul liber ei planuiesc jafuri perfecte, doar pentru a se distra, fara a avea intentia de a le pune vreodata in practica. Insa jocul lor ia o turnura neasteptata."
+    },
+    {
+      "time": "17:25",
+      "title": "Averea lui Cookie",
+      "details": "Excentrica si batrana doamna Cookie, stalpul moral si financiar al micii societati din oras se sinucide. Temandu-se ca numele familiei va fi patat, nepoata ei inghite biletul de adio si transforma scena sinuciderii in scena unui jaf cu crima."
+    },
+    {
+      "time": "19:20",
+      "title": "Reședința Goldberg",
+      "details": "Cu acțiunea plasată în anii '80, naratorul prezintă întâmplările din copilăria sa - alături de o mamă super protectivă, un tată ușor coleric, o soră mai mare rebelă, un frate mai mare încăpățânat și un bunic cu rolul de confident."
+    },
+    {
+      "time": "19:45",
+      "title": "Reședința Goldberg",
+      "details": "Cu acțiunea plasată în anii '80, naratorul prezintă întâmplările din copilăria sa - alături de o mamă super protectivă, un tată ușor coleric, o soră mai mare rebelă, un frate mai mare încăpățânat și un bunic cu rolul de confident."
+    },
+    {
+      "time": "20:10",
+      "title": "Reședința Goldberg",
+      "details": "Cu acțiunea plasată în anii '80, naratorul prezintă întâmplările din copilăria sa - alături de o mamă super protectivă, un tată ușor coleric, o soră mai mare rebelă, un frate mai mare încăpățânat și un bunic cu rolul de confident."
+    },
+    {
+      "time": "20:35",
+      "title": "Reședința Goldberg",
+      "details": "Cu acțiunea plasată în anii '80, naratorul prezintă întâmplările din copilăria sa - alături de o mamă super protectivă, un tată ușor coleric, o soră mai mare rebelă, un frate mai mare încăpățânat și un bunic cu rolul de confident."
+    },
+    {
+      "time": "21:00",
+      "title": "Mama Weed",
+      "details": "Un traducător care lucrează pentru poliție ajunge implicat în cealaltă tabără a traficului de droguri."
+    },
+    {
+      "time": "22:45",
+      "title": "Agenţii Vanguard",
+      "details": "Vanguard, o companie de pază și protecție devine singura șansă de supraviețuire pentru un contabil care devine ținta celei mai periculoase organizații de mercenari."
+    },
+    {
+      "time": "00:25",
+      "title": "Generația Um",
+      "details": "\"Generation Um...\" este o drama ce ii prezinta pe cei trei protagonisti John, Mia si Violet si abandonul lor in fata vietii."
+    },
+    {
+      "time": "02:00",
+      "title": "Taci și cântă!",
+      "details": "Câţiva prieteni care au cântat în acelaşi ansamblu la facultate se întâlnesc din nou la nunta unuia dintre ei. O întâlnire după mulţi ani este un prilej ideal pentru a-şi aminti vremurile trecute şi reflecta asupra vieţii"
+    },
+    {
+      "time": "03:30",
+      "title": "Night Board",
+      "details": ""
+    },
+    {
+      "time": "05:30",
+      "title": "Închiderea programului",
+      "details": ""
+    }
+  ]
+}

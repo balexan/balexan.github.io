@@ -1,0 +1,20 @@
+{
+    "acasa":         {"name": "Acasa", "type": "programetv", "slug": "acasa"},
+    "acasa-gold":    {"name": "Acasa Gold", "type": "programetv", "slug": "acasa-gold"},
+    "amc":           {"name": "AMC", "type": "programetv", "slug": "amc"},
+    "axn":           {"name": "AXN", "type": "programetv", "slug": "axn"},
+    "bbc":           {"name": "BBC First", "type": "programetv", "slug": "bbc-first"},
+    "cinemaraton":   {"name": "Cinemaraton", "type": "programetv", "slug": "cinemaraton"},
+    "epic":          {"name": "Epic Drama", "type": "programetv", "slug": "epic-drama"},
+    "filmcafe":      {"name": "Film Cafe", "type": "programetv", "slug": "film-cafe"},
+    "filmboxfamily": {"name": "Film Box Family", "type": "programetv", "slug": "filmbox-family"},
+    "happy":         {"name": "Happy Channel", "type": "happy"},
+    "kanald":        {"name": "Kanal D", "type": "kanald"},
+    "kanald2":        {"name": "Kanal D2",  "type": "programetv", "slug": "kanal-d2"},
+    "nostalgia":     {"name": "Nostalgia TV", "type": "programetv", "slug": "nostalgia-tv"},
+    "prima":         {"name": "Prima", "type": "programetv", "slug": "prima-tv"},
+    "protv":         {"name": "PRO TV", "type": "protv", "channel_id": 1},
+    "tvr1":          {"name": "TVR1", "type": "tvr", "channel": "tvr1"},
+    "tvr2":          {"name": "TVR2", "type": "tvr", "channel": "tvr2"},
+    "tvr3":          {"name": "TVR3", "type": "tvr", "channel": "tvr3"}
+}

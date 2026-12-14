@@ -1,0 +1,88 @@
+{
+  "station": "Cinemaraton",
+  "day": "Duminică",
+  "date": "2026-12-13",
+  "program_count": 16,
+  "programs": [
+    {
+      "time": "07:20",
+      "title": "CINEINTERVIU - EU SUNT AMZA PELLEA",
+      "details": ""
+    },
+    {
+      "time": "08:00",
+      "title": "Aventurile lui Babușcă",
+      "details": "Babusca si Scatiu, doi copii dintr-un sat din Delta Dunarii, sunt implicati fara voia lor intr-o \nafacere cu stupefiante. Cei doi copii Incearca sa scape de traficantii \ncare-i urmaresc."
+    },
+    {
+      "time": "09:35",
+      "title": "Săgeata căpitanului Ion",
+      "details": "Ion, un capitan de incredere in oastea lui Vlad Tepes, este indragostit de Ilinca, fiica vistiernicului Flor, care este insa logodita de tatal sau cu Andrei, un boier trecut de partea turcilor."
+    },
+    {
+      "time": "11:10",
+      "title": "Tufă de Veneția",
+      "details": "Un lunatic dirijor-regizor scoate la lumina, dintr-un fel de insectar, un caleidoscop de personaje. Comedie in \"zig-zag\" de la zambet la hohot de ras, inspirata de un volum al umoristului Valentin Silvestru."
+    },
+    {
+      "time": "12:25",
+      "title": "INAUGURAREA MUZEU AMZA PELLEA",
+      "details": ""
+    },
+    {
+      "time": "12:45",
+      "title": "Ana și \"hoțul\"",
+      "details": "Mihai e un student la Politehnică plecat în vacanţă la mare, unde fură o maşina şi provoacă un accident grav. Ca urmare este exmatriculat şi condamnat la închisoare. După ce îşi ispăşeşte pedeapsa, Mihai iese şi se angajează ca muncitor într-o uzină."
+    },
+    {
+      "time": "14:35",
+      "title": "Haiducii",
+      "details": "Film de aventuri pe fundal istoric. Actiunea se petrece in sec. al 18-lea in plina epoca fanariota. Amza, capitanul unei temute cete de haiduci, tradat de fratele sau de cruce Sarbu, e prins si aruncat in ocna."
+    },
+    {
+      "time": "16:25",
+      "title": "Dacii",
+      "details": "Decebal (Amza Pellea) este dispus să facă sacrificiul pentru a păstra integritatea poporului său. Septimius Severus (Pierre Brice), tânăr roman devotat ţării sale adoptive, va fi pus să aleagă între originile sale şi cultura în care a fost crescut."
+    },
+    {
+      "time": "18:30",
+      "title": "Ultimul cartuș",
+      "details": "Ultimul cartus al comisarului Miclovan este inca fierbinte in buzunarul lui Roman (Ilarion Ciobanu). Ramas fara sprijinul lui Miclovan, mort in misiune, comisarul Roman vrea sa-l vada pedepsit pe asasinul acestuia, un mafiot si contrabandist local."
+    },
+    {
+      "time": "20:20",
+      "title": "Duios Anastasia trecea",
+      "details": "Vara anului 1944: intr-un sat pe malul Dunarii, la granita cu Iugoslavia, ecourile razboiului abia daca se aud. Dar dincolo de aparenta liniste, lupta partizanilor romani si iugoslavi impotriva armatelor hitleriste este pe viata si pe moarte."
+    },
+    {
+      "time": "22:10",
+      "title": "Un comisar acuză",
+      "details": "Bucuresti, noiembrie 1940. Regimul legionar este in plina expansiune. Comisarul Moldovan (Sergiu Nicolaescu) este insarcinat cu anchetarea asasinarii detinutilor politici din inchisoarea Viraga, in noaptea de 26 spre 27 noiembrie."
+    },
+    {
+      "time": "00:15",
+      "title": "Nemuritorii",
+      "details": "Emisiunea este un dialog dedicat vietii si creatiei marilor actori romani de cinema, un dialog profesional dar si foarte personal si sensibil. Desenand traseul filmografic al actorului invitat, moderatorul se va opri asupra aspectelor inedite de pe platourile de filmare, asupra episoadelor din culisele filmarilor, asupra procesului de devenire al rolului si al filmului in intregul sau. Tinere actrite, cunoscute din diferite roluri de teatru, film sau televiziune, vor face elogiul actorului de film invitat in fiecare editie, caruia doresc sa-i cunoasca viata si creatiile starnind publicului telespectator interes si emotie (Crina Semciuc, Ana Ularu, Medeea Marinescu, Monica Davidescu, Andreea Bibiri, Cesonia Postelnicu, Ana Maria Moldovan, Irina Draganescu, etc). Printre invitati se numara: Ion Besoiu, Ileana Stana Ionescu, Florin Piersic, Sebastian Papaiani, Mircea Albulescu, Draga Olteanu Matei, Constantin Codrescu, Dorel Visan, Victor Rebengiuc, Tamara Buciuceanu Botez, Valentin Uritescu, Stela Popescu si multi altii."
+    },
+    {
+      "time": "02:15",
+      "title": "SPECTACOL IN MEMORIAM AMZA PELLEA",
+      "details": ""
+    },
+    {
+      "time": "04:00",
+      "title": "Cucerirea Angliei",
+      "details": "Acest film grandios transpune cinematografic legendara viata a lui Wilhelm, bastardul regelui Eduard. Renegat de mic, Wilhelm va fi silit sa se ascunda, timp de cinci ani, printre tarani."
+    },
+    {
+      "time": "05:20",
+      "title": "Cucerirea Angliei",
+      "details": "Acest film grandios transpune cinematografic legendara viata a lui Wilhelm, bastardul regelui Eduard. Renegat de mic, Wilhelm va fi silit sa se ascunda, timp de cinci ani, printre tarani."
+    },
+    {
+      "time": "06:40",
+      "title": "DICHISEANU: PRIETENII SI FILMELE",
+      "details": ""
+    }
+  ]
+}

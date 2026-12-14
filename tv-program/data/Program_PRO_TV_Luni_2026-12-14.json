@@ -1,0 +1,93 @@
+{
+  "station": "PRO TV",
+  "day": "Luni",
+  "date": "2026-12-14",
+  "program_count": 17,
+  "programs": [
+    {
+      "time": "05:15",
+      "title": "Batem Palma",
+      "details": "Batem palma?"
+    },
+    {
+      "time": "06:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "10:30",
+      "title": "Vorbește Lumea",
+      "details": ""
+    },
+    {
+      "time": "13:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "14:00",
+      "title": "Dinastia dragostei",
+      "details": ""
+    },
+    {
+      "time": "15:00",
+      "title": "Fata din vis",
+      "details": "Episodul 52"
+    },
+    {
+      "time": "16:00",
+      "title": "Lecții de viață",
+      "details": "EP3 - Gemenii"
+    },
+    {
+      "time": "17:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "18:00",
+      "title": "Batem Palma",
+      "details": "Batem palma?"
+    },
+    {
+      "time": "19:00",
+      "title": "Știrile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "20:00",
+      "title": "Stirile Sportive",
+      "details": ""
+    },
+    {
+      "time": "20:25",
+      "title": "Vremea",
+      "details": ""
+    },
+    {
+      "time": "20:30",
+      "title": "Las Fierbinți",
+      "details": "Sezonul 21, Episodul de Crăciun"
+    },
+    {
+      "time": "22:30",
+      "title": "Razbunarea asasinului",
+      "details": ""
+    },
+    {
+      "time": "00:30",
+      "title": "Stirile PRO TV",
+      "details": ""
+    },
+    {
+      "time": "01:00",
+      "title": "Greu de ucis II",
+      "details": ""
+    },
+    {
+      "time": "03:15",
+      "title": "Vorbește Lumea",
+      "details": ""
+    }
+  ]
+}

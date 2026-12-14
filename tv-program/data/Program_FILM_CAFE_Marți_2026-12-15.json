@@ -1,0 +1,83 @@
+{
+  "station": "FILM CAFE",
+  "day": "Marți",
+  "date": "2026-12-15",
+  "program_count": 15,
+  "programs": [
+    {
+      "time": "08:05",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "08:40",
+      "title": "Meteoritul",
+      "details": ""
+    },
+    {
+      "time": "10:25",
+      "title": "Servicii complete pentru Sara",
+      "details": "Joe Tyler nu are chiar cel mai grozav job din lume, dar nu se dã în lãturi de la nimic ca sã o îndeplineascã. Treaba lui este sã facã rost de documente legale în diferite procese, iar printre clientii sãi se numãrã si oameni obisnuiti, si milionari."
+    },
+    {
+      "time": "12:25",
+      "title": "Vizitatorii 2: Culoarele timpului",
+      "details": "Pelicula continua aventurile cavalerului Godefroy de Montmirail care acum se pregateste de nunta cu Frenegonde de Pouille. Numai ca tatal ei intrerupe pregatirile pe motiv ca i se furasera bijuteriile si dantela cuvioasei Sainte-Rolande."
+    },
+    {
+      "time": "15:10",
+      "title": "G.I. Jane",
+      "details": "Ambitiosul proiect al senatoarei Lilian DeHaven (Anne Bancroft) de a introduce o femeie in programul de pregatire al trupelor de elita SEALS pare din start supus esecului. Locotenentul Jordan O’Neil (Demi Moore) este propusa."
+    },
+    {
+      "time": "17:50",
+      "title": "Bibliotecarul 3: Dracula și Pocalul blestemat",
+      "details": "Bibliotecarul Flynn recuperează piatra filosofală în cadrul unei licitații, dar la scurt timp își pierde iubita. Flynn pleacă la New Orleans, unde se îndrăgostește de o cântăreață franceză. Fata e păzitoarea formulei care poate să reînvie vampirii."
+    },
+    {
+      "time": "19:40",
+      "title": "Greu de pensionat",
+      "details": "Un fost agent CIA compensează aventurile de odinioară\ncu o existenţă cât mai liniştită. Problemele încep în ziua când un\nasasin încearcă să-l ucidă. Frank apelează la echipa sa de\nodinioară (Freeman, Mirren, John Malkovich) pentru a lichida asasinul."
+    },
+    {
+      "time": "22:00",
+      "title": "Ape ucigașe",
+      "details": "Tânăra Haley Keller încearcă să-și salveze tatăl după ce orașul în care trăiesc este lovit de un uragan de categoria 5, însă se trezește blocată în casa înconjurată de ape pline de aligatori fioroși în căutare de pradă."
+    },
+    {
+      "time": "23:55",
+      "title": "Jaful de pe Baker Street",
+      "details": "Un vânzător de maşini cu un trecut dubios, Terry, a evitat întotdeauna loviturile mari. Dar cand Martine, o cunoştinţă din copilărie, îi spune cum să prade inexpugnabila bancă din Baker Street, Terry nu ratează ocazia."
+    },
+    {
+      "time": "02:25",
+      "title": "Scarface",
+      "details": "Scarface urmăreşte povestea unui emigrant cubanez, Tony Montana, care, împreună cu prietenul lui, Manny Ray, pune bazele unui puternic imperiu mafiot în Miami."
+    },
+    {
+      "time": "06:00",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:05",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:10",
+      "title": "Close Up",
+      "details": ""
+    },
+    {
+      "time": "06:45",
+      "title": "Zoom In",
+      "details": ""
+    },
+    {
+      "time": "06:55",
+      "title": "Orca",
+      "details": "Un pescar și echipajul său sunt ținta unei balene ucigașe care caută răzbunare pentru moartea partenerei sale."
+    }
+  ]
+}
