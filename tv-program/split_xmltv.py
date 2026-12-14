@@ -34,6 +34,38 @@ OUT_DIR = os.path.join(HERE, "data_xml")
 ICON_CACHE = os.path.join(HERE, "icons_xmltv")
 
 RO_WEEKDAYS = ["Luni", "Marți", "Miercuri", "Joi", "Vineri", "Sâmbătă", "Duminică"]
+
+# Heuristic channel grouping, derived from the mix of a channel's programme
+# <category> values (the feed has no channel category of its own). Each
+# programme category maps to a coarse bucket; the dominant bucket names the
+# channel. Rough by nature — many channels mislabel their own programmes.
+CAT_BUCKET = {
+    "Ştiri": "Stiri", "Sport": "Sport", "Desene animate": "Copii",
+    "Film": "Filme", "Film de scurt metraj": "Filme", "Emisiune de film": "Filme",
+    "Film erotic": "Adult",
+    "Muzică": "Muzica", "Concert": "Muzica",
+    "Documentar": "Documentare", "Serial": "Seriale",
+}
+# Bucket -> the user-facing group label stored in channels.json.
+GROUP_LABEL = {
+    "Stiri": "Știri", "Sport": "Sport", "Copii": "Copii", "Filme": "Filme",
+    "Adult": "Adult", "Muzica": "Muzică", "Documentare": "Documentare",
+}
+
+
+def channel_group(bucket_counts):
+    """Pick a channel's group label from its programme-bucket counts."""
+    total = sum(bucket_counts.values()) or 1
+    def f(k): return bucket_counts.get(k, 0) / total
+    if f("Adult") >= 0.4: return "Adult"
+    if f("Filme") >= 0.5: return "Filme"
+    if f("Copii") >= 0.4: return "Copii"
+    if f("Stiri") >= 0.4: return "Știri"
+    if f("Sport") >= 0.4: return "Sport"
+    if f("Documentare") >= 0.4: return "Documentare"
+    if f("Muzica") >= 0.4: return "Muzică"
+    if f("Filme") >= 0.25 or f("Seriale") >= 0.5: return "Filme & seriale"
+    return "Generale"
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
@@ -61,10 +93,11 @@ def clean_name(display_name, cid):
 def parse_xmltv(path):
     """Return (channels, programmes_by_id, days).
 
-    channels: {id: {"name","slug","icon_url"}}
+    channels: {id: {"name","slug","icon_url","category"}}
     programmes_by_id: {id: {date_iso: [ {time,title,details} ]}}
     """
     channels, progs, days = {}, {}, set()
+    buckets = {}  # id -> {bucket: count}, for the heuristic channel category
     for _ev, el in ET.iterparse(path, events=("end",)):
         if el.tag == "channel":
             cid = el.get("id")
@@ -82,6 +115,9 @@ def parse_xmltv(path):
             if not (title and len(start) >= 12 and start[:12].isdigit()):
                 el.clear()
                 continue
+            cat = (el.findtext("category") or "").strip()
+            b = CAT_BUCKET.get(cat, "General")
+            buckets.setdefault(cid, {})[b] = buckets.setdefault(cid, {}).get(b, 0) + 1
             date_iso = f"{start[0:4]}-{start[4:6]}-{start[6:8]}"
             days.add(date_iso)
             progs.setdefault(cid, {}).setdefault(date_iso, []).append({
@@ -94,6 +130,9 @@ def parse_xmltv(path):
     for by_date in progs.values():
         for d in by_date:
             by_date[d].sort(key=lambda p: p["time"])
+    # derive each channel's heuristic group from its programme-bucket mix
+    for cid, meta in channels.items():
+        meta["category"] = channel_group(buckets.get(cid, {}))
     return channels, progs, sorted(days)
 
 
@@ -186,6 +225,7 @@ def main(argv):
                            "dates": by_date}, f, ensure_ascii=False)
         index_channels.append({
             "id": cid, "name": meta["name"], "slug": meta["slug"],
+            "category": meta.get("category", "Generale"),
             "icon": icon_rel(icon_paths.get(cid)),
             "file": fname if count else None, "count": count,
         })

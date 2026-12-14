@@ -227,10 +227,17 @@ local time) with `ET.iterparse`, and writes into **`data_xml/`**:
   `{id, name, slug, dates: {YYYY-MM-DD: [{time,title,details}]}}`. Only written
   for channels that have programmes.
 - `channels.json` — the index: `{generated, days[], day_names{}, channels:[…]}`
-  where each channel is `{id, name, slug, icon, file, count}`. **`icon` is a
-  relative path** (`icons_xmltv/<safe-id>.<ext>`), *not* embedded base64 — that
-  kept the index at ~40 KB instead of ~7 MB. Icons are downloaded once (threaded,
-  cached in `icons_xmltv/`, type sniffed from magic bytes), continue-on-failure.
+  where each channel is `{id, name, slug, category, icon, file, count}`. **`icon`
+  is a relative path** (`icons_xmltv/<safe-id>.<ext>`), *not* embedded base64 —
+  that kept the index at ~40 KB instead of ~7 MB. Icons are downloaded once
+  (threaded, cached in `icons_xmltv/`, type sniffed from magic bytes),
+  continue-on-failure. **`category`** is a *heuristic* channel group (the feed
+  has no channel category of its own) derived from the mix of that channel's
+  programme `<category>` values: `channel_group()` buckets each programme
+  (CAT_BUCKET) and names the channel by its dominant bucket, else `Generale`.
+  Groups: Generale, Știri, Sport, Filme, Filme & seriale, Documentare, Muzică,
+  Copii, Adult. Rough — many channels mislabel their own programmes (e.g.
+  Cartoon Network's cartoons are tagged `Serial`, so it lands in Filme & seriale).
 
 ### 2. Build the shell — `build_schedule_xmltv.py`
 
@@ -252,14 +259,20 @@ CSS is sliced out of `build_schedule_html.PAGE` (doubled braces → single) so t
 look stays identical; the JS (TV-day stitch, tz offset, hour rail, current-hour
 scroll) is reimplemented client-side against the fetched data.
 
-- **Channel picker:** clicking the **"Program TV"** title opens an overlay
-  listing every channel (icon + name + checkbox), with a live search box and
+- **Channel picker:** opened by the **"Mai multe…"** button at the end of the
+  category strip (the "Program TV" title is now just a label). The overlay lists
+  every channel (icon + name + checkbox), **grouped by `category`** under
+  clickable section headers (`GROUP_ORDER` in the JS; a header toggles the whole
+  group on/off), with a live search box (hides empty groups) and
   **Toate / Niciunul / OK**. Channels with `count: 0` are omitted.
-- **Top chip strip** (`.stations` in the first line): the selected channels as
-  horizontally-scrolling chips + **Toate**, a quick show/hide filter over the
-  columns (same `hidden`-Set isolate/toggle behaviour as the scraper viewer).
-  The picker changes *which channels exist*; the chips temporarily hide/show
-  among them. The day selector replaces this strip while open.
+- **Top category strip** (`.stations` in the first line): the channel
+  **categories** present among the selected channels, as horizontally-scrolling
+  chips + **Toate**, then the **"Mai multe…"** button (always shown, even when
+  nothing is selected, so the picker is always reachable). The chips are a
+  **radio** filter over the columns by group (single `activeCat`; `null` =
+  Toate = all shown). Clicking a category shows only that group; **Toate** shows
+  all. The picker changes *which channels exist*; the chips pick one category to
+  view among them. The day selector replaces this strip while open.
 - **Selection** is an array of channel ids in `localStorage['tvmania-xml-selection']`
   (tz still in `tvmania-tz`). **Default = the favourites** in `favourites.json`
   (project root): a plain JSON array of channel ids, injected into the shell at

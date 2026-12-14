@@ -38,9 +38,12 @@ _SHARED_CSS = (
 )
 
 PICKER_CSS = """
-  .epg-title { flex: 0 0 auto; cursor: pointer; font: inherit; font-size: 20px;
-    font-weight: 750; padding: 0; border: 0; background: transparent; color: inherit; }
-  .epg-title:hover { color: var(--accent); }
+  /* Hide scrollbars on the program lists (and the horizontal column strip)
+     while keeping them scrollable — matches the clean rail look. */
+  .board, ul.shows { scrollbar-width: none; -ms-overflow-style: none; }
+  .board::-webkit-scrollbar, ul.shows::-webkit-scrollbar { display: none; }
+  .epg-title { flex: 0 0 auto; margin: 0; font-size: 20px; font-weight: 750; }
+  .more-btn { border-color: var(--accent); color: var(--accent); font-weight: 650; }
   .hint { padding: 16px 24px; color: var(--muted); font-size: 15px; }
   .picker { position: fixed; inset: 0; background: rgba(0,0,0,.35);
     display: flex; align-items: flex-start; justify-content: center; z-index: 50; }
@@ -65,19 +68,25 @@ PICKER_CSS = """
   .pick-logo { flex: 0 0 auto; width: 28px; height: 20px; object-fit: contain; background: #fff; }
   .pick-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pick-item.hide { display: none; }
+  .pick-group { grid-column: 1 / -1; padding: 9px 8px 4px; margin-top: 2px;
+    font-weight: 900; text-transform: uppercase; letter-spacing: .03em;
+    font-size: 12px; color: var(--accent); cursor: pointer; border-top: 1px solid var(--line); }
+  .pick-group:first-child { border-top: 0; margin-top: 0; }
+  .pick-group:hover { color: var(--text); }
+  .pick-group.hide { display: none; }
 """
 
 BODY = """
 <body>
 <header class="page">
   <div class="firstline">
-    <button type="button" id="epg-title" class="epg-title">Program TV</button>
+    <h1 class="epg-title">Program TV</h1>
     <button type="button" id="day-toggle" class="day-toggle">Azi</button>
     <div class="stations"></div>
     <div class="days hidden"></div>
   </div>
 </header>
-<div class="hint" id="hint">Alege canale din „Program TV”.</div>
+<div class="hint" id="hint">Apasă „Mai multe” ca să alegi canale.</div>
 <div class="boards" id="boards"></div>
 
 <div id="picker" class="picker hidden">
@@ -110,7 +119,7 @@ SCRIPT = r"""
   var progCache = {};            // id -> { date: [ [min, title, details], ... ] }
   var DEFAULTS = __DEFAULT_SELECTION__;   // favourites, used before any saved pick
   var selection = DEFAULTS.slice();       // array of channel ids the user picked
-  var hidden = new Set();                 // quick-filter: selected but temporarily hidden
+  var activeCat = null;                   // category radio filter; null = Toate (all shown)
   var currentHour = null, activeDate = null, tz = -1;
 
   try { var s = localStorage.getItem(TZ_KEY); if (s !== null) tz = clamp(parseInt(s, 10) || 0); } catch (e) {}
@@ -216,49 +225,56 @@ SCRIPT = r"""
     });
   }
 
-  // ---- top chip strip: quick show/hide of the selected channels ------------
-  function buildStationChips() {
-    var chs = selectedChannels(), ids = {};
-    chs.forEach(function (c) { ids[c.id] = 1; });
-    Array.from(hidden).forEach(function (id) { if (!ids[id]) hidden.delete(id); });
-    stationsRow.innerHTML = '';
-    if (!chs.length) return;
-    var all = document.createElement('button');
-    all.type = 'button'; all.className = 'st-btn'; all.dataset.all = ''; all.textContent = 'Toate';
-    all.addEventListener('click', toggleAll);
-    stationsRow.appendChild(all);
-    chs.forEach(function (c) {
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'st-btn'; b.dataset.station = c.id; b.textContent = c.name;
-      b.addEventListener('click', function () { clickChip(c.id); });
-      stationsRow.appendChild(b);
-    });
+  // ---- top chip strip: category quick-filter over the selected channels ----
+  function presentCats() {
+    var set = {};
+    selectedChannels().forEach(function (c) { set[c.category || 'Generale'] = 1; });
+    var ordered = GROUP_ORDER.filter(function (g) { return set[g]; });
+    Object.keys(set).forEach(function (g) { if (ordered.indexOf(g) < 0) ordered.push(g); });
+    return ordered;
   }
 
-  function clickChip(id) {
-    if (hidden.size === 0) {                       // all shown -> isolate this one
-      selectedChannels().forEach(function (c) { if (c.id !== id) hidden.add(c.id); });
-    } else {                                       // otherwise just toggle it
-      if (hidden.has(id)) hidden.delete(id); else hidden.add(id);
+  function buildStationChips() {
+    var cats = presentCats();
+    if (activeCat && cats.indexOf(activeCat) < 0) activeCat = null;
+    stationsRow.innerHTML = '';
+    if (cats.length) {
+      var all = document.createElement('button');
+      all.type = 'button'; all.className = 'st-btn'; all.dataset.all = ''; all.textContent = 'Toate';
+      all.addEventListener('click', showAll);
+      stationsRow.appendChild(all);
+      cats.forEach(function (cat) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'st-btn'; b.dataset.cat = cat; b.textContent = cat;
+        b.addEventListener('click', function () { clickCat(cat); });
+        stationsRow.appendChild(b);
+      });
     }
+    var more = document.createElement('button');            // opens the channel picker
+    more.type = 'button'; more.className = 'st-btn more-btn'; more.textContent = 'Mai multe…';
+    more.addEventListener('click', function () { picker.classList.remove('hidden'); });
+    stationsRow.appendChild(more);
+  }
+
+  function clickCat(cat) {                                   // radio: show only this group
+    activeCat = cat;
     applyFilter(); scrollColumnsTo(activeBoard(), currentHour);
   }
 
-  function toggleAll() {
-    if (hidden.size === 0) selectedChannels().forEach(function (c) { hidden.add(c.id); });
-    else hidden.clear();
+  function showAll() {
+    activeCat = null;
     applyFilter(); scrollColumnsTo(activeBoard(), currentHour);
   }
 
   function applyFilter() {
     document.querySelectorAll('.col').forEach(function (c) {
-      c.classList.toggle('hidden', hidden.has(c.dataset.station));
+      c.classList.toggle('hidden', !!activeCat && c.dataset.cat !== activeCat);
     });
-    document.querySelectorAll('.st-btn[data-station]').forEach(function (b) {
-      b.classList.toggle('active', !hidden.has(b.dataset.station));
+    document.querySelectorAll('.st-btn[data-cat]').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.cat === activeCat);
     });
     var allBtn = stationsRow.querySelector('.st-btn[data-all]');
-    if (allBtn) allBtn.classList.toggle('active', hidden.size === 0);
+    if (allBtn) allBtn.classList.toggle('active', activeCat === null);
   }
 
   function railHours() { var h = []; for (var i = 6; i < 30; i++) h.push(i % 24); return h; }
@@ -285,7 +301,8 @@ SCRIPT = r"""
   }
 
   function buildColumn(ch, date) {
-    var sec = document.createElement('section'); sec.className = 'col'; sec.dataset.station = ch.id;
+    var sec = document.createElement('section'); sec.className = 'col';
+    sec.dataset.station = ch.id; sec.dataset.cat = ch.category || 'Generale';
     var head = document.createElement('header'); head.className = 'col-head';
     var h2 = document.createElement('h2'); h2.textContent = ch.name; head.appendChild(h2);
     if (ch.icon) { var img = document.createElement('img'); img.className = 'col-logo'; img.src = ch.icon; img.alt = ''; head.appendChild(img); }
@@ -415,22 +432,53 @@ SCRIPT = r"""
     if (pickerCount) pickerCount.textContent = selection.length + ' alese';
   }
 
+  var GROUP_ORDER = ['Generale', 'Știri', 'Sport', 'Filme', 'Filme & seriale',
+                     'Documentare', 'Muzică', 'Copii', 'Adult'];
+
   function buildPicker() {
     pickerList.innerHTML = '';
+    var byGroup = {};
     channels.forEach(function (c) {
-      if (!c.count) return;  // channels without programmes aren't selectable
-      var li = document.createElement('li'); li.className = 'pick-item';
-      li.dataset.name = c.name.toLowerCase();
-      var lab = document.createElement('label');
-      var cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = c.id;
-      cb.checked = selection.indexOf(c.id) >= 0;
-      cb.addEventListener('change', function () { toggleChannel(c.id, cb.checked); });
-      lab.appendChild(cb);
-      if (c.icon) { var img = document.createElement('img'); img.className = 'pick-logo'; img.src = c.icon; img.alt = ''; lab.appendChild(img); }
-      var sp = document.createElement('span'); sp.className = 'pick-name'; sp.textContent = c.name;
-      lab.appendChild(sp); li.appendChild(lab); pickerList.appendChild(li);
+      if (!c.count) return;
+      (byGroup[c.category] = byGroup[c.category] || []).push(c);
+    });
+    var groups = GROUP_ORDER.filter(function (g) { return byGroup[g]; })
+      .concat(Object.keys(byGroup).filter(function (g) { return GROUP_ORDER.indexOf(g) < 0; }).sort());
+    groups.forEach(function (g) {
+      var h = document.createElement('li');
+      h.className = 'pick-group'; h.dataset.group = g;
+      h.textContent = g + ' (' + byGroup[g].length + ')';
+      h.title = 'Comută tot grupul';
+      h.addEventListener('click', function () { toggleGroup(g); });
+      pickerList.appendChild(h);
+      byGroup[g].forEach(function (c) {
+        var li = document.createElement('li'); li.className = 'pick-item';
+        li.dataset.name = c.name.toLowerCase(); li.dataset.group = g;
+        var lab = document.createElement('label');
+        var cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = c.id;
+        cb.checked = selection.indexOf(c.id) >= 0;
+        cb.addEventListener('change', function () { toggleChannel(c.id, cb.checked); });
+        lab.appendChild(cb);
+        if (c.icon) { var img = document.createElement('img'); img.className = 'pick-logo'; img.src = c.icon; img.alt = ''; lab.appendChild(img); }
+        var sp = document.createElement('span'); sp.className = 'pick-name'; sp.textContent = c.name;
+        lab.appendChild(sp); li.appendChild(lab); pickerList.appendChild(li);
+      });
     });
     saveSelection();
+  }
+
+  function toggleGroup(g) {
+    var ids = channels.filter(function (c) { return c.count && c.category === g; })
+      .map(function (c) { return c.id; });
+    var allSel = ids.every(function (id) { return selection.indexOf(id) >= 0; });
+    ids.forEach(function (id) {
+      var i = selection.indexOf(id);
+      if (allSel) { if (i >= 0) selection.splice(i, 1); }
+      else if (i < 0) selection.push(id);
+    });
+    pickerList.querySelectorAll('.pick-item[data-group="' + CSS.escape(g) + '"] input')
+      .forEach(function (cb) { cb.checked = !allSel; });
+    renderSelection();
   }
 
   function toggleChannel(id, on) {
@@ -446,15 +494,20 @@ SCRIPT = r"""
     renderSelection();
   }
 
-  document.getElementById('epg-title').addEventListener('click', function () { picker.classList.remove('hidden'); });
   document.getElementById('pick-close').addEventListener('click', function () { picker.classList.add('hidden'); });
   picker.addEventListener('click', function (e) { if (e.target === picker) picker.classList.add('hidden'); });
   document.getElementById('pick-all').addEventListener('click', function () { setAll(true); });
   document.getElementById('pick-none').addEventListener('click', function () { setAll(false); });
   document.getElementById('picker-search').addEventListener('input', function () {
     var q = this.value.trim().toLowerCase();
+    var seen = {};
     pickerList.querySelectorAll('.pick-item').forEach(function (li) {
-      li.classList.toggle('hide', q && li.dataset.name.indexOf(q) < 0);
+      var show = !q || li.dataset.name.indexOf(q) >= 0;
+      li.classList.toggle('hide', !show);
+      if (show) seen[li.dataset.group] = true;
+    });
+    pickerList.querySelectorAll('.pick-group').forEach(function (h) {
+      h.classList.toggle('hide', !!q && !seen[h.dataset.group]);
     });
   });
 
