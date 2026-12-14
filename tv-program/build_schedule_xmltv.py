@@ -22,13 +22,11 @@ Usage:
     python3 build_schedule_xmltv.py        # writes Program_TV_xmltv.html
 """
 
-import json
 import os
 
 import build_schedule_html as V  # reuse the shared CSS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FAVS_FILE = os.path.join(HERE, "favourites.json")
 
 # Reuse the exact CSS block from the main viewer (its PAGE uses doubled braces
 # for str.format; we don't format here, so turn them back into single braces).
@@ -137,15 +135,16 @@ SCRIPT = r"""
 
   var channels = [], chById = {}, days = [], dayNames = {};
   var progCache = {};            // id -> { date: [ [min, title, details], ... ] }
-  var DEFAULTS = __DEFAULT_SELECTION__;   // favourites, used before any saved pick
-  var selection = DEFAULTS.slice();       // array of channel ids the user picked
+  var selection = [];                     // array of channel ids the user picked
+  var hasSaved = false;                   // did a saved selection exist in localStorage?
   var activeCat = null;                   // category radio filter; null = Toate (all shown)
-  var currentHour = null, activeDate = null, tz = -1;
+  var currentHour = null, activeDate = null, tz = defaultTz();
 
+  // A manually chosen offset (saved) always wins over the auto-detected default.
   try { var s = localStorage.getItem(TZ_KEY); if (s !== null) tz = clamp(parseInt(s, 10) || 0); } catch (e) {}
-  // A saved selection (even an empty one) wins; only fall back to favourites
-  // when the user has never chosen.
-  try { var ss = localStorage.getItem(SEL_KEY); if (ss !== null) selection = JSON.parse(ss) || []; } catch (e) {}
+  // A saved selection (even an empty one) wins; only fall back to the favourites
+  // (favourites.json, fetched at runtime) when the user has never chosen.
+  try { var ss = localStorage.getItem(SEL_KEY); if (ss !== null) { selection = JSON.parse(ss) || []; hasSaved = true; } } catch (e) {}
 
   var boardsEl = document.getElementById('boards');
   var hintEl = document.getElementById('hint');
@@ -179,10 +178,33 @@ SCRIPT = r"""
   }
   function nowHourRo() { return parseInt(roParts().hour, 10) % 24; }
 
-  // ---- boot: load the index, then render the saved selection ---------------
-  fetch(DATA_DIR + 'channels.json').then(function (r) { return r.json(); }).then(function (idx) {
+  // Default tz offset = the browser's own hour difference from Romanian time,
+  // computed live (DST-safe) so e.g. a Central-European viewer gets -1 and a
+  // UK viewer -2 automatically. Falls back to -1 if Intl is unavailable.
+  function defaultTz() {
+    try {
+      var now = new Date(), p = {};
+      new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Bucharest',
+        year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false })
+        .formatToParts(now).forEach(function (x) { p[x.type] = x.value; });
+      var roUTC = Date.UTC(+p.year, +p.month - 1, +p.day, (+p.hour) % 24, +p.minute, +p.second);
+      var localUTC = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate(),
+        now.getHours(), now.getMinutes(), now.getSeconds());
+      return clamp(Math.round((localUTC - roUTC) / 3600000));
+    } catch (e) { return -1; }
+  }
+
+  // ---- boot: load the index (+ favourites default), then render ------------
+  Promise.all([
+    fetch(DATA_DIR + 'channels.json').then(function (r) { return r.json(); }),
+    hasSaved ? Promise.resolve([])
+             : fetch('favourites.json').then(function (r) { return r.json(); }).catch(function () { return []; })
+  ]).then(function (res) {
+    var idx = res[0];
     channels = idx.channels; days = idx.days; dayNames = idx.day_names;
     channels.forEach(function (c) { chById[c.id] = c; });
+    if (!hasSaved) selection = res[1] || [];      // favourites as the default pick
     activeDate = pickActiveDate();
     selection = selection.filter(function (id) { return chById[id] && chById[id].count; });
     currentHour = nowHourRo();
@@ -548,13 +570,9 @@ SCRIPT = r"""
 
 
 def main():
-    # Favourites become the default selection (before the user picks anything).
-    favourites = []
-    if os.path.exists(FAVS_FILE):
-        with open(FAVS_FILE, encoding="utf-8") as f:
-            favourites = json.load(f)
-    script = SCRIPT.replace("__DEFAULT_SELECTION__", json.dumps(favourites))
-
+    # The page embeds no data AND no favourites default: it fetches data_xml/
+    # and favourites.json at runtime. This build step is now needed only when
+    # the shell's own CSS/JS changes — never for data or favourites.
     page = (
         "<!DOCTYPE html>\n<html lang=\"ro\">\n<head>\n"
         "<meta charset=\"utf-8\">\n"
@@ -564,13 +582,13 @@ def main():
         "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n"
         "<link href=\"https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700;900&display=swap\" rel=\"stylesheet\">\n"
         "<style>" + _SHARED_CSS + PICKER_CSS + "</style>\n</head>"
-        + BODY.replace("__SCRIPT__", script)
+        + BODY.replace("__SCRIPT__", SCRIPT)
     )
     out = os.path.join(HERE, "Program_TV_xmltv.html")
     with open(out, "w", encoding="utf-8") as f:
         f.write(page)
-    print("Wrote Program_TV_xmltv.html (static shell; fetches data_xml/ at runtime; "
-          f"{len(favourites)} favourites as default).")
+    print("Wrote Program_TV_xmltv.html (static shell; fetches data_xml/ and "
+          "favourites.json at runtime — no data or favourites baked in).")
     print("Serve it, then open the printed URL:")
     print("  python3 -m http.server 8000")
     print("  http://localhost:8000/Program_TV_xmltv.html")

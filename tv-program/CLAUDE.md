@@ -245,15 +245,22 @@ local time) with `ET.iterparse`, and writes into **`data_xml/`**:
 python3 build_schedule_xmltv.py     # -> Program_TV_xmltv.html (static shell, ~20 KB)
 ```
 
-Emits a **static HTML shell that embeds no data**; at runtime it `fetch()`es
-`data_xml/channels.json` (for the picker) and each `data_xml/<id>.json` **lazily,
-only when a channel is selected**. Because it uses `fetch`, it must be opened
-over **http, not `file://`**:
+Emits a **static HTML shell that embeds no data and no favourites**; at runtime
+it `fetch()`es `data_xml/channels.json` (for the picker), `favourites.json` (the
+default selection), and each `data_xml/<id>.json` **lazily, only when a channel
+is selected**. Because it uses `fetch`, it must be opened over **http, not
+`file://`**:
 
 ```bash
 python3 -m http.server 8000
 # open http://localhost:8000/Program_TV_xmltv.html
 ```
+
+**This build step is rarely needed.** The shell contains no data and no
+favourites, only CSS + JS, so you rebuild it **only when the shell's own CSS/JS
+changes** — never after re-splitting `ro.xml` (just re-run `split_xmltv.py`) and
+never after editing `favourites.json` (it's fetched at runtime). The generated
+`Program_TV_xmltv.html` is effectively a fixed static asset.
 
 CSS is sliced out of `build_schedule_html.PAGE` (doubled braces → single) so the
 look stays identical; the JS (TV-day stitch, tz offset, hour rail, current-hour
@@ -277,13 +284,14 @@ scroll) is reimplemented client-side against the fetched data.
   view among them. The day selector replaces this strip while open.
 - **Selection** is an array of channel ids in `localStorage['tvmania-xml-selection']`
   (tz still in `tvmania-tz`). **Default = the favourites** in `favourites.json`
-  (project root): a plain JSON array of channel ids, injected into the shell at
-  build time as `var DEFAULTS`. A *saved* selection (even an empty one) always
-  wins; favourites apply only before the user has ever picked. `favourites.json`
-  was derived from the user's set-top-box favourites (screenshots in
-  `data_xml/myfavs/`), deduped across HD/source variants; edit it and rebuild to
-  change the default. Selected channels render as columns in `channels.json`
-  order (alphabetical by name); the full 24-hour rail (06→05) is always shown.
+  (project root): a plain JSON array of channel ids, **`fetch()`ed at runtime**
+  (not baked into the shell) and used only when no saved selection exists. A
+  *saved* selection (even an empty one) always wins; favourites apply only before
+  the user has ever picked. `favourites.json` was derived from the user's
+  set-top-box favourites (screenshots in `data_xml/myfavs/`), deduped across
+  HD/source variants; **edit it and just reload** — no rebuild needed. Selected
+  channels render as columns in `channels.json` order (alphabetical by name); the
+  full 24-hour rail (06→05) is always shown.
 - **Print** (`@media print` in the XMLTV CSS only): the app is a fixed-height,
   internally-scrolling layout, so without print styles only the viewport prints
   (one page). The print block unclips everything (heights auto, `overflow:

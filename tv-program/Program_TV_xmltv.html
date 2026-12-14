@@ -198,15 +198,16 @@
 
   var channels = [], chById = {}, days = [], dayNames = {};
   var progCache = {};            // id -> { date: [ [min, title, details], ... ] }
-  var DEFAULTS = ["PROTV.ro", "Antena3CNN.ro", "Digi24.ro", "PrimaTV.ro", "Minimax.ro", "HappyChannel.ro", "TVRInternational.ro", "AXNSpin.ro", "Antena1.ro", "RealitateaPlus.ro", "KanalD.ro", "TVR1.ro", "Acasa.ro", "FILMCAFE.ro", "FilmBoxFamily.ro", "DigiLife.ro", "AcasaGold.ro", "AMC.ro", "AntenaStars.ro", "AXN.ro", "AXNBlack.ro", "AXNWhite.ro", "FilmBoxExtra.ro", "Cinemax.ro", "Cinemax2.ro", "EpicDrama.ro", "HBO.ro", "HBO2.ro", "HBO3.ro", "FilmNow.ro", "Diva.ro", "HGTV.ro", "History.ro", "KanalD2.ro", "MetropolaTV.ro", "ProCinema.ro", "TV5MondeEurope.ro", "TLC.ro", "ViasatHistory.ro", "TV1000.ro", "TVPaprika.ro", "TVR2.ro", "TVR3.ro", "TVRCultural.ro", "TVRInfo.ro", "WarnerTV.ro", "NationalTV.ro"];   // favourites, used before any saved pick
-  var selection = DEFAULTS.slice();       // array of channel ids the user picked
+  var selection = [];                     // array of channel ids the user picked
+  var hasSaved = false;                   // did a saved selection exist in localStorage?
   var activeCat = null;                   // category radio filter; null = Toate (all shown)
-  var currentHour = null, activeDate = null, tz = -1;
+  var currentHour = null, activeDate = null, tz = defaultTz();
 
+  // A manually chosen offset (saved) always wins over the auto-detected default.
   try { var s = localStorage.getItem(TZ_KEY); if (s !== null) tz = clamp(parseInt(s, 10) || 0); } catch (e) {}
-  // A saved selection (even an empty one) wins; only fall back to favourites
-  // when the user has never chosen.
-  try { var ss = localStorage.getItem(SEL_KEY); if (ss !== null) selection = JSON.parse(ss) || []; } catch (e) {}
+  // A saved selection (even an empty one) wins; only fall back to the favourites
+  // (favourites.json, fetched at runtime) when the user has never chosen.
+  try { var ss = localStorage.getItem(SEL_KEY); if (ss !== null) { selection = JSON.parse(ss) || []; hasSaved = true; } } catch (e) {}
 
   var boardsEl = document.getElementById('boards');
   var hintEl = document.getElementById('hint');
@@ -240,10 +241,33 @@
   }
   function nowHourRo() { return parseInt(roParts().hour, 10) % 24; }
 
-  // ---- boot: load the index, then render the saved selection ---------------
-  fetch(DATA_DIR + 'channels.json').then(function (r) { return r.json(); }).then(function (idx) {
+  // Default tz offset = the browser's own hour difference from Romanian time,
+  // computed live (DST-safe) so e.g. a Central-European viewer gets -1 and a
+  // UK viewer -2 automatically. Falls back to -1 if Intl is unavailable.
+  function defaultTz() {
+    try {
+      var now = new Date(), p = {};
+      new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Bucharest',
+        year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false })
+        .formatToParts(now).forEach(function (x) { p[x.type] = x.value; });
+      var roUTC = Date.UTC(+p.year, +p.month - 1, +p.day, (+p.hour) % 24, +p.minute, +p.second);
+      var localUTC = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate(),
+        now.getHours(), now.getMinutes(), now.getSeconds());
+      return clamp(Math.round((localUTC - roUTC) / 3600000));
+    } catch (e) { return -1; }
+  }
+
+  // ---- boot: load the index (+ favourites default), then render ------------
+  Promise.all([
+    fetch(DATA_DIR + 'channels.json').then(function (r) { return r.json(); }),
+    hasSaved ? Promise.resolve([])
+             : fetch('favourites.json').then(function (r) { return r.json(); }).catch(function () { return []; })
+  ]).then(function (res) {
+    var idx = res[0];
     channels = idx.channels; days = idx.days; dayNames = idx.day_names;
     channels.forEach(function (c) { chById[c.id] = c; });
+    if (!hasSaved) selection = res[1] || [];      // favourites as the default pick
     activeDate = pickActiveDate();
     selection = selection.filter(function (id) { return chById[id] && chById[id].count; });
     currentHour = nowHourRo();
