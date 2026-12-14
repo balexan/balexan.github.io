@@ -263,8 +263,10 @@ scroll) is reimplemented client-side against the fetched data.
   category strip (the "Program TV" title is now just a label). The overlay lists
   every channel (icon + name + checkbox), **grouped by `category`** under
   clickable section headers (`GROUP_ORDER` in the JS; a header toggles the whole
-  group on/off), with a live search box (hides empty groups) and
-  **Toate / Niciunul / OK**. Channels with `count: 0` are omitted.
+  group on/off), with a live search box (hides empty groups) and the footer
+  buttons **Niciunul** (clear all) / **Anulare** (revert to the selection as it
+  was when the picker opened — snapshotted in `selectionSnapshot`) / **OK**
+  (keep; changes apply live as you tick). Channels with `count: 0` are omitted.
 - **Top category strip** (`.stations` in the first line): the channel
   **categories** present among the selected channels, as horizontally-scrolling
   chips + **Toate**, then the **"Mai multe…"** button (always shown, even when
@@ -282,6 +284,14 @@ scroll) is reimplemented client-side against the fetched data.
   `data_xml/myfavs/`), deduped across HD/source variants; edit it and rebuild to
   change the default. Selected channels render as columns in `channels.json`
   order (alphabetical by name); the full 24-hour rail (06→05) is always shown.
+- **Print** (`@media print` in the XMLTV CSS only): the app is a fixed-height,
+  internally-scrolling layout, so without print styles only the viewport prints
+  (one page). The print block unclips everything (heights auto, `overflow:
+  visible`), hides the chrome (header, hint, picker, hour rail) and the 80vh
+  spacer, keeps bar colors (`print-color-adjust: exact`), and avoids breaking
+  inside a show. Only the active day's board prints. Columns stay side by side,
+  so **many columns overflow the page width and get clipped** — filter to one
+  category (and/or print landscape) before printing.
 
 ## Logos (`icons/` + `icon_data_uri`)
 

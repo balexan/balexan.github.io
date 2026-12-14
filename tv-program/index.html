@@ -142,13 +142,33 @@
   .pick-group:first-child { border-top: 0; margin-top: 0; }
   .pick-group:hover { color: var(--text); }
   .pick-group.hide { display: none; }
+
+  /* Print: the app is a fixed-height, internally-scrolling layout, so by
+     default only the visible viewport prints (one page). For print we unclip
+     everything so the whole active day's schedule flows across pages. */
+  @media print {
+    @page { margin: 8mm; }
+    html, body { height: auto; display: block; overflow: visible; background: #fff; }
+    header.page, #hint, #picker, .rail { display: none !important; }
+    .boards { display: block; height: auto; min-height: 0; overflow: visible; }
+    .board.hidden { display: none !important; }
+    .board:not(.hidden) { display: flex; height: auto; overflow: visible;
+      padding: 0; gap: 6px; align-items: flex-start; }
+    .col { height: auto; overflow: visible; min-width: 0; max-width: none;
+      border: 1px solid #bbb; }
+    ul.shows { display: block; height: auto; overflow: visible; }
+    li.spacer { display: none !important; }
+    li.show { break-inside: avoid; }
+    .col-head { break-inside: avoid; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
 </head>
 <body>
 <header class="page">
   <div class="firstline">
-    <h1 class="epg-title">Program TV</h1>
-    <button type="button" id="day-toggle" class="day-toggle">Azi</button>
+    <button type="button" id="day-toggle" class="day-toggle">AZI</button>
+    <h1 class="epg-title">la TV</h1>
     <div class="stations"></div>
     <div class="days hidden"></div>
   </div>
@@ -161,8 +181,8 @@
     <div class="picker-head">
       <input id="picker-search" type="search" placeholder="Caută canal…" autocomplete="off">
       <span class="picker-count" id="picker-count"></span>
-      <button type="button" id="pick-all">Toate</button>
       <button type="button" id="pick-none">Niciunul</button>
+      <button type="button" id="pick-cancel">Anulare</button>
       <button type="button" id="pick-close">OK</button>
     </div>
     <ul id="picker-list" class="picker-list"></ul>
@@ -313,7 +333,7 @@
     }
     var more = document.createElement('button');            // opens the channel picker
     more.type = 'button'; more.className = 'st-btn more-btn'; more.textContent = 'Mai multe…';
-    more.addEventListener('click', function () { picker.classList.remove('hidden'); });
+    more.addEventListener('click', function () { openPicker(); });
     stationsRow.appendChild(more);
   }
 
@@ -459,11 +479,11 @@
       if (date === today) b.dataset.today = '';
       b.addEventListener('click', function () {
         showDay(date); closeSelector();
-        dayToggle.textContent = (this.dataset.today !== undefined) ? 'Azi' : this.textContent;
+        dayToggle.textContent = (this.dataset.today !== undefined) ? 'AZI' : this.textContent;
       });
       daysSel.appendChild(b);
     });
-    dayToggle.textContent = (activeDate === today) ? 'Azi' : dayLabel(activeDate);
+    dayToggle.textContent = (activeDate === today) ? 'AZI' : dayLabel(activeDate);
   }
 
   function showDay(date) {
@@ -487,6 +507,7 @@
   var picker = document.getElementById('picker');
   var pickerList = document.getElementById('picker-list');
   var pickerCount = document.getElementById('picker-count');
+  var selectionSnapshot = null;   // selection when the picker was opened (for Anulare)
 
   function saveSelection() {
     try { localStorage.setItem(SEL_KEY, JSON.stringify(selection)); } catch (e) {}
@@ -549,16 +570,26 @@
     renderSelection();
   }
 
-  function setAll(on) {
-    selection = on ? channels.filter(function (c) { return c.count; }).map(function (c) { return c.id; }) : [];
-    pickerList.querySelectorAll('input[type=checkbox]').forEach(function (cb) { cb.checked = on; });
+  function clearAll() {                                   // "Niciunul"
+    selection = [];
+    pickerList.querySelectorAll('input[type=checkbox]').forEach(function (cb) { cb.checked = false; });
     renderSelection();
   }
+  function openPicker() { selectionSnapshot = selection.slice(); picker.classList.remove('hidden'); }
+  function closePicker() { picker.classList.add('hidden'); }      // "OK" — keep live changes
+  function cancelPicker() {                               // "Anulare" — revert to snapshot
+    selection = (selectionSnapshot || selection).slice();
+    pickerList.querySelectorAll('.pick-item input').forEach(function (cb) {
+      cb.checked = selection.indexOf(cb.value) >= 0;
+    });
+    renderSelection();
+    closePicker();
+  }
 
-  document.getElementById('pick-close').addEventListener('click', function () { picker.classList.add('hidden'); });
-  picker.addEventListener('click', function (e) { if (e.target === picker) picker.classList.add('hidden'); });
-  document.getElementById('pick-all').addEventListener('click', function () { setAll(true); });
-  document.getElementById('pick-none').addEventListener('click', function () { setAll(false); });
+  document.getElementById('pick-close').addEventListener('click', closePicker);
+  picker.addEventListener('click', function (e) { if (e.target === picker) closePicker(); });
+  document.getElementById('pick-none').addEventListener('click', clearAll);
+  document.getElementById('pick-cancel').addEventListener('click', cancelPicker);
   document.getElementById('picker-search').addEventListener('input', function () {
     var q = this.value.trim().toLowerCase();
     var seen = {};
