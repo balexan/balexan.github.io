@@ -66,6 +66,16 @@ PICKER_CSS = """
   .pick-logo { flex: 0 0 auto; width: 28px; height: 20px; object-fit: contain; background: #fff; }
   .pick-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pick-item.hide { display: none; }
+
+  /* FILM / SERIAL badges: a small box under the start time tagging the genre.
+     Rows carrying a badge get a two-line min-height so the box has room. */
+  .time { display: flex; flex-direction: column; }
+  .film-badge, .serial-badge { align-self: flex-start; margin-top: 2px;
+    color: #fff; font-size: 13px; font-weight: 600; line-height: 1;
+    letter-spacing: .02em; padding: 2px 4px; border-radius: 2px; }
+  .film-badge { background: #e5007d; }
+  .serial-badge { background: #5bb0e6; }
+  li.show:has(.film-badge), li.show:has(.serial-badge) { min-height: 2.8em; }
   .pick-group { grid-column: 1 / -1; padding: 9px 8px 4px; margin-top: 2px;
     font-weight: 900; text-transform: uppercase; letter-spacing: .03em;
     font-size: 12px; color: var(--accent); cursor: pointer; border-top: 1px solid var(--line); }
@@ -232,7 +242,7 @@ SCRIPT = r"""
           Object.keys(j.dates).forEach(function (d) {
             out[d] = j.dates[d].map(function (p) {
               var hm = p.time.split(':');
-              return [(+hm[0]) * 60 + (+hm[1]), p.title, p.details || ''];
+              return [(+hm[0]) * 60 + (+hm[1]), p.title, p.details || '', !!p.film, !!p.serial];
             });
           });
           progCache[id] = out;
@@ -354,6 +364,9 @@ SCRIPT = r"""
       var li = document.createElement('li'); li.className = 'show';
       li.dataset.hour = Math.floor(p[0] / 60); li.dataset.min = p[0];
       var t = document.createElement('div'); t.className = 'time';
+      var tv = document.createElement('span'); tv.className = 'time-val'; t.appendChild(tv);
+      if (p[3]) { var fb = document.createElement('span'); fb.className = 'film-badge'; fb.textContent = 'FILM'; t.appendChild(fb); }
+      else if (p[4]) { var sb = document.createElement('span'); sb.className = 'serial-badge'; sb.textContent = 'S'; t.appendChild(sb); }
       var body = document.createElement('div'); body.className = 'body';
       var ti = document.createElement('div'); ti.className = 'title'; ti.textContent = p[1]; body.appendChild(ti);
       if (p[2]) { var de = document.createElement('div'); de.className = 'details'; de.textContent = p[2]; body.appendChild(de); }
@@ -385,7 +398,7 @@ SCRIPT = r"""
       var m = parseInt(li.dataset.min, 10);
       if (isNaN(m)) return;
       var h = (Math.floor(m / 60) + tz + 24) % 24;
-      var t = li.querySelector('.time');
+      var t = li.querySelector('.time-val');
       if (t) t.textContent = h + '.' + pad2(m % 60);
     });
     document.querySelectorAll('.hours li').forEach(function (li) {

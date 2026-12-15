@@ -5,7 +5,7 @@ single index file listing every channel and its (embedded) icon.
 
 Outputs into data_xml/:
     <safe-id>.json   one per channel:
-        {"id","name","slug","dates": {"YYYY-MM-DD": [{"time","title","details"}]}}
+        {"id","name","slug","dates": {"YYYY-MM-DD": [{"time","title","details","film"?,"serial"?}]}}
     channels.json    the index:
         {"generated","days":[iso...],"day_names":{iso:ro_name},
          "channels":[{"id","name","slug","icon","file","count"}]}
@@ -46,6 +46,11 @@ CAT_BUCKET = {
     "Muzică": "Muzica", "Concert": "Muzica",
     "Documentar": "Documentare", "Serial": "Seriale",
 }
+# Programme <category> values that mark the programme as a film (gets a FILM
+# badge in the viewer). Kept broad so any "Film…" category counts.
+FILM_CATS = {"Film", "Film de scurt metraj", "Emisiune de film", "Film erotic"}
+# Programme <category> values that mark the programme as a series (SERIAL badge).
+SERIAL_CATS = {"Serial"}
 # Bucket -> the user-facing group label stored in channels.json.
 GROUP_LABEL = {
     "Stiri": "Știri", "Sport": "Sport", "Copii": "Copii", "Filme": "Filme",
@@ -120,11 +125,16 @@ def parse_xmltv(path):
             buckets.setdefault(cid, {})[b] = buckets.setdefault(cid, {}).get(b, 0) + 1
             date_iso = f"{start[0:4]}-{start[4:6]}-{start[6:8]}"
             days.add(date_iso)
-            progs.setdefault(cid, {}).setdefault(date_iso, []).append({
+            prog = {
                 "time": f"{start[8:10]}:{start[10:12]}",
                 "title": title,
                 "details": (el.findtext("desc") or "").strip(),
-            })
+            }
+            if cat in FILM_CATS:
+                prog["film"] = True
+            elif cat in SERIAL_CATS:
+                prog["serial"] = True
+            progs.setdefault(cid, {}).setdefault(date_iso, []).append(prog)
             el.clear()
     # sort each day's programmes by clock time
     for by_date in progs.values():
