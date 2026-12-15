@@ -111,7 +111,11 @@
   .board, ul.shows { scrollbar-width: none; -ms-overflow-style: none; }
   .board::-webkit-scrollbar, ul.shows::-webkit-scrollbar { display: none; }
   .epg-title { flex: 0 0 auto; margin: 0; font-size: 20px; font-weight: 750; }
-  .more-btn { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+  .more-link { flex: 0 0 auto; border: 0; background: none; padding: 0 4px;
+    color: var(--accent); font: inherit; font-size: 13px; font-weight: 650;
+    cursor: pointer; white-space: nowrap; text-decoration: underline;
+    text-underline-offset: 2px; display: inline-flex; align-items: center; }
+  .more-link:hover { color: var(--text); }
   .hint { padding: 16px 24px; color: var(--muted); font-size: 15px; }
   .picker { position: fixed; inset: 0; background: rgba(0,0,0,.35);
     display: flex; align-items: flex-start; justify-content: center; z-index: 50; }
@@ -153,6 +157,27 @@
   .pick-group:hover { color: var(--text); }
   .pick-group.hide { display: none; }
 
+  /* ---- first-line redesign ------------------------------------------------
+     Round "AZI" toggle, a divider after the "la TV" label, category icons,
+     and a little triangle tail under the active category chip. */
+  .day-toggle { width: 46px; height: 46px; padding: 0; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 900; letter-spacing: .02em; }
+  .day-toggle.is-date { width: auto; min-width: 46px; padding: 0 18px; border-radius: 999px; }
+  .firstline .sep { flex: 0 0 auto; width: 2px; height: 26px; margin: 0 2px;
+    background: #aab8cb; border-radius: 2px; }
+  .st-btn { position: relative; display: inline-flex; align-items: center; gap: 6px; }
+  .st-ico { width: 15px; height: 15px; flex: 0 0 auto; display: block; }
+  /* Triangle tail at the header's bottom edge, pointing down at the schedule,
+     centred under the active category chip (positioned by JS so it can sit
+     below the horizontally-scrolling chip strip without being clipped). */
+  header.page { position: relative; }
+  .cat-pointer { position: absolute; bottom: 0; width: 0; height: 0;
+    transform: translateX(-50%); border: 8px solid transparent;
+    border-top-color: var(--accent); pointer-events: none;
+    transition: left .12s ease; }
+  .cat-pointer.hidden { display: none; }
+
   /* Print: the app is a fixed-height, internally-scrolling layout, so by
      default only the visible viewport prints (one page). For print we unclip
      everything so the whole active day's schedule flows across pages. */
@@ -179,9 +204,11 @@
   <div class="firstline">
     <button type="button" id="day-toggle" class="day-toggle">AZI</button>
     <h1 class="epg-title">la TV</h1>
+    <span class="sep" aria-hidden="true"></span>
     <div class="stations"></div>
     <div class="days hidden"></div>
   </div>
+  <span class="cat-pointer hidden" aria-hidden="true"></span>
 </header>
 <div class="hint" id="hint">Apasă „Mai multe” ca să alegi canale.</div>
 <div class="boards" id="boards"></div>
@@ -355,18 +382,21 @@
     stationsRow.innerHTML = '';
     if (cats.length) {
       var all = document.createElement('button');
-      all.type = 'button'; all.className = 'st-btn'; all.dataset.all = ''; all.textContent = 'Toate';
+      all.type = 'button'; all.className = 'st-btn'; all.dataset.all = '';
+      chipContent(all, '__all__', 'Toate');
       all.addEventListener('click', showAll);
       stationsRow.appendChild(all);
       cats.forEach(function (cat) {
         var b = document.createElement('button');
-        b.type = 'button'; b.className = 'st-btn'; b.dataset.cat = cat; b.textContent = cat;
+        b.type = 'button'; b.className = 'st-btn'; b.dataset.cat = cat;
+        chipContent(b, cat, cat);
         b.addEventListener('click', function () { clickCat(cat); });
         stationsRow.appendChild(b);
       });
     }
     var more = document.createElement('button');            // opens the channel picker
-    more.type = 'button'; more.className = 'st-btn more-btn'; more.textContent = 'Mai multe…';
+    more.type = 'button'; more.className = 'more-link';
+    more.textContent = 'Mai multe…';
     more.addEventListener('click', function () { openPicker(); });
     stationsRow.appendChild(more);
   }
@@ -390,6 +420,19 @@
     });
     var allBtn = stationsRow.querySelector('.st-btn[data-all]');
     if (allBtn) allBtn.classList.toggle('active', activeCat === null);
+    positionCatPointer();
+  }
+
+  // Place the triangle tail under the active chip, at the header's bottom edge.
+  function positionCatPointer() {
+    var pointer = document.querySelector('.cat-pointer');
+    if (!pointer) return;
+    var active = stationsRow.querySelector('.st-btn.active');
+    if (!active || stationsRow.classList.contains('hidden')) { pointer.classList.add('hidden'); return; }
+    var hr = document.querySelector('header.page').getBoundingClientRect();
+    var ar = active.getBoundingClientRect();
+    pointer.style.left = (ar.left + ar.width / 2 - hr.left) + 'px';
+    pointer.classList.remove('hidden');
   }
 
   function railHours() { var h = []; for (var i = 6; i < 30; i++) h.push(i % 24); return h; }
@@ -516,11 +559,15 @@
       if (date === today) b.dataset.today = '';
       b.addEventListener('click', function () {
         showDay(date); closeSelector();
-        dayToggle.textContent = (this.dataset.today !== undefined) ? 'AZI' : this.textContent;
+        var isToday = (this.dataset.today !== undefined);
+        dayToggle.textContent = isToday ? 'AZI' : this.textContent;
+        dayToggle.classList.toggle('is-date', !isToday);
       });
       daysSel.appendChild(b);
     });
-    dayToggle.textContent = (activeDate === today) ? 'AZI' : dayLabel(activeDate);
+    var todayNow = (activeDate === today);
+    dayToggle.textContent = todayNow ? 'AZI' : dayLabel(activeDate);
+    dayToggle.classList.toggle('is-date', !todayNow);
   }
 
   function showDay(date) {
@@ -534,8 +581,8 @@
     scrollColumnsTo(activeBoard(), currentHour);
   }
 
-  function openSelector() { daysSel.classList.remove('hidden'); stationsRow.classList.add('hidden'); }
-  function closeSelector() { daysSel.classList.add('hidden'); stationsRow.classList.remove('hidden'); }
+  function openSelector() { daysSel.classList.remove('hidden'); stationsRow.classList.add('hidden'); positionCatPointer(); }
+  function closeSelector() { daysSel.classList.add('hidden'); stationsRow.classList.remove('hidden'); positionCatPointer(); }
   dayToggle.addEventListener('click', function () {
     if (daysSel.classList.contains('hidden')) openSelector(); else closeSelector();
   });
@@ -553,6 +600,32 @@
 
   var GROUP_ORDER = ['Generale', 'Știri', 'Sport', 'Filme', 'Filme & seriale',
                      'Documentare', 'Muzică', 'Copii', 'Adult'];
+
+  // Category chip icons (inline SVG, inherit the chip's text colour).
+  function svgIcon(inner) {
+    return '<svg class="st-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"' +
+      ' stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + inner + '</svg>';
+  }
+  var CAT_ICONS = {
+    '__all__': svgIcon('<rect x="2.5" y="4.5" width="19" height="13" rx="1.5"/><path d="M8.5 20.5h7"/>'),
+    '__default__': svgIcon('<rect x="4" y="4.5" width="16" height="15" rx="1.5"/>'),
+    'Generale': svgIcon('<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>'),
+    'Știri': svgIcon('<path d="M4 5.5h12v13H5.5a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M16 9h3.5v7.5a2 2 0 0 1-2 2H16"/><path d="M6.5 8.5h7M6.5 11.5h7M6.5 14.5h4"/>'),
+    'Sport': svgIcon('<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18"/>'),
+    'Filme': svgIcon('<rect x="3.5" y="4.5" width="17" height="15" rx="1.5"/><path d="M8 4.5v15M16 4.5v15M3.5 9.5h4.5M3.5 14.5h4.5M16 9.5h4.5M16 14.5h4.5"/>'),
+    'Filme & seriale': svgIcon('<path d="M3.5 9h17v9a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"/><path d="M4 9l1-3.5 15.5-.5.5 4z"/><path d="M8 9l1-3.8M13 9l1-3.9"/>'),
+    'Documentare': svgIcon('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.5 2.6 2.5 14.4 0 17M12 3.5c-2.5 2.6-2.5 14.4 0 17"/>'),
+    'Muzică': svgIcon('<path d="M9 17V5.5l10-2V15"/><circle cx="6.3" cy="17" r="2.7"/><circle cx="16.3" cy="15" r="2.7"/>'),
+    'Copii': svgIcon('<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><circle cx="9" cy="10" r=".6" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r=".6" fill="currentColor" stroke="none"/>'),
+    'Adult': svgIcon('<rect x="4.5" y="10" width="15" height="9.5" rx="1.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/>')
+  };
+  function catIcon(cat) { return CAT_ICONS[cat] || CAT_ICONS['__default__']; }
+
+  // Build a category chip: icon + label span.
+  function chipContent(btn, iconKey, label) {
+    btn.innerHTML = CAT_ICONS[iconKey] || catIcon(iconKey);
+    var sp = document.createElement('span'); sp.textContent = label; btn.appendChild(sp);
+  }
 
   function buildPicker() {
     pickerList.innerHTML = '';
@@ -640,6 +713,8 @@
     });
   });
 
+  stationsRow.addEventListener('scroll', positionCatPointer);
+  window.addEventListener('resize', positionCatPointer);
   window.addEventListener('load', function () { scrollColumnsTo(activeBoard(), currentHour); });
 })();
 
